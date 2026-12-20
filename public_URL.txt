@@ -10,10 +10,10 @@ GitHub Repository:
 https://github.com/priyanshu159/Cricket_Shot_Classification
 
 Live Application URL:
-PASTE_YOUR_FORWARDED_PORT_URL_HERE
+https://cricket-shot-classification-v2.streamlit.app/
 
 Deployment Method:
-Streamlit + VS Code Port Forwarding
+Streamlit Community Cloud
 
 Application Features:
 - Cricket shot classification across 10 classes
@@ -25,7 +25,7 @@ Application Features:
 - Side-by-side video playback
 
 Availability:
-The live application is accessible while the local server
-and port-forwarding session are active.
+The application is hosted on Streamlit Community Cloud.
+It may sleep during periods of inactivity.
 
 ============================================================
