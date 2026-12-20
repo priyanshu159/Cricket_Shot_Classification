@@ -4,6 +4,7 @@ import math
 from pathlib import Path
 import streamlit as st
 from src.inference import Predictor
+from src.cloud_setup import prepare_cloud_model
 from src.video_preprocessing import preprocess, original_samples
 from src.pose_estimation import PoseEstimator, manual_candidates, encode_comparison, MAX_POSE_FRAMES
 from src.explainability import explain
@@ -26,7 +27,9 @@ def render_bar(container, value, label):
         '</div></div>', unsafe_allow_html=True)
 
 @st.cache_resource
-def load_predictor(): return Predictor()
+def load_predictor():
+    prepare_cloud_model()
+    return Predictor(device='cpu')
 @st.cache_resource
 def load_pose(): return PoseEstimator()
 try: predictor=load_predictor()
@@ -42,13 +45,13 @@ with st.sidebar:
     st.markdown('1. Upload a clip\n2. Classify the shot\n3. Inspect Grad-CAM\n4. Select batter and track pose')
     st.write(f'Device: {predictor.device}'); st.caption('Previously examined test partition; not an independent external benchmark.')
 st.markdown('<div class="cs-section">01 / VIDEO WORKSPACE</div>', unsafe_allow_html=True)
-st.info('Upload a short clip containing one cricket shot. This model does not detect whether a clip contains cricket or multiple shots.')
+st.info('Cloud demo: use a short single-shot clip (up to 20 MiB, 300 frames, 1080p). CPU inference and skeleton generation may take time. This model does not detect whether a clip contains cricket or multiple shots.')
 file=st.file_uploader('Upload a video',type=['mp4','avi','mov','mkv','webm'])
 if file is None:
     for key in ('result','cam','pose_candidates','pose_output','token','batter_choice','preview','preview_error'): st.session_state.pop(key,None)
     st.stop()
 if file.size>predictor.config['max_upload_bytes']:
-    st.error('Maximum upload size is 50 MiB.'); st.stop()
+    st.error(f"Maximum upload size is {predictor.config['max_upload_bytes'] // (1024**2)} MiB."); st.stop()
 data=file.getvalue(); token='manual-batter-v1:'+hashlib.sha256(data).hexdigest()
 if st.session_state.get('token')!=token:
     for key in ('result','cam','pose_candidates','pose_output','batter_choice','preview','preview_error'): st.session_state.pop(key,None)
@@ -62,7 +65,7 @@ if 'preview' not in st.session_state and 'preview_error' not in st.session_state
     except Exception as exc:
         st.session_state['preview_error']=str(exc)
 if 'preview' in st.session_state:
-    show_media(st,st.session_state['preview'],'video/mp4','Browser-compatible preview (silent).','original_preview.mp4')
+    show_media(st,st.session_state['preview'],'video/mp4','Browser-compatible preview (silent; first 15 seconds maximum).','original_preview.mp4')
 else:
     st.warning('Preview failed: '+st.session_state['preview_error']+'. Classification can still work.')
     if st.button('Retry preview'):
@@ -115,7 +118,7 @@ if 'result' in st.session_state:
     with pose_tab:
         st.header('Batter skeleton and posture')
         st.caption('Detect people, then choose the striking batter using the numbered boxes. Joint angles are 2-D.')
-        mode=st.selectbox('Pose quality', ['Balanced (640)','Fast (416)','High quality (960)'])
+        mode=st.selectbox('Pose quality', ['Fast (416)','Balanced (640)','High quality (960)'])
         imgsz={'Balanced (640)':640,'Fast (416)':416,'High quality (960)':960}[mode]
         if st.session_state.get('pose_mode')!=mode:
             for key in ('pose_candidates','pose_output','batter_choice'): st.session_state.pop(key,None)

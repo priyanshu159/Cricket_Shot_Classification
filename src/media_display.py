@@ -22,8 +22,8 @@ def h264_preview(source, target):
     ffmpeg = shutil.which('ffmpeg')
     if not ffmpeg: raise RuntimeError('FFmpeg is not on PATH. Restart VS Code after installation.')
     command = [ffmpeg, '-hide_banner', '-loglevel', 'error', '-y', '-i', str(source),
-               '-map', '0:v:0', '-an', '-vf', "scale=w='min(960,iw)':h=-2:force_divisible_by=2,pad=ceil(iw/2)*2:ceil(ih/2)*2",
-               '-c:v', 'libx264', '-preset', 'fast', '-crf', '23', '-pix_fmt', 'yuv420p',
+               '-map', '0:v:0', '-an', '-t', '15', '-vf', "scale=w='min(960,iw)':h=-2:force_divisible_by=2,pad=ceil(iw/2)*2:ceil(ih/2)*2",
+               '-c:v', 'libx264', '-threads', '2', '-preset', 'fast', '-crf', '23', '-pix_fmt', 'yuv420p',
                '-movflags', '+faststart', str(target)]
     p = subprocess.run(command, capture_output=True, text=True, timeout=180)
     if p.returncode: raise RuntimeError('FFmpeg preview conversion failed: '+p.stderr[-1500:])

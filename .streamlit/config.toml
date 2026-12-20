@@ -7,8 +7,9 @@ textColor = "#111111"
 font = "sans serif"
 
 [server]
-maxUploadSize = 50
-address = "127.0.0.1"
+maxUploadSize = 20
+address = "0.0.0.0"
+headless = true
 
 [browser]
 gatherUsageStats = false
