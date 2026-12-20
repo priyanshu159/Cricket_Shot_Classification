@@ -1,0 +1,31 @@
+============================================================
+CRICKET SHOT CLASSIFICATION - V2
+LIVE PROJECT DEMONSTRATION
+============================================================
+
+Project Name: Cricket Shot Classification
+Developer: Priyanshu Kumar
+
+GitHub Repository:
+https://github.com/priyanshu159/Cricket_Shot_Classification
+
+Live Application URL:
+PASTE_YOUR_FORWARDED_PORT_URL_HERE
+
+Deployment Method:
+Streamlit + VS Code Port Forwarding
+
+Application Features:
+- Cricket shot classification across 10 classes
+- MC3-18 deep learning model
+- 84.74% test accuracy
+- Grad-CAM visualization
+- Manual batter selection
+- YOLO-based skeleton and pose estimation
+- Side-by-side video playback
+
+Availability:
+The live application is accessible while the local server
+and port-forwarding session are active.
+
+============================================================
