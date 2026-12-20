@@ -6,6 +6,14 @@ A video classification system that identifies one of ten cricket batting shots f
 
 Developed by **Priyanshu Kumar** as an MCA project specializing in Generative AI.
 
+## Live Application
+
+[![Launch App](https://img.shields.io/badge/Launch%20Application-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://cricket-shot-classification-v2.streamlit.app/)
+
+**Live Demo:** https://cricket-shot-classification-v2.streamlit.app/
+
+Deployed on Streamlit Community Cloud with CPU-based inference.
+
 ## Project at a glance
 
 | Item | Result |
