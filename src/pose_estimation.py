@@ -13,6 +13,7 @@ import torch
 import time
 import threading
 from .media_display import verified_mp4, png_bytes
+from .video_preprocessing import frame_for_processing
 
 EDGES = [(0,1),(0,2),(1,3),(2,4),(5,6),(5,7),(7,9),(6,8),(8,10),
          (5,11),(6,12),(11,12),(11,13),(13,15),(12,14),(14,16)]
@@ -62,6 +63,7 @@ def manual_candidates(path, estimator, meta, imgsz=640, progress=None):
         ok, frame = cap.read()
         if not ok:
             raise ValueError('Could not decode the first frame.')
+        frame = frame_for_processing(frame, meta)
         det = estimator.detect(frame, imgsz)
     finally:
         cap.release()
@@ -140,6 +142,7 @@ def encode_comparison(path, estimator, selected_box, meta, progress=None, imgsz=
             for i in range(count):
                 ok,frame=cap.read()
                 if not ok:raise ValueError('Pose decode ended earlier than classification decode')
+                frame=frame_for_processing(frame, meta)
                 original=display_frame(frame); annotated=frame.copy()
                 row={'frame':i+1,'time_seconds':round(i/fps,4),'status':'tracking_lost','valid_joints':0,'left_elbow':None,'right_elbow':None,'left_knee':None,'right_knee':None}
                 # Allow short detection gaps; never draw an invented pose.

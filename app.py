@@ -5,7 +5,7 @@ from pathlib import Path
 import streamlit as st
 from src.inference import Predictor
 from src.cloud_setup import prepare_cloud_model
-from src.video_preprocessing import preprocess, original_samples
+from src.video_preprocessing import preprocess, original_samples, validate_source_resolution
 from src.pose_estimation import PoseEstimator, manual_candidates, encode_comparison, MAX_POSE_FRAMES
 from src.explainability import explain
 from src.media_display import h264_preview, png_bytes, show_media
@@ -45,27 +45,28 @@ with st.sidebar:
     st.markdown('1. Upload a clip\n2. Classify the shot\n3. Inspect Grad-CAM\n4. Select batter and track pose')
     st.write(f'Device: {predictor.device}'); st.caption('Previously examined test partition; not an independent external benchmark.')
 st.markdown('<div class="cs-section">01 / VIDEO WORKSPACE</div>', unsafe_allow_html=True)
-st.info('Cloud demo: use a short single-shot clip (up to 20 MiB, 300 frames, 1080p). CPU inference and skeleton generation may take time. This model does not detect whether a clip contains cricket or multiple shots.')
+st.info('Cloud demo: use a short single-shot clip (up to 20 MiB, 300 frames, 4K UHD equivalent). High-resolution frames are automatically resized to 1080p-equivalent pixel area before analysis. CPU inference and skeleton generation may take time. This model does not detect whether a clip contains cricket or multiple shots.')
 file=st.file_uploader('Upload a video',type=['mp4','avi','mov','mkv','webm'])
 if file is None:
     for key in ('result','cam','pose_candidates','pose_output','token','batter_choice','preview','preview_error'): st.session_state.pop(key,None)
     st.stop()
 if file.size>predictor.config['max_upload_bytes']:
     st.error(f"Maximum upload size is {predictor.config['max_upload_bytes'] // (1024**2)} MiB."); st.stop()
-data=file.getvalue(); token='manual-batter-v1:'+hashlib.sha256(data).hexdigest()
+data=file.getvalue(); token='cloud-auto-resize-v2:'+hashlib.sha256(data).hexdigest()
 if st.session_state.get('token')!=token:
     for key in ('result','cam','pose_candidates','pose_output','batter_choice','preview','preview_error'): st.session_state.pop(key,None)
     st.session_state['token']=token
-# Convert a separate preview; the classifier always receives the untouched upload.
+# Preview is bounded; classification, CAM and pose share per-frame processing geometry.
 if 'preview' not in st.session_state and 'preview_error' not in st.session_state:
     try:
         with st.spinner('Preparing browser-compatible video preview...'), tempfile.TemporaryDirectory() as d:
             path=Path(d)/('upload'+Path(file.name).suffix.lower()); path.write_bytes(data)
+            validate_source_resolution(path,predictor.config)
             st.session_state['preview']=h264_preview(path,Path(d)/'preview.mp4')
     except Exception as exc:
         st.session_state['preview_error']=str(exc)
 if 'preview' in st.session_state:
-    show_media(st,st.session_state['preview'],'video/mp4','Browser-compatible preview (silent; first 15 seconds maximum).','original_preview.mp4')
+    show_media(st,st.session_state['preview'],'video/mp4','Browser-compatible preview (silent; up to 15 seconds or 300 frames).','original_preview.mp4')
 else:
     st.warning('Preview failed: '+st.session_state['preview_error']+'. Classification can still work.')
     if st.button('Retry preview'):
@@ -83,6 +84,8 @@ if st.button('Classify shot',type='primary'):
     except Exception as exc: st.error(f'Classification failed: {exc}')
 if 'result' in st.session_state:
     clip,meta,result,elapsed=st.session_state['result']
+    if meta.get('resolution_resized'):
+        st.info(f"Automatically resized {meta['source_width']} × {meta['source_height']} to {meta['width']} × {meta['height']} for analysis. The uploaded video is unchanged.")
     a,b,c=st.columns(3); a.metric('Predicted shot',result['predicted_class'].replace('_',' ').title()); b.metric('Model confidence',f"{result['confidence']:.1%}"); c.metric('End-to-end time',f'{elapsed:.2f} s')
     st.markdown('<div class="cs-section">02 / ANALYSIS WORKSPACE</div>', unsafe_allow_html=True)
     predictions_tab, explain_tab, pose_tab = st.tabs(['Shot probabilities', 'Grad-CAM explanation', 'Batter pose & movement'])
@@ -111,7 +114,7 @@ if 'result' in st.session_state:
             except Exception as exc: st.error(f'Explanation failed: {exc}')
         if 'cam' in st.session_state:
             cam=st.session_state['cam']
-            show_media(st,cam['png'],'image/png','Six original-frame positions; full-precision Grad-CAM','gradcam.png',height=540)
+            show_media(st,cam['png'],'image/png','Six sampled-frame positions; full-precision Grad-CAM','gradcam.png',height=540)
             if cam['zero_map']: st.warning('No positive activation map for this target.')
             if cam['fp32_predicted_index']!=result['predicted_index']: st.warning('Full-precision prediction differs from mixed precision.')
             st.caption('Sharper source frames do not increase the spatial resolution of the model activation map.')

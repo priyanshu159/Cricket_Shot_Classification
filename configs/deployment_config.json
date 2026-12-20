@@ -40,5 +40,7 @@
   "sampling": "uniform_floor_including_endpoints",
   "resize": "direct_square_INTER_AREA",
   "color": "RGB",
-  "short_video_policy": "repeat_uniform_indices"
+  "short_video_policy": "repeat_uniform_indices",
+  "max_source_pixels": 8294400,
+  "max_source_dimension": 4096
 }
