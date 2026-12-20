@@ -1,0 +1,11 @@
+class_name,support,correct,incorrect,false_positives,error_rate
+cover,25,21,4,11,0.16
+defense,25,23,2,1,0.08
+flick,25,16,9,3,0.36
+hook,25,23,2,1,0.08
+late_cut,25,20,5,3,0.2
+lofted,25,23,2,4,0.08
+pull,25,20,5,5,0.2
+square_cut,24,19,5,5,0.20833333333333334
+straight,25,22,3,3,0.12
+sweep,25,24,1,2,0.04

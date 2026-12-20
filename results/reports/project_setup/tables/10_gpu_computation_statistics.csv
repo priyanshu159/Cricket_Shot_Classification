@@ -1,0 +1,8 @@
+parameter,value
+input_video_shape,"[1, 3, 8, 112, 112]"
+conv3d_output_shape,"[1, 8, 8, 112, 112]"
+amp_output_dtype,torch.float16
+final_gradient_scale,128.0
+peak_allocated_memory_mib,30.28
+peak_reserved_memory_mib,44.0
+execution_time_seconds,1.608

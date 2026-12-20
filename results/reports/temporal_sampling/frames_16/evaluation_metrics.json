@@ -1,0 +1,17 @@
+{
+  "frames": 16,
+  "epochs": 24,
+  "best_epoch": 17,
+  "loss": 1.1832898540225456,
+  "accuracy": 0.7560975609756098,
+  "macro_f1": 0.7565909690788397,
+  "macro_precision": 0.761510590858417,
+  "macro_recall": 0.7565000000000001,
+  "training_seconds": 5870.864943899913,
+  "physical_batch_size": 2,
+  "effective_batch_size": 4,
+  "peak_allocated_mib": 992.98779296875,
+  "best_model": "models/temporal_sampling/frames_16/best_model.pth",
+  "best_model_sha256": "d948e18e3b79a54b2a81cbc1f4af5b3d133f748d699739214ec26f5b806c4bdb",
+  "test_evaluated": false
+}

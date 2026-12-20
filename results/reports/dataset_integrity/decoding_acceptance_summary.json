@@ -1,0 +1,70 @@
+{
+    "repository_id": "rokmr/cricket-shot",
+    "pinned_revision": "d8ef77a54f1612a42a0ab49f732e49baf9c3cef8",
+    "created_at_utc": "2026-12-08T12:24:58.813706+00:00",
+    "total_original_videos": 1750,
+    "original_strict_pass_count": 1433,
+    "additional_consistent_count": 312,
+    "timestamp_resolved_count": 5,
+    "accepted_videos": 1750,
+    "rejected_videos": 0,
+    "acceptance_percentage": 100.0,
+    "acceptance_policy": {
+        "minimum_usable_frames": 16,
+        "valid_metadata_required": true,
+        "valid_frame_structure_required": true,
+        "exact_count_or_corroborated_decoding_required": true,
+        "timestamp_normalization_allowed_for_verification": true,
+        "original_reported_frame_count_preserved": true,
+        "sampling_uses_actual_decoded_frame_count": true,
+        "raw_video_modification_allowed": false,
+        "unresolved_decoding_errors_excluded_logically": true
+    },
+    "ffmpeg_summary_sha256": "df7e03e300b7153acdd2cfe5c10b08df3679681d0deb780692e539d73bedbdc1",
+    "artifacts": [
+        {
+            "relative_path": "results/reports/dataset_integrity/timestamp_normalized_verification.csv",
+            "rows": 5,
+            "sha256": "b17406254dade734291237d804ce61f98d80b3a5225af1dbb547ca4805766d72"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/quality_verified_inventory.csv",
+            "rows": 1750,
+            "sha256": "560731242c4e073dc1083f1b6bbb283ac466e27ecde31b7e9e42ec151046113c"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/accepted_quality_videos.csv",
+            "rows": 1750,
+            "sha256": "560731242c4e073dc1083f1b6bbb283ac466e27ecde31b7e9e42ec151046113c"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/rejected_quality_videos.csv",
+            "rows": 0,
+            "sha256": "5fc6648f2376b7aaa7ce79077b29002bcd9d95623c8a8a086aac9c1e350af0cd"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/quality_status_summary.csv",
+            "rows": 3,
+            "sha256": "ebf36944004af374d17ce45352251aa84e176264e1b0668fd1a615fd4c3ad9ff"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/quality_split_summary.csv",
+            "rows": 3,
+            "sha256": "9353ddf18d7b80b88aed5de8707ce05313c718a648340dc506d10453df95a9c9"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/quality_class_summary.csv",
+            "rows": 10,
+            "sha256": "2b1c5015a3b2b6b8ed2c7e682b1a5f0e9cea368a51c3cd708d9062c678cb44c2"
+        }
+    ],
+    "elapsed_seconds": 1.8,
+    "readiness": {
+        "decoding_acceptance_policy_finalized": true,
+        "video_quality_analysis_completed": true,
+        "duplicate_analysis_allowed": true,
+        "duplicate_analysis_completed": false,
+        "clean_dataset_manifest_created": false,
+        "model_training_allowed": false
+    }
+}

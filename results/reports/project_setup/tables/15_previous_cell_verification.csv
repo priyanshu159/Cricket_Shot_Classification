@@ -1,0 +1,9 @@
+check,passed,status
+Directory verification,True,PASSED
+File verification,True,PASSED
+Dependency verification,True,PASSED
+Hardware resource verification,True,PASSED
+GPU computation verification,True,PASSED
+Reproducibility verification,True,PASSED
+Configuration verification,True,PASSED
+Configuration JSON verification,True,PASSED

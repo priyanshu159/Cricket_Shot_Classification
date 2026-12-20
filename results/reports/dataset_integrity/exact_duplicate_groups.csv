@@ -1,0 +1,11 @@
+duplicate_group_id,sha256,group_size,redundant_copies,file_size_bytes,number_of_splits,splits,number_of_classes,class_names
+EXACT_0001,046ae97205eb7ede1f94f9becfa708b988a5aba74f2a6dc3ee8e5ee19a52674f,2,1,1596384,2,"train, val",1,square_cut
+EXACT_0002,15f4edb944e7472760d20e13fc804fe256d4e4e1164e1b0845904bd96010eda9,2,1,465288,1,train,1,square_cut
+EXACT_0003,23f63bb53b143e473cff3d3932e3e95d794b40c1bdd3a97ac9298b15764ae294,2,1,1076774,1,train,1,square_cut
+EXACT_0004,4ba9d2b7a211af39d3d3dada3f62900441ddc681dd9b374028cc85eb0cf5bea7,2,1,1318062,2,"test, train",1,square_cut
+EXACT_0005,56a1875b8f50ccf1bbe18957aa2b99ff77f52dead2af96908f0528a5e539834e,2,1,995532,1,train,1,defense
+EXACT_0006,9e6199f2981cdf04785f67d808d48258015a490ba8836902bdb2ece425120460,2,1,1314260,2,"test, train",1,defense
+EXACT_0007,b370e13464d625151cfa6ea9a6d0a481f3ff3c0237ca22ca174491f183af764a,2,1,691586,1,train,1,square_cut
+EXACT_0008,bb471ba44a6a119aa189eef0d72bd12fde5987e1c94956c5b5038a078547b833,2,1,2543268,1,test,1,square_cut
+EXACT_0009,d49aff82b4732bc02b134e9287f74d8b9a0d871b17dc2df3d447653ad4784cbe,2,1,1804340,1,train,1,square_cut
+EXACT_0010,e104c904b768831f3319411752e1b0a83a4db76329ad206d7635b7f5aeba3f56,2,1,1474160,1,train,1,square_cut

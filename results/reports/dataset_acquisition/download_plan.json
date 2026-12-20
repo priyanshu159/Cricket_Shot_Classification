@@ -1,0 +1,210 @@
+{
+    "plan_version": 1,
+    "created_at_utc": "2026-12-04T19:35:22.511455+00:00",
+    "repository_id": "rokmr/cricket-shot",
+    "repository_type": "dataset",
+    "pinned_revision": "d8ef77a54f1612a42a0ab49f732e49baf9c3cef8",
+    "files": [
+        {
+            "filename": "cricketshot.tar.gz",
+            "repository_id": "rokmr/cricket-shot",
+            "revision": "d8ef77a54f1612a42a0ab49f732e49baf9c3cef8",
+            "download_url": "https://huggingface.co/datasets/rokmr/cricket-shot/resolve/d8ef77a54f1612a42a0ab49f732e49baf9c3cef8/cricketshot.tar.gz",
+            "size_bytes": 2889104767,
+            "size_mib": 2755.27,
+            "size_gib": 2.6907,
+            "size_gb": 2.8891,
+            "is_lfs": true,
+            "remote_etag": "0fef3aa8d6a69ef9e868aff62a00c8017d7259bce4bd3afdafb59687e20c3d8a",
+            "git_blob_id": "51a7602214afa7ad209208b70c28e6d115b6ebc9",
+            "lfs_sha256": "0fef3aa8d6a69ef9e868aff62a00c8017d7259bce4bd3afdafb59687e20c3d8a",
+            "integrity_method": "sha256",
+            "expected_integrity_hash": "0fef3aa8d6a69ef9e868aff62a00c8017d7259bce4bd3afdafb59687e20c3d8a"
+        },
+        {
+            "filename": "class_mapping.json",
+            "repository_id": "rokmr/cricket-shot",
+            "revision": "d8ef77a54f1612a42a0ab49f732e49baf9c3cef8",
+            "download_url": "https://huggingface.co/datasets/rokmr/cricket-shot/resolve/d8ef77a54f1612a42a0ab49f732e49baf9c3cef8/class_mapping.json",
+            "size_bytes": 195,
+            "size_mib": 0.0,
+            "size_gib": 0.0,
+            "size_gb": 0.0,
+            "is_lfs": false,
+            "remote_etag": "722d88d1eb2cc18257063850248afb9da5d1ade0",
+            "git_blob_id": "722d88d1eb2cc18257063850248afb9da5d1ade0",
+            "lfs_sha256": null,
+            "integrity_method": "git_blob_sha1",
+            "expected_integrity_hash": "722d88d1eb2cc18257063850248afb9da5d1ade0"
+        }
+    ],
+    "storage_plan": {
+        "archive_size_bytes": 2889104767,
+        "class_mapping_size_bytes": 195,
+        "total_download_bytes": 2889104962,
+        "estimated_expansion_factor": 3.0,
+        "estimated_extracted_bytes": 8667314301,
+        "temporary_download_buffer_bytes": 2889104962,
+        "safety_buffer_bytes": 5368709120,
+        "preliminary_storage_bytes": 19814233345,
+        "minimum_project_storage_bytes": 16106127360,
+        "required_planning_storage_bytes": 19814233345,
+        "available_storage_bytes": 166240571392,
+        "available_ram_gib": 1.67,
+        "exact_uncompressed_size_verified": false,
+        "extraction_allowed": false
+    },
+    "project_configuration_sha256": "b1e9dba4c34243ee2d23f721e7efc8cfbfd7a52cae8d1f9ba594db52692ba2c7",
+    "requirements_sha256": "8ca875c7d743b02ba9e9bf44ba91fd0c15a5f167d43ac24ac2d33876f73e7a61",
+    "repository_provenance_sha256": "028e005d7f9d425360e13fb0cf2b251a8f7aad39cec3190b2970991b380f3f24",
+    "verification": {
+        "total_checks": 27,
+        "passed_checks": 27,
+        "failed_checks": 0,
+        "records": [
+            {
+                "check": "Repository file metadata paths unique",
+                "passed": true,
+                "details": ""
+            },
+            {
+                "check": "Required dataset file metadata available",
+                "passed": true,
+                "details": ""
+            },
+            {
+                "check": "cricketshot.tar.gz: pinned revision matches",
+                "passed": true,
+                "details": "Remote commit: d8ef77a54f1612a42a0ab49f732e49baf9c3cef8"
+            },
+            {
+                "check": "cricketshot.tar.gz: valid remote size",
+                "passed": true,
+                "details": ""
+            },
+            {
+                "check": "cricketshot.tar.gz: saved and remote sizes match",
+                "passed": true,
+                "details": "Saved: 2889104767, Remote: 2889104767"
+            },
+            {
+                "check": "cricketshot.tar.gz: valid integrity identifier",
+                "passed": true,
+                "details": ""
+            },
+            {
+                "check": "cricketshot.tar.gz: remote ETag matches saved hash",
+                "passed": true,
+                "details": "ETag: 0fef3aa8d6a69ef9e868aff62a00c8017d7259bce4bd3afdafb59687e20c3d8a, Expected: 0fef3aa8d6a69ef9e868aff62a00c8017d7259bce4bd3afdafb59687e20c3d8a"
+            },
+            {
+                "check": "class_mapping.json: pinned revision matches",
+                "passed": true,
+                "details": "Remote commit: d8ef77a54f1612a42a0ab49f732e49baf9c3cef8"
+            },
+            {
+                "check": "class_mapping.json: valid remote size",
+                "passed": true,
+                "details": ""
+            },
+            {
+                "check": "class_mapping.json: saved and remote sizes match",
+                "passed": true,
+                "details": "Saved: 195, Remote: 195"
+            },
+            {
+                "check": "class_mapping.json: valid integrity identifier",
+                "passed": true,
+                "details": ""
+            },
+            {
+                "check": "class_mapping.json: remote ETag matches saved hash",
+                "passed": true,
+                "details": "ETag: 722d88d1eb2cc18257063850248afb9da5d1ade0, Expected: 722d88d1eb2cc18257063850248afb9da5d1ade0"
+            },
+            {
+                "check": "Dataset archive has remote SHA-256 reference",
+                "passed": true,
+                "details": ""
+            },
+            {
+                "check": "Class mapping file size is reasonable",
+                "passed": true,
+                "details": ""
+            },
+            {
+                "check": "Project minimum free storage available",
+                "passed": true,
+                "details": ""
+            },
+            {
+                "check": "Dataset download storage available",
+                "passed": true,
+                "details": ""
+            },
+            {
+                "check": "Preliminary acquisition storage available",
+                "passed": true,
+                "details": ""
+            },
+            {
+                "check": "Archive destination directory available",
+                "passed": true,
+                "details": ""
+            },
+            {
+                "check": "Extraction destination directory available",
+                "passed": true,
+                "details": ""
+            },
+            {
+                "check": "Archive destination inside project",
+                "passed": true,
+                "details": ""
+            },
+            {
+                "check": "Class mapping destination inside project",
+                "passed": true,
+                "details": ""
+            },
+            {
+                "check": "Archive has not already been downloaded",
+                "passed": true,
+                "details": ""
+            },
+            {
+                "check": "Class mapping has not already been downloaded",
+                "passed": true,
+                "details": ""
+            },
+            {
+                "check": "Extracted dataset does not already exist",
+                "passed": true,
+                "details": ""
+            },
+            {
+                "check": "Original project configuration unchanged",
+                "passed": true,
+                "details": ""
+            },
+            {
+                "check": "Requirements file unchanged",
+                "passed": true,
+                "details": ""
+            },
+            {
+                "check": "Repository provenance unchanged",
+                "passed": true,
+                "details": ""
+            }
+        ]
+    },
+    "readiness": {
+        "remote_metadata_verified": true,
+        "preliminary_storage_verified": true,
+        "download_allowed": true,
+        "download_completed": false,
+        "archive_integrity_verified": false,
+        "extraction_allowed": false
+    }
+}

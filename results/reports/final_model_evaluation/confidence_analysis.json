@@ -1,0 +1,7 @@
+{
+  "ece_10_equal_width_bins": 0.05930442383969164,
+  "multiclass_brier_score": 0.2179438305917688,
+  "mean_confidence": 0.9047529101371765,
+  "mean_correct_confidence": 0.9395169615745544,
+  "mean_incorrect_confidence": 0.7117209434509277
+}

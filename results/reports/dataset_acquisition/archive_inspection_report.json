@@ -1,0 +1,430 @@
+{
+    "report_version": 1,
+    "inspected_at_utc": "2026-12-04T19:51:56.328827+00:00",
+    "repository_id": "rokmr/cricket-shot",
+    "pinned_revision": "d8ef77a54f1612a42a0ab49f732e49baf9c3cef8",
+    "archive_sha256": "0fef3aa8d6a69ef9e868aff62a00c8017d7259bce4bd3afdafb59687e20c3d8a",
+    "file_integrity_report_sha256": "0ecc691bd95474ded601aefad523b57068a105a9364a116582a2f371f25c9756",
+    "archive_statistics": {
+        "total_members": 3576,
+        "regular_files": 3542,
+        "directories": 34,
+        "category_counts": {
+            "appledouble_metadata": 1788,
+            "directory": 34,
+            "other_os_metadata": 4,
+            "video_candidate": 1750
+        },
+        "video_candidates": 1750,
+        "confirmed_appledouble_files": 1788,
+        "suspicious_metadata_files": 0,
+        "empty_video_candidates": 0
+    },
+    "dataset_structure": {
+        "top_level_entries": [
+            "._cricketshot",
+            "cricketshot"
+        ],
+        "dataset_root_prefix": "cricketshot",
+        "detected_splits": [
+            "test",
+            "train",
+            "val"
+        ],
+        "video_candidate_split_counts": {
+            "val": 250,
+            "train": 1250,
+            "test": 250
+        },
+        "detected_class_names": [
+            "cover",
+            "defense",
+            "flick",
+            "hook",
+            "late_cut",
+            "lofted",
+            "pull",
+            "square_cut",
+            "straight",
+            "sweep"
+        ],
+        "detected_class_count": 10,
+        "split_class_counts": [
+            {
+                "split": "test",
+                "class_name": "cover",
+                "count": 25
+            },
+            {
+                "split": "test",
+                "class_name": "defense",
+                "count": 25
+            },
+            {
+                "split": "test",
+                "class_name": "flick",
+                "count": 25
+            },
+            {
+                "split": "test",
+                "class_name": "hook",
+                "count": 25
+            },
+            {
+                "split": "test",
+                "class_name": "late_cut",
+                "count": 25
+            },
+            {
+                "split": "test",
+                "class_name": "lofted",
+                "count": 25
+            },
+            {
+                "split": "test",
+                "class_name": "pull",
+                "count": 25
+            },
+            {
+                "split": "test",
+                "class_name": "square_cut",
+                "count": 25
+            },
+            {
+                "split": "test",
+                "class_name": "straight",
+                "count": 25
+            },
+            {
+                "split": "test",
+                "class_name": "sweep",
+                "count": 25
+            },
+            {
+                "split": "train",
+                "class_name": "cover",
+                "count": 125
+            },
+            {
+                "split": "train",
+                "class_name": "defense",
+                "count": 125
+            },
+            {
+                "split": "train",
+                "class_name": "flick",
+                "count": 125
+            },
+            {
+                "split": "train",
+                "class_name": "hook",
+                "count": 125
+            },
+            {
+                "split": "train",
+                "class_name": "late_cut",
+                "count": 125
+            },
+            {
+                "split": "train",
+                "class_name": "lofted",
+                "count": 125
+            },
+            {
+                "split": "train",
+                "class_name": "pull",
+                "count": 125
+            },
+            {
+                "split": "train",
+                "class_name": "square_cut",
+                "count": 125
+            },
+            {
+                "split": "train",
+                "class_name": "straight",
+                "count": 125
+            },
+            {
+                "split": "train",
+                "class_name": "sweep",
+                "count": 125
+            },
+            {
+                "split": "val",
+                "class_name": "cover",
+                "count": 25
+            },
+            {
+                "split": "val",
+                "class_name": "defense",
+                "count": 25
+            },
+            {
+                "split": "val",
+                "class_name": "flick",
+                "count": 25
+            },
+            {
+                "split": "val",
+                "class_name": "hook",
+                "count": 25
+            },
+            {
+                "split": "val",
+                "class_name": "late_cut",
+                "count": 25
+            },
+            {
+                "split": "val",
+                "class_name": "lofted",
+                "count": 25
+            },
+            {
+                "split": "val",
+                "class_name": "pull",
+                "count": 25
+            },
+            {
+                "split": "val",
+                "class_name": "square_cut",
+                "count": 25
+            },
+            {
+                "split": "val",
+                "class_name": "straight",
+                "count": 25
+            },
+            {
+                "split": "val",
+                "class_name": "sweep",
+                "count": 25
+            }
+        ],
+        "layout_errors": []
+    },
+    "appledouble_metadata": {
+        "expected_signature": "00051607",
+        "confirmed_file_count": 1788,
+        "total_size_bytes": 291372,
+        "signature_counts": {
+            "00051607": 1788
+        },
+        "filename_and_signature_required": true
+    },
+    "safety": {
+        "unsafe_member_count": 0,
+        "duplicate_member_path_count": 0,
+        "case_collision_count": 0,
+        "file_directory_conflict_count": 0,
+        "gzip_stream_verified": true,
+        "archive_unchanged": true
+    },
+    "storage_plan": {
+        "compressed_archive_bytes": 2889104767,
+        "total_uncompressed_member_bytes": 2948068303,
+        "video_candidate_bytes": 2947746195,
+        "confirmed_appledouble_bytes": 291372,
+        "safety_buffer_bytes": 5368709120,
+        "required_extraction_storage_bytes": 8316777423,
+        "available_extraction_storage_bytes": 163351252992,
+        "compression_expansion_ratio": 1.020409
+    },
+    "verification": {
+        "total_checks": 28,
+        "passed_checks": 28,
+        "failed_checks": 0,
+        "elapsed_seconds": 35.298,
+        "records": [
+            {
+                "check": "Archive file size unchanged",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "Archive SHA-256 unchanged",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "Archive SHA-256 matches remote reference",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "Extracted dataset does not exist",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "Archive is inside the project download directory",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "Archive contains members",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "Full gzip stream successfully consumed",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "Archive unchanged during inspection",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "No unsafe archive members",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "No duplicate archive member paths",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "No case-insensitive path collisions",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "No file-directory path conflicts",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "No unsupported member types",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "No unresolved metadata candidates",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "No empty video candidates",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "Single consistent dataset root detected",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "All video directory layouts recognized",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "All expected dataset splits detected",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "Expected original split counts match",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "Expected original video candidate count matches",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "Expected number of class directories detected",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "Expected class balance within each split",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "Uncompressed archive size is positive",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "Sufficient extraction storage available",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "Original archive SHA-256 remains unchanged",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "No dataset files extracted",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "Clean manifest not yet created",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "Protected configuration and provenance unchanged",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            }
+        ]
+    },
+    "artifacts": {
+        "archive_inventory": {
+            "relative_path": "results/reports/dataset_acquisition/archive_member_inventory.csv",
+            "sha256": "7a17d0334b48072262467916f5ff2b5088a1c04fec60849bac23293a27600ef8"
+        },
+        "archive_safety_checks": {
+            "relative_path": "results/reports/dataset_acquisition/archive_safety_checks.csv",
+            "sha256": "18b4b38b4c3b999babe4d600cd39c6b4aa08bd4d58bb2d025989082ab5fd60d1"
+        }
+    },
+    "readiness": {
+        "archive_inspected": true,
+        "archive_safety_verified": true,
+        "uncompressed_member_size_calculated": true,
+        "extraction_allowed": true,
+        "dataset_extracted": false,
+        "video_decoding_verified": false,
+        "official_class_mapping_verified": false,
+        "dataset_integrity_verified": false,
+        "model_training_allowed": false
+    }
+}

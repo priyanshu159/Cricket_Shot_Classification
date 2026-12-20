@@ -1,0 +1,4 @@
+split,video_count,class_count,total_size_bytes,total_size_mib,percentage_of_dataset,expected_video_count,distribution_verified
+train,1250,10,2075992568,1979.8208,71.4286,1250,True
+val,250,10,435468803,415.2954,14.2857,250,True
+test,250,10,436284824,416.0736,14.2857,250,True

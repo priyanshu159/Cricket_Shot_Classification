@@ -1,0 +1,67 @@
+{
+    "created_at_utc": "2026-12-08T13:37:31.635034+00:00",
+    "total_candidate_pairs": 163,
+    "unique_candidate_videos": 261,
+    "high_confidence_duplicates": 6,
+    "possible_shared_source_pairs": 110,
+    "insufficient_evidence_pairs": 47,
+    "potential_label_conflicts": 0,
+    "potential_cross_split_leakage": 57,
+    "configuration": {
+        "frames_per_video": 24,
+        "image_size": 96,
+        "high_ssim_threshold": 0.9,
+        "moderate_ssim_threshold": 0.8,
+        "high_match_ratio": 0.8,
+        "moderate_match_ratio": 0.5,
+        "temporal_matching": "ordered_one_to_one",
+        "manual_intervention": false
+    },
+    "screening_summary_sha256": "6b1543436acaafdbdb6488936a3478fc840ae60dee0572b8ecda3aac1b019623",
+    "artifacts": [
+        {
+            "relative_path": "results/reports/dataset_integrity/automated_near_duplicate_results.csv",
+            "rows": 163,
+            "sha256": "f1240ca38e9f2369b9add027f8012e53c6fab708e069a153624893f6fd534e33"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/high_confidence_near_duplicates.csv",
+            "rows": 6,
+            "sha256": "d84100fd0057e45ceb0ce09818f3e83c15661708a1b431933535fb6cc6b83ebc"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/possible_shared_source_pairs.csv",
+            "rows": 110,
+            "sha256": "7165caa59ee59ab91b8342e4cd112426dbb9556eda53e553f601dbc18ba4cf93"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/insufficient_similarity_evidence.csv",
+            "rows": 47,
+            "sha256": "74feec396d1c8b6786dd8b227bdeb5e174e27e4eb646639ad69043d291606b2f"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/automated_potential_label_conflicts.csv",
+            "rows": 0,
+            "sha256": "6d3698c538aab17523eccf15e24f629583a68a65ec5b294a79f6dc5fe184c7a6"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/automated_potential_cross_split_leakage.csv",
+            "rows": 57,
+            "sha256": "22f503d3b15ed69935ec4e1e75ce92545883b0d7a07dea82734b328005851634"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/automated_verification_distribution.csv",
+            "rows": 3,
+            "sha256": "abdc97240c45df20c09a48f97497348f4ec408997b321afea10900df1e10a7fe"
+        }
+    ],
+    "elapsed_seconds": 278.793,
+    "readiness": {
+        "automated_verification_completed": true,
+        "near_duplicate_screening_completed": true,
+        "shared_source_confirmed": false,
+        "dataset_cleaning_allowed": true,
+        "clean_dataset_manifest_created": false,
+        "model_training_allowed": false
+    }
+}

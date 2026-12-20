@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "decoder": "opencv_sequential",
+  "opencv_version": "4.11.0",
+  "sampling": "uniform_floor_including_endpoints",
+  "resize": "direct_square_INTER_AREA",
+  "color": "RGB",
+  "dtype": "uint8",
+  "layout": "THWC",
+  "short_video_policy": "repeat_uniform_indices"
+}

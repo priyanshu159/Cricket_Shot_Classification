@@ -1,0 +1,53 @@
+{
+    "created_at_utc": "2026-12-08T13:42:06.878055+00:00",
+    "original_videos": 1750,
+    "retained_videos": 1682,
+    "excluded_videos": 68,
+    "number_of_classes": 10,
+    "split_counts": {
+        "train": 1187,
+        "val": 246,
+        "test": 249
+    },
+    "minimum_usable_frames": 25,
+    "maximum_usable_frames": 227,
+    "frame_count_policy": "actual_decoded_frame_count",
+    "duration_policy": "estimated_decoded_frames_divided_by_fps",
+    "original_metadata_preserved": true,
+    "original_inventory_sha256": "354c9aeb6bb4e09495873f228497c07f338112715d623f46346fad99243c9ac6",
+    "cleaning_summary_sha256": "1c9f87334a1685302116028b8bd62d76b0f51cb047eef5c799c33ad666a2e390",
+    "artifacts": [
+        {
+            "relative_path": "data/manifests/clean_dataset_manifest.csv",
+            "rows": 1682,
+            "sha256": "c371dbccdc22818258ce9f9d0baae04ca5a1d19dd2c88e7201abaee29949ef12"
+        },
+        {
+            "relative_path": "data/manifests/excluded_dataset_files.csv",
+            "rows": 68,
+            "sha256": "14bb1965151f0a3f5f0ec9786e1cdbf34a45dc3e1aabd07713b2baf9de826ca2"
+        },
+        {
+            "relative_path": "data/manifests/train_manifest.csv",
+            "rows": 1187,
+            "sha256": "7e259ee156627e42f6aa342db46295f08331b8e5d85ca4c12e3768356274b024"
+        },
+        {
+            "relative_path": "data/manifests/val_manifest.csv",
+            "rows": 246,
+            "sha256": "a3b979dc91003db7173b09d8dbac3ccc38bd1304e8943b7a22ff03ccacca2a95"
+        },
+        {
+            "relative_path": "data/manifests/test_manifest.csv",
+            "rows": 249,
+            "sha256": "1ebd3892ce04840ead3f9616bfe5bdb03b265d7ef92c15868eafa1d3d7ea9b21"
+        }
+    ],
+    "readiness": {
+        "clean_dataset_manifest_created": true,
+        "split_manifests_created": true,
+        "dataset_distribution_analysis_allowed": true,
+        "final_integrity_verification_completed": false,
+        "model_training_allowed": false
+    }
+}

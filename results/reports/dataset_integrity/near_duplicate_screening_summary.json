@@ -1,0 +1,110 @@
+{
+    "repository_id": "rokmr/cricket-shot",
+    "pinned_revision": "d8ef77a54f1612a42a0ab49f732e49baf9c3cef8",
+    "created_at_utc": "2026-12-08T13:00:19.418747+00:00",
+    "total_videos_screened": 1750,
+    "total_possible_pairs": 1530375,
+    "exact_duplicate_pairs_skipped": 10,
+    "nonexact_pairs_compared": 1530365,
+    "positive_control_pairs": 10,
+    "positive_controls_passed": 10,
+    "total_candidate_pairs": 163,
+    "within_split_candidates": 90,
+    "cross_split_candidates": 73,
+    "same_label_candidates": 149,
+    "different_label_candidates": 14,
+    "unique_candidate_videos": 261,
+    "unique_cross_split_candidate_videos": 134,
+    "candidate_type_distribution": {
+        "ALIGNED_VISUAL_SIMILARITY": 23,
+        "SHIFTED_VISUAL_SIMILARITY": 32,
+        "UNORDERED_VISUAL_OVERLAP": 108
+    },
+    "split_candidate_distribution": {
+        "train_train": 87,
+        "train_val": 46,
+        "train_test": 23,
+        "val_val": 1,
+        "val_test": 4,
+        "test_test": 2
+    },
+    "screening_configuration": {
+        "phash_threshold": 10,
+        "dhash_threshold": 12,
+        "minimum_aligned_matches": 9,
+        "maximum_temporal_shift": 3,
+        "minimum_shifted_match_ratio": 0.75,
+        "minimum_unordered_matches": 8,
+        "minimum_distinct_matches": 8,
+        "batch_size": 128
+    },
+    "fingerprint_summary_sha256": "e57d0e31e365b11ee3e36ede7e9c9c0c164f2536c01f253223ea11c14fdb45a0",
+    "artifacts": [
+        {
+            "relative_path": "results/reports/dataset_integrity/near_duplicate_candidates.csv",
+            "rows": 163,
+            "sha256": "7cd235e24bd689a08248d8a7967a21bbe5a9ae22a566f031d1de8ff245f40b59"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/near_duplicate_within_split.csv",
+            "rows": 90,
+            "sha256": "4598852c238236336f90e45250b61d7650621b9b99c8d329b3269dfad21cb3cf"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/near_duplicate_cross_split.csv",
+            "rows": 73,
+            "sha256": "cf8061ee66fb33825cc4788d59e2c48fc4738301705ce4563aa1da135405ad63"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/near_duplicate_conflicting_labels.csv",
+            "rows": 14,
+            "sha256": "31b44fa804b1236e73c630444fc1e846745435d91e229b96bed393731b6e8987"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/near_duplicate_same_labels.csv",
+            "rows": 149,
+            "sha256": "57744033d849f0f371906d703e73620a6a8e9c373e7b7ae708ed2fdd3b6a24dc"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/near_duplicate_candidate_types.csv",
+            "rows": 3,
+            "sha256": "354c04250e201f2fd8b94117796931efdb3954b6bfa78f0c00794088e0426872"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/near_duplicate_split_summary.csv",
+            "rows": 6,
+            "sha256": "35e4f3cab431f84fbfc4e4f5f08f17dab69578c0c20334b47b46537e9b151940"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/near_duplicate_candidate_members.csv",
+            "rows": 261,
+            "sha256": "a525e4e60be28ca6d8bd39be7e88706a30f082a9b0f973d6495160e8d32c9d99"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/near_duplicate_member_distribution.csv",
+            "rows": 10,
+            "sha256": "1ce7d2d9151d9090b9498e0ef40a594d8f69fb1d97d7ad80276966749528c1d5"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/near_duplicate_positive_controls.csv",
+            "rows": 10,
+            "sha256": "471d54e59ffd7339cc9b4a8e15c7e3d1b216413038f002fda5e5ad12ed09927c"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/near_duplicate_review_template.csv",
+            "rows": 163,
+            "sha256": "3872676acc2feabc1e9db03d5fe52d101b83fd2eed3f03fcd24757d73dfa8fdd"
+        }
+    ],
+    "elapsed_seconds": 39.063,
+    "readiness": {
+        "fingerprint_comparison_completed": true,
+        "near_duplicate_screening_completed": true,
+        "manual_candidate_review_allowed": true,
+        "near_duplicate_analysis_completed": false,
+        "shared_source_analysis_completed": false,
+        "duplicate_removal_completed": false,
+        "clean_dataset_manifest_created": false,
+        "model_training_allowed": false
+    }
+}

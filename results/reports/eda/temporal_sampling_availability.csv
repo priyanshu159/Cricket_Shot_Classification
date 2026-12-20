@@ -1,0 +1,10 @@
+split,target_frames,videos,sufficient,insufficient
+train,8,1187,1187,0
+train,16,1187,1187,0
+train,32,1187,1174,13
+val,8,246,246,0
+val,16,246,246,0
+val,32,246,244,2
+test,8,249,249,0
+test,16,249,249,0
+test,32,249,246,3

@@ -1,0 +1,80 @@
+{
+    "repository_id": "rokmr/cricket-shot",
+    "pinned_revision": "d8ef77a54f1612a42a0ab49f732e49baf9c3cef8",
+    "opencv_version": "4.11.0",
+    "created_at_utc": "2026-12-08T12:01:44.164869+00:00",
+    "total_videos": 1750,
+    "successfully_opened": 1750,
+    "valid_metadata_count": 1750,
+    "invalid_metadata_count": 0,
+    "metadata_success_percentage": 100.0,
+    "minimum_frame_count": 25,
+    "maximum_frame_count": 229,
+    "mean_frame_count": 64.08628571428571,
+    "minimum_duration_seconds": 1.0,
+    "maximum_duration_seconds": 7.72,
+    "mean_duration_seconds": 2.542946723809524,
+    "unique_fps_values": 3,
+    "unique_resolutions": 3,
+    "original_inventory_sha256": "354c9aeb6bb4e09495873f228497c07f338112715d623f46346fad99243c9ac6",
+    "elapsed_seconds": 14.216,
+    "artifacts": [
+        {
+            "file_name": "video_metadata.csv",
+            "relative_path": "results/reports/dataset_integrity/video_metadata.csv",
+            "rows": 1750,
+            "sha256": "1fe3b923a8ba36e968086e536fa2a65b3c53dc09b64bc4038573fa1d8d7f3b77"
+        },
+        {
+            "file_name": "metadata_enriched_inventory.csv",
+            "relative_path": "results/reports/dataset_integrity/metadata_enriched_inventory.csv",
+            "rows": 1750,
+            "sha256": "2eb33edfd4e16fbcdc8f2c895dd71f673e1720cdb0eb276fa7981aa163371937"
+        },
+        {
+            "file_name": "invalid_video_metadata.csv",
+            "relative_path": "results/reports/dataset_integrity/invalid_video_metadata.csv",
+            "rows": 0,
+            "sha256": "140fb6393679566228ce531ded220ce1f9871121184de65e7abfba271600b4ac"
+        },
+        {
+            "file_name": "video_metadata_statistics.csv",
+            "relative_path": "results/reports/dataset_integrity/video_metadata_statistics.csv",
+            "rows": 6,
+            "sha256": "dd97032b1e3f385c34cf6676159bcf5ba93c461491306f85702faac5ce54ba09"
+        },
+        {
+            "file_name": "fps_distribution.csv",
+            "relative_path": "results/reports/dataset_integrity/fps_distribution.csv",
+            "rows": 3,
+            "sha256": "9909aabc6d3d7ac2baadfcd3d9f8fb2bd93d8bac320f445f9372d17e5f0bd2f0"
+        },
+        {
+            "file_name": "resolution_distribution.csv",
+            "relative_path": "results/reports/dataset_integrity/resolution_distribution.csv",
+            "rows": 3,
+            "sha256": "fdc47d7fa42516e5746936ef5e21c5f4dc66bdabe32a1e0e2c15abf10c870ec9"
+        },
+        {
+            "file_name": "codec_distribution.csv",
+            "relative_path": "results/reports/dataset_integrity/codec_distribution.csv",
+            "rows": 2,
+            "sha256": "fa08d77b605d580d0da2ae4d697fafa8114fbf3eaee769891da179c248fd7d58"
+        },
+        {
+            "file_name": "metadata_split_summary.csv",
+            "relative_path": "results/reports/dataset_integrity/metadata_split_summary.csv",
+            "rows": 3,
+            "sha256": "1e6b8ef7b0190e3b0353cd4ac9f8c1b4a8c835105853f6aa50f6a458d579c95e"
+        }
+    ],
+    "readiness": {
+        "metadata_extraction_completed": true,
+        "all_video_metadata_valid": true,
+        "video_decoding_analysis_allowed": true,
+        "video_decoding_verified": false,
+        "duplicate_analysis_completed": false,
+        "dataset_integrity_verified": false,
+        "model_training_allowed": false
+    }
+}

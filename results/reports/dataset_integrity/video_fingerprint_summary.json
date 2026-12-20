@@ -1,0 +1,71 @@
+{
+    "repository_id": "rokmr/cricket-shot",
+    "pinned_revision": "d8ef77a54f1612a42a0ab49f732e49baf9c3cef8",
+    "created_at_utc": "2026-12-08T12:50:51.842750+00:00",
+    "opencv_version": "4.11.0",
+    "total_original_videos": 1750,
+    "eligible_videos": 1750,
+    "successful_fingerprints": 1750,
+    "failed_fingerprints": 0,
+    "sampled_frames": 21000,
+    "total_hashes_generated": 42000,
+    "exact_duplicate_groups_tested": 10,
+    "inconsistent_fingerprint_groups": 0,
+    "low_temporal_diversity_videos": 0,
+    "configuration": {
+        "frames_per_video": 12,
+        "hash_algorithms": [
+            "phash",
+            "dhash"
+        ],
+        "hash_bits": 64,
+        "phash_image_size": 32,
+        "phash_dct_size": 8,
+        "phash_dc_coefficient_ignored": true,
+        "dhash_width": 9,
+        "dhash_height": 8,
+        "minimum_unique_hashes": 3,
+        "sampling_strategy": "uniform",
+        "decoding_strategy": "sequential",
+        "uses_verified_decoded_frame_count": true,
+        "frame_fallback_allowed": false
+    },
+    "conflict_summary_sha256": "1c9d55e420f34d19400ac660552cf72a5c67616d3cb32bee63971c8ef355fb06",
+    "artifacts": [
+        {
+            "relative_path": "results/reports/dataset_integrity/video_perceptual_fingerprints.csv",
+            "rows": 1750,
+            "sha256": "34e254a0b712434fa59730f2e837a38b6c08156ffbd4fb1dccc0ff3df97f16aa"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/video_fingerprint_failures.csv",
+            "rows": 0,
+            "sha256": "6482bd7ae331e2abe47c38b5b571dff35c88e7d3ce6b3c21d0b0f5094860df12"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/exact_duplicate_fingerprint_consistency.csv",
+            "rows": 10,
+            "sha256": "96623ab0fb2f7ee78cd864b26e5b3960adf31c55c838a21687ec3c6e30c42da7"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/low_temporal_diversity.csv",
+            "rows": 0,
+            "sha256": "38ca61bc6940cac0d7512bedc69a9f57c6c98d94942369c4da9743d8b8151493"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/fingerprint_split_summary.csv",
+            "rows": 3,
+            "sha256": "47d0ed8a6e92a0f3c8fed1bb80ab2a71ee501d0b81ab522f98b292c46eeddfde"
+        }
+    ],
+    "elapsed_seconds": 718.23,
+    "readiness": {
+        "fingerprint_extraction_completed": true,
+        "fingerprint_comparison_allowed": true,
+        "near_duplicate_analysis_completed": false,
+        "shared_source_analysis_completed": false,
+        "duplicate_removal_completed": false,
+        "clean_dataset_manifest_created": false,
+        "model_training_allowed": false
+    }
+}

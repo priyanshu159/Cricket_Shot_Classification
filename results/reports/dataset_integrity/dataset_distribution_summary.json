@@ -1,0 +1,57 @@
+{
+    "created_at_utc": "2026-12-08T13:43:28.173911+00:00",
+    "original_videos": 1750,
+    "clean_videos": 1682,
+    "excluded_videos": 68,
+    "retention_percentage": 96.1143,
+    "number_of_classes": 10,
+    "training_imbalance_ratio": 1.1364,
+    "minimum_training_class_samples": 110,
+    "maximum_training_class_samples": 125,
+    "minimum_usable_frames": 25,
+    "maximum_usable_frames": 227,
+    "videos_with_insufficient_frames": {
+        "8": 0,
+        "16": 0,
+        "32": 18
+    },
+    "manifest_summary_sha256": "33e96d25e9d95d065d056a1bb4b92d096c9120facc63d596ea02b8c7bce7d8cd",
+    "artifacts": [
+        {
+            "relative_path": "results/reports/dataset_integrity/before_after_split_distribution.csv",
+            "rows": 3,
+            "sha256": "a472688000f208bddf7995a7609729e62dcc870c6d6cfc6053e896079ba9bb77"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/before_after_class_distribution.csv",
+            "rows": 10,
+            "sha256": "6894b60985c7797f07b7cf63b2f76928fc8ce61a3969ddbea29d03c7dfd45dfb"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/retained_class_distribution.csv",
+            "rows": 10,
+            "sha256": "2fdaf98f7460f64b8b90a3cd05d4f8e17012ace6567c157735cb8077ced835a6"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/class_imbalance_summary.csv",
+            "rows": 3,
+            "sha256": "0aa65c8b648bbd298ae1892552ebd7cdee179c7f4e0f1a2d63610055ece34c71"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/clean_video_statistics.csv",
+            "rows": 8,
+            "sha256": "3b85f88fa3ecbf53662396edd6bdc7e84827230addcb6b5c7854c3ab9ccf7a21"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/clean_temporal_sampling_availability.csv",
+            "rows": 9,
+            "sha256": "bb56999631460831d27f7876b4010da058cf7ec645931932fabde3db91fc6f80"
+        }
+    ],
+    "readiness": {
+        "dataset_distribution_analysis_completed": true,
+        "consolidated_integrity_report_allowed": true,
+        "final_integrity_verification_completed": false,
+        "model_training_allowed": false
+    }
+}

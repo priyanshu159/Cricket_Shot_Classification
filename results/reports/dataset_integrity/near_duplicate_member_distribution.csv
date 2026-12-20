@@ -1,0 +1,11 @@
+class_name,train,val,test,total
+cover,15,4,0,19
+defense,28,7,5,40
+flick,9,4,2,15
+hook,48,9,6,63
+late_cut,15,4,3,22
+lofted,5,0,0,5
+pull,24,4,5,33
+square_cut,7,2,2,11
+straight,22,6,2,30
+sweep,16,4,3,23

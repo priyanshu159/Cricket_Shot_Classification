@@ -1,0 +1,18 @@
+parameter,value
+Project version,2.0
+Dataset repository,rokmr/cricket-shot
+Dataset archive,cricketshot.tar.gz
+Dataset revision,Pending resolution in Notebook 01
+Expected original videos,1750
+Expected classes,10
+Initial input frames,8
+Initial image resolution,112 x 112
+Color format,RGB
+Sampling strategy,uniform
+Provisional batch size,2
+Mixed precision,True
+Random seed,42
+Primary selection metric,validation_macro_f1
+Cross-split duplicate policy,Prohibited
+Raw dataset modification,Prohibited
+Historical checkpoint reuse,Prohibited

@@ -1,0 +1,8 @@
+check,passed,status
+64-bit Python,True,PASSED
+Minimum system RAM,True,PASSED
+Minimum free disk space,True,PASSED
+Minimum GPU VRAM,True,PASSED
+CUDA available,True,PASSED
+cuDNN available,True,PASSED
+CUDA runtime correct,True,PASSED

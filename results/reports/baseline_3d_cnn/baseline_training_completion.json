@@ -1,0 +1,107 @@
+{
+  "notebook": "06_baseline_3d_cnn.ipynb",
+  "project_version": "2.0",
+  "status": "COMPLETED",
+  "completed_at_utc": "2026-12-09T08:41:19.438220+00:00",
+  "pipeline_completion_sha256": "6b13b97cc2493eb1ff391170634fa892ff4fe3f3888359ba1fa58d57587c4142",
+  "training_config": {
+    "seed": 42,
+    "batch_size": 4,
+    "epochs": 30,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "dropout": 0.3,
+    "patience": 7,
+    "scheduler_patience": 3,
+    "scheduler_factor": 0.5,
+    "amp": true,
+    "device": "cuda",
+    "input_shape": [
+      3,
+      8,
+      112,
+      112
+    ],
+    "selection_metric": "validation_macro_f1",
+    "num_workers": 0,
+    "architecture_version": 1,
+    "deterministic_algorithms": "warn_only",
+    "torch_version": "2.7.0+cu128"
+  },
+  "trainable_parameters": 293370,
+  "epochs_completed": 30,
+  "best_epoch": 30,
+  "validation_metrics": {
+    "loss": 0.9937230828331738,
+    "accuracy": 0.6300813008130082,
+    "macro_f1": 0.6342922264345556,
+    "macro_precision": 0.6438852952986149,
+    "macro_recall": 0.6303333333333333
+  },
+  "training_seconds": 274.6238203000976,
+  "best_model": {
+    "relative_path": "models/baseline_3d_cnn/best_model.pth",
+    "sha256": "7df6e5d5f2c6adea85849344830bc8c0dc866a4c5d68133be377e59094e2f53f"
+  },
+  "artifacts": [
+    {
+      "relative_path": "src/baseline_3d_cnn.py",
+      "sha256": "00fcc74b26a2c2ce3395d965cca5bb920b1b73212ffba835e416eb0d14f37746"
+    },
+    {
+      "relative_path": "models/baseline_3d_cnn/best_model.pth",
+      "sha256": "7df6e5d5f2c6adea85849344830bc8c0dc866a4c5d68133be377e59094e2f53f"
+    },
+    {
+      "relative_path": "models/baseline_3d_cnn/last_checkpoint.pth",
+      "sha256": "8ce15a975479c0367911838d940e730d6ff44fb13533cea7894db968e1aa40f4"
+    },
+    {
+      "relative_path": "results/reports/baseline_3d_cnn/training_config.json",
+      "sha256": "d8613037f028bd5f5acad081ad479a38aba0e3482f85e299f187a4a5a449c2de"
+    },
+    {
+      "relative_path": "results/reports/baseline_3d_cnn/model_summary.json",
+      "sha256": "ba422ce55812a4469f54effac0242224a488ff5869d4298bf40771eb1097c72f"
+    },
+    {
+      "relative_path": "results/reports/baseline_3d_cnn/training_history.csv",
+      "sha256": "eca6bac3d9ba078aa770c840935bf261855129f8a879d30f51a21e48304e1064"
+    },
+    {
+      "relative_path": "results/reports/baseline_3d_cnn/training_curves.png",
+      "sha256": "582de773a0917b7af7774228b4e17df2a7104be5e168a8091edc2dd485efba8d"
+    },
+    {
+      "relative_path": "results/reports/baseline_3d_cnn/validation_classification_report.csv",
+      "sha256": "928672f70c8d514a8d3accda713d8664b12a5b95fd039b02cf128b838b919a0a"
+    },
+    {
+      "relative_path": "results/reports/baseline_3d_cnn/validation_confusion_matrix.csv",
+      "sha256": "5f2410c6db6c990792c9c52bbafa26a5a643a4cf7092d6da1c8ba74201396f6a"
+    },
+    {
+      "relative_path": "results/reports/baseline_3d_cnn/validation_confusion_matrix.png",
+      "sha256": "a8eaf47483797ade6a5f5ae85285ad56407e5f36a2d8bb7a9b1852df8c08395c"
+    },
+    {
+      "relative_path": "results/reports/baseline_3d_cnn/evaluation_metrics.json",
+      "sha256": "3244f480adfb0b908b00b2eda3e8b9cc2e1f9ec7acce54dedd3edd9d9aafd1d9"
+    }
+  ],
+  "test_evaluated": false,
+  "evaluation_limitations": {
+    "original_test_previously_examined": true,
+    "independent_test_holdout": false,
+    "near_duplicate_thresholds_are_heuristic": true,
+    "shared_source_relationships_confirmed": false,
+    "complete_source_independence_guaranteed": false,
+    "fresh_independent_holdout_recommended": true
+  },
+  "readiness": {
+    "baseline_training_completed": true,
+    "pretrained_training_allowed": true,
+    "final_evaluation_allowed": false
+  },
+  "next_notebook": "07_pretrained_r3d18.ipynb"
+}

@@ -1,0 +1,72 @@
+{
+  "notebook": "05_pytorch_dataset_pipeline.ipynb",
+  "project_version": "2.0",
+  "status": "COMPLETED",
+  "completed_at_utc": "2026-12-09T08:28:00.856294+00:00",
+  "preprocessing_completion_sha256": "59470748b61d988707dce978b74be46e24d031461fca8f11ebab74f32f203671",
+  "preprocessed_manifest": {
+    "relative_path": "results/reports/video_preprocessing/preprocessed_video_manifest.csv",
+    "sha256": "87ea065ec48dcc4a8963c0a8ff9b0bb03315619663b7efb9675c812d525e65e4",
+    "rows": 1682
+  },
+  "dataset_statistics": {
+    "split_counts": {
+      "train": 1187,
+      "val": 246,
+      "test": 249
+    },
+    "batch_counts": {
+      "train": 297,
+      "val": 62,
+      "test": 63
+    }
+  },
+  "pipeline_config": {
+    "seed": 42,
+    "batch_size": 4,
+    "num_workers": 0,
+    "pin_memory": true,
+    "drop_last": false,
+    "train_shuffle": true,
+    "val_shuffle": false,
+    "test_shuffle": false,
+    "input_shape": [
+      3,
+      8,
+      112,
+      112
+    ],
+    "scaling": "float32 / 255",
+    "augmentation": "train_only_clip_brightness_contrast",
+    "class_weighting": false,
+    "oversampling": false
+  },
+  "artifacts": [
+    {
+      "relative_path": "src/cricket_video_dataset.py",
+      "sha256": "eb7a5efc788b6b5422d393d0c4d11c96cc94031356f0b811964c351bc7db2f61"
+    },
+    {
+      "relative_path": "results/reports/pytorch_dataset_pipeline/dataset_pipeline_config.json",
+      "sha256": "c6616420ad0dae886ad7f6661c84be1e6642c4954f66b0fb8f66ead1bd391308"
+    },
+    {
+      "relative_path": "results/reports/pytorch_dataset_pipeline/pipeline_validation.json",
+      "sha256": "ac7ff6eee966f4fab6d02c9a141d7e7ec95b1c8f2c07503217030099d65af8fa"
+    }
+  ],
+  "evaluation_limitations": {
+    "original_test_previously_examined": true,
+    "independent_test_holdout": false,
+    "near_duplicate_thresholds_are_heuristic": true,
+    "shared_source_relationships_confirmed": false,
+    "complete_source_independence_guaranteed": false,
+    "fresh_independent_holdout_recommended": true
+  },
+  "readiness": {
+    "pytorch_dataset_pipeline_verified": true,
+    "model_training_allowed": true,
+    "final_evaluation_allowed": false
+  },
+  "next_notebook": "06_baseline_3d_cnn.ipynb"
+}

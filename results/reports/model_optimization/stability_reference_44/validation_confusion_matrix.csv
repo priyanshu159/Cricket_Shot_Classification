@@ -1,0 +1,11 @@
+,cover,defense,flick,hook,late_cut,lofted,pull,square_cut,straight,sweep
+cover,21,0,1,0,0,0,0,2,0,1
+defense,0,23,0,0,1,0,0,0,0,0
+flick,8,0,15,0,0,2,0,0,0,0
+hook,0,0,0,20,2,0,2,0,0,0
+late_cut,0,0,0,0,22,0,0,1,0,1
+lofted,0,0,0,0,0,25,0,0,0,0
+pull,1,0,1,4,0,0,16,2,0,0
+square_cut,1,0,0,0,0,0,0,21,0,3
+straight,0,1,0,0,0,0,0,0,23,1
+sweep,0,0,1,0,0,0,0,0,0,24

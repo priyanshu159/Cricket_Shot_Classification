@@ -1,0 +1,11 @@
+class_name,original,retained,excluded,retention_percentage
+cover,175,172,3,98.2857
+defense,175,170,5,97.1429
+flick,175,172,3,98.2857
+hook,175,159,16,90.8571
+late_cut,175,165,10,94.2857
+lofted,175,175,0,100.0
+pull,175,168,7,96.0
+square_cut,175,165,10,94.2857
+straight,175,168,7,96.0
+sweep,175,168,7,96.0

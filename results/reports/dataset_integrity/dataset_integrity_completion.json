@@ -1,0 +1,471 @@
+{
+    "completion_record_version": 1,
+    "project_name": "Cricket Shot Classification",
+    "project_version": "2.0",
+    "notebook": "02_dataset_integrity_and_cleaning.ipynb",
+    "status": "COMPLETED",
+    "completed_at_utc": "2026-12-08T13:46:13.032147+00:00",
+    "dataset_statistics": {
+        "original_videos": 1750,
+        "clean_videos": 1682,
+        "excluded_videos": 68,
+        "number_of_classes": 10,
+        "split_counts": {
+            "train": 1187,
+            "val": 246,
+            "test": 249
+        },
+        "retention_percentage": 96.1143
+    },
+    "configuration": {
+        "relative_path": "configs/project_config.json",
+        "sha256": "b1e9dba4c34243ee2d23f721e7efc8cfbfd7a52cae8d1f9ba594db52692ba2c7"
+    },
+    "clean_manifest": {
+        "relative_path": "data/manifests/clean_dataset_manifest.csv",
+        "rows": 1682,
+        "sha256": "c371dbccdc22818258ce9f9d0baae04ca5a1d19dd2c88e7201abaee29949ef12"
+    },
+    "excluded_manifest": {
+        "relative_path": "data/manifests/excluded_dataset_files.csv",
+        "rows": 68,
+        "sha256": "14bb1965151f0a3f5f0ec9786e1cdbf34a45dc3e1aabd07713b2baf9de826ca2"
+    },
+    "consolidated_report": {
+        "relative_path": "results/reports/dataset_integrity/consolidated_dataset_integrity_report.json",
+        "sha256": "793159612b97bd70e9e28ae8a4c41125f4346d3378e93ab18a17b8cb63e6dc50"
+    },
+    "verification": {
+        "total_checks": 134,
+        "passed_checks": 134,
+        "failed_checks": 0,
+        "unique_verified_artifacts": 100,
+        "raw_file_sizes_verified": true,
+        "raw_hashes_recalculated_in_final_cell": false
+    },
+    "verified_artifacts": [
+        {
+            "relative_path": "results/reports/dataset_integrity/video_metadata_summary.json",
+            "sha256": "ba834e42102e750640c3fc8c99491aef991eec639ba2b7b8caf8dbb1c52bc72b"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/video_metadata.csv",
+            "sha256": "1fe3b923a8ba36e968086e536fa2a65b3c53dc09b64bc4038573fa1d8d7f3b77"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/metadata_enriched_inventory.csv",
+            "sha256": "2eb33edfd4e16fbcdc8f2c895dd71f673e1720cdb0eb276fa7981aa163371937"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/invalid_video_metadata.csv",
+            "sha256": "140fb6393679566228ce531ded220ce1f9871121184de65e7abfba271600b4ac"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/video_metadata_statistics.csv",
+            "sha256": "dd97032b1e3f385c34cf6676159bcf5ba93c461491306f85702faac5ce54ba09"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/fps_distribution.csv",
+            "sha256": "9909aabc6d3d7ac2baadfcd3d9f8fb2bd93d8bac320f445f9372d17e5f0bd2f0"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/resolution_distribution.csv",
+            "sha256": "fdc47d7fa42516e5746936ef5e21c5f4dc66bdabe32a1e0e2c15abf10c870ec9"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/codec_distribution.csv",
+            "sha256": "fa08d77b605d580d0da2ae4d697fafa8114fbf3eaee769891da179c248fd7d58"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/metadata_split_summary.csv",
+            "sha256": "1e6b8ef7b0190e3b0353cd4ac9f8c1b4a8c835105853f6aa50f6a458d579c95e"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/video_decoding_summary.json",
+            "sha256": "50e155875079664b3153bdbd7ebf5ef06f490e43ef4fdb577e8d72fd43dd27ad"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/video_decoding_validation.csv",
+            "sha256": "82c614f88933b04dd9da5739eedf6211dfa073c39e1556a1b7b7b4f7ec8e5503"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/invalid_video_decoding.csv",
+            "sha256": "c2eea77b087ff80c4d106c065edb148f4340c6050a3fe76965d0a40e93cae12c"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/decoding_enriched_inventory.csv",
+            "sha256": "f383b727cf66c295d27660926e7ed3774e72e8b0627e9e6a2cf27a8f4da8f630"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/decoding_split_summary.csv",
+            "sha256": "678b01c75010b9ae1238dd28949f7b2b0769d018ff2b3b88c0a435e572bcedd7"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/decoding_class_summary.csv",
+            "sha256": "e7e76ce93d19455531a8b63f92ccd0d0bf8a69d200bd18bca271a4d1dae32ec6"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/ffmpeg_verification_summary.json",
+            "sha256": "df7e03e300b7153acdd2cfe5c10b08df3679681d0deb780692e539d73bedbdc1"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/ffmpeg_frame_verification.csv",
+            "sha256": "c8f2d35b05b0e681100cd7c0982703c20e5802fa70700203969d04aed6341fa9"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/ffmpeg_verification_status.csv",
+            "sha256": "6396946cf5999ce7c74c3b77ac8917cb2461338fecbc39aa36c4f8c46331ccf2"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/consistent_decoded_frame_counts.csv",
+            "sha256": "84005f9a2dc8cb5d0de307ddddee3633c545e3bb6b977bec3a045ebe57df8813"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/unresolved_decoding_videos.csv",
+            "sha256": "84b3460d061dab9d8040c18d6361d892bfc4003dc1318ee5779b8124e13ce5b1"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/decoding_acceptance_summary.json",
+            "sha256": "178730b101d71425c503222a1167508c420365fec6efb0cc3125dacb8efd5141"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/timestamp_normalized_verification.csv",
+            "sha256": "b17406254dade734291237d804ce61f98d80b3a5225af1dbb547ca4805766d72"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/quality_verified_inventory.csv",
+            "sha256": "560731242c4e073dc1083f1b6bbb283ac466e27ecde31b7e9e42ec151046113c"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/accepted_quality_videos.csv",
+            "sha256": "560731242c4e073dc1083f1b6bbb283ac466e27ecde31b7e9e42ec151046113c"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/rejected_quality_videos.csv",
+            "sha256": "5fc6648f2376b7aaa7ce79077b29002bcd9d95623c8a8a086aac9c1e350af0cd"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/quality_status_summary.csv",
+            "sha256": "ebf36944004af374d17ce45352251aa84e176264e1b0668fd1a615fd4c3ad9ff"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/quality_split_summary.csv",
+            "sha256": "9353ddf18d7b80b88aed5de8707ce05313c718a648340dc506d10453df95a9c9"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/quality_class_summary.csv",
+            "sha256": "2b1c5015a3b2b6b8ed2c7e682b1a5f0e9cea368a51c3cd708d9062c678cb44c2"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/exact_duplicate_summary.json",
+            "sha256": "6153e228b65ef19e0320b2c201728625acd805becef7a14f87bb74c2ff834cc0"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/exact_duplicate_groups.csv",
+            "sha256": "8a26570b39750a71bf3950056bdb9e9d6f6477a027b5e20bf0396abb3b25e0a8"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/exact_duplicate_members.csv",
+            "sha256": "6fc14ca752570535517f23396775d45890999c88350844130fcc540df71687a7"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/exact_duplicate_pairs.csv",
+            "sha256": "a2b204a6b45b329526c98ad734368da36bcf0273af2c41fe36868ce0eaf3ee83"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/exact_hash_frequency.csv",
+            "sha256": "312d87225ba6c77bde4a737a3f29e4051f48c294f42bbe2ca338263c55173544"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/exact_duplicate_annotated_inventory.csv",
+            "sha256": "0b1b70c8f11c76b14cc923619ce2be0657d0fa3371e0edfacb7a322ee07d6aa3"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/split_duplicate_analysis_summary.json",
+            "sha256": "c74ecba0b31fd14e492d80ec01a7e69e919c275b67978a318b72067e92e3f116"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/split_duplicate_pairs.csv",
+            "sha256": "5b3e85a0623ebb4db918df127696edccc265115f400cbbd912a6896df9f7d11e"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/within_split_duplicates.csv",
+            "sha256": "691d409f0355d3f4c04688d85a8aca5fc091a31d0aed951299f6b1ea8d3baaf3"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/cross_split_duplicates.csv",
+            "sha256": "175a33b1e0b5b35893a07e36a07c461e0afd751691d72f550525b37bffa35c71"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/within_split_duplicate_summary.csv",
+            "sha256": "f1c7f5da765e1e7610ffe932552bc4fe39f20297f2dcc49dd88bdd9ac74bf921"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/cross_split_duplicate_summary.csv",
+            "sha256": "b9ff8cc47fd6475a7b2d51e43a6f97d2b128c82da1edbf7c4018605138184915"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/split_duplicate_groups.csv",
+            "sha256": "54c1c369bcfac301a2d91029d5543ce85158579620ca6d68c04881e4227c9f37"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/duplicate_class_distribution.csv",
+            "sha256": "3960316b8a50d985f2f31eb7094260d5c08f539ae6e40f1af42b1945ac43a7cc"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/cross_split_duplicate_members.csv",
+            "sha256": "70fa918d6115ad3493b8a886aef1ade4deeb399aed0365ce0d4ec6d473780f3a"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/exact_duplicate_leakage_summary.csv",
+            "sha256": "27d8e42547ac891a361ec6dd1d4761dc590f4aa4c25805961cef929cdbbc9d47"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/split_duplicate_annotated_inventory.csv",
+            "sha256": "2b2a6d8b45b8637024405871a00221757c27dbd6f17901dbc45d016212ec910c"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/conflicting_label_analysis_summary.json",
+            "sha256": "1c9d55e420f34d19400ac660552cf72a5c67616d3cb32bee63971c8ef355fb06"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/conflicting_label_groups.csv",
+            "sha256": "023ca88dcd06535942855f6b5b7e21e0eaca018bc083dd8f5622692a45390809"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/conflicting_label_pairs.csv",
+            "sha256": "279eb7832a8273272d421488a976132ebea16e5b2ba91739bdb72e26727abc0b"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/conflicting_label_members.csv",
+            "sha256": "e3811f6a97cc51164c3db24b3e3b26d0fba74786516abaf7e1d8cff7b2279c87"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/same_label_duplicate_pairs.csv",
+            "sha256": "5b3e85a0623ebb4db918df127696edccc265115f400cbbd912a6896df9f7d11e"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/conflicting_label_split_summary.csv",
+            "sha256": "977c00fe61db69aabd1175029faf6a51184435d935bddf4a705b66ad2ddc3de9"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/conflicting_label_class_summary.csv",
+            "sha256": "a533d4238aadaca78a5e0058355e17761206de3afdf8779d5c5cce73d87b10fc"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/conflict_annotated_inventory.csv",
+            "sha256": "12bb27eb3a5b3322af64cbc4f1d31f6ed60b392f9713dcd5537479a6a4d62aa3"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/video_fingerprint_summary.json",
+            "sha256": "e57d0e31e365b11ee3e36ede7e9c9c0c164f2536c01f253223ea11c14fdb45a0"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/video_perceptual_fingerprints.csv",
+            "sha256": "34e254a0b712434fa59730f2e837a38b6c08156ffbd4fb1dccc0ff3df97f16aa"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/video_fingerprint_failures.csv",
+            "sha256": "6482bd7ae331e2abe47c38b5b571dff35c88e7d3ce6b3c21d0b0f5094860df12"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/exact_duplicate_fingerprint_consistency.csv",
+            "sha256": "96623ab0fb2f7ee78cd864b26e5b3960adf31c55c838a21687ec3c6e30c42da7"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/low_temporal_diversity.csv",
+            "sha256": "38ca61bc6940cac0d7512bedc69a9f57c6c98d94942369c4da9743d8b8151493"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/fingerprint_split_summary.csv",
+            "sha256": "47d0ed8a6e92a0f3c8fed1bb80ab2a71ee501d0b81ab522f98b292c46eeddfde"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/near_duplicate_screening_summary.json",
+            "sha256": "6b1543436acaafdbdb6488936a3478fc840ae60dee0572b8ecda3aac1b019623"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/near_duplicate_candidates.csv",
+            "sha256": "7cd235e24bd689a08248d8a7967a21bbe5a9ae22a566f031d1de8ff245f40b59"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/near_duplicate_within_split.csv",
+            "sha256": "4598852c238236336f90e45250b61d7650621b9b99c8d329b3269dfad21cb3cf"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/near_duplicate_cross_split.csv",
+            "sha256": "cf8061ee66fb33825cc4788d59e2c48fc4738301705ce4563aa1da135405ad63"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/near_duplicate_conflicting_labels.csv",
+            "sha256": "31b44fa804b1236e73c630444fc1e846745435d91e229b96bed393731b6e8987"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/near_duplicate_same_labels.csv",
+            "sha256": "57744033d849f0f371906d703e73620a6a8e9c373e7b7ae708ed2fdd3b6a24dc"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/near_duplicate_candidate_types.csv",
+            "sha256": "354c04250e201f2fd8b94117796931efdb3954b6bfa78f0c00794088e0426872"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/near_duplicate_split_summary.csv",
+            "sha256": "35e4f3cab431f84fbfc4e4f5f08f17dab69578c0c20334b47b46537e9b151940"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/near_duplicate_candidate_members.csv",
+            "sha256": "a525e4e60be28ca6d8bd39be7e88706a30f082a9b0f973d6495160e8d32c9d99"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/near_duplicate_member_distribution.csv",
+            "sha256": "1ce7d2d9151d9090b9498e0ef40a594d8f69fb1d97d7ad80276966749528c1d5"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/near_duplicate_positive_controls.csv",
+            "sha256": "471d54e59ffd7339cc9b4a8e15c7e3d1b216413038f002fda5e5ad12ed09927c"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/near_duplicate_review_template.csv",
+            "sha256": "3872676acc2feabc1e9db03d5fe52d101b83fd2eed3f03fcd24757d73dfa8fdd"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/automated_near_duplicate_summary.json",
+            "sha256": "650c4dce6ddc09996999ae3c56caaa288f67b963bd0fd8e704b54d463dc625d7"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/automated_near_duplicate_results.csv",
+            "sha256": "f1240ca38e9f2369b9add027f8012e53c6fab708e069a153624893f6fd534e33"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/high_confidence_near_duplicates.csv",
+            "sha256": "d84100fd0057e45ceb0ce09818f3e83c15661708a1b431933535fb6cc6b83ebc"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/possible_shared_source_pairs.csv",
+            "sha256": "7165caa59ee59ab91b8342e4cd112426dbb9556eda53e553f601dbc18ba4cf93"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/insufficient_similarity_evidence.csv",
+            "sha256": "74feec396d1c8b6786dd8b227bdeb5e174e27e4eb646639ad69043d291606b2f"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/automated_potential_label_conflicts.csv",
+            "sha256": "6d3698c538aab17523eccf15e24f629583a68a65ec5b294a79f6dc5fe184c7a6"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/automated_potential_cross_split_leakage.csv",
+            "sha256": "22f503d3b15ed69935ec4e1e75ce92545883b0d7a07dea82734b328005851634"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/automated_verification_distribution.csv",
+            "sha256": "abdc97240c45df20c09a48f97497348f4ec408997b321afea10900df1e10a7fe"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/dataset_cleaning_summary.json",
+            "sha256": "1c9f87334a1685302116028b8bd62d76b0f51cb047eef5c799c33ad666a2e390"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/cleaning_annotated_inventory.csv",
+            "sha256": "564155a3e999eb08133757232c8136daf179f2f7f5d197e3d6eed3c70a795cc3"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/retained_dataset_inventory.csv",
+            "sha256": "aa65930c3646b7dd61da8fd13a6beb4f4f188b6309435589e3a47b7b5f4bae51"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/excluded_dataset_inventory.csv",
+            "sha256": "14bb1965151f0a3f5f0ec9786e1cdbf34a45dc3e1aabd07713b2baf9de826ca2"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/dataset_exclusion_summary.csv",
+            "sha256": "4163aaa4124612e6dc3272076b4f3827603057caeed2e3889465feca4d6c04ed"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/dataset_cleaning_split_summary.csv",
+            "sha256": "ff99101a04e51d223b276250c6bee54d113aec6ed9d411ab86180668d9d5df21"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/dataset_cleaning_class_summary.csv",
+            "sha256": "2fdaf98f7460f64b8b90a3cd05d4f8e17012ace6567c157735cb8077ced835a6"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/shared_source_component_summary.csv",
+            "sha256": "a2cb4782d6a2efb095d86230cee0debb2d972a9fba6e98af3c154e39d99e0e20"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/clean_manifest_generation_summary.json",
+            "sha256": "33e96d25e9d95d065d056a1bb4b92d096c9120facc63d596ea02b8c7bce7d8cd"
+        },
+        {
+            "relative_path": "data/manifests/clean_dataset_manifest.csv",
+            "sha256": "c371dbccdc22818258ce9f9d0baae04ca5a1d19dd2c88e7201abaee29949ef12"
+        },
+        {
+            "relative_path": "data/manifests/excluded_dataset_files.csv",
+            "sha256": "14bb1965151f0a3f5f0ec9786e1cdbf34a45dc3e1aabd07713b2baf9de826ca2"
+        },
+        {
+            "relative_path": "data/manifests/train_manifest.csv",
+            "sha256": "7e259ee156627e42f6aa342db46295f08331b8e5d85ca4c12e3768356274b024"
+        },
+        {
+            "relative_path": "data/manifests/val_manifest.csv",
+            "sha256": "a3b979dc91003db7173b09d8dbac3ccc38bd1304e8943b7a22ff03ccacca2a95"
+        },
+        {
+            "relative_path": "data/manifests/test_manifest.csv",
+            "sha256": "1ebd3892ce04840ead3f9616bfe5bdb03b265d7ef92c15868eafa1d3d7ea9b21"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/dataset_distribution_summary.json",
+            "sha256": "2a67edb9078a62d84e2dd7cae94382eaefd44b56d230d3346dd66c8287f832db"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/before_after_split_distribution.csv",
+            "sha256": "a472688000f208bddf7995a7609729e62dcc870c6d6cfc6053e896079ba9bb77"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/before_after_class_distribution.csv",
+            "sha256": "6894b60985c7797f07b7cf63b2f76928fc8ce61a3969ddbea29d03c7dfd45dfb"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/retained_class_distribution.csv",
+            "sha256": "2fdaf98f7460f64b8b90a3cd05d4f8e17012ace6567c157735cb8077ced835a6"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/class_imbalance_summary.csv",
+            "sha256": "0aa65c8b648bbd298ae1892552ebd7cdee179c7f4e0f1a2d63610055ece34c71"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/clean_video_statistics.csv",
+            "sha256": "3b85f88fa3ecbf53662396edd6bdc7e84827230addcb6b5c7854c3ab9ccf7a21"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/clean_temporal_sampling_availability.csv",
+            "sha256": "bb56999631460831d27f7876b4010da058cf7ec645931932fabde3db91fc6f80"
+        }
+    ],
+    "final_verification_report": {
+        "relative_path": "results/reports/dataset_integrity/final_integrity_verification_checks.csv",
+        "sha256": "553e4e6cd4288d8dfabd764c6560e773a52baa210b267e7cfa54ffed7eb44a36"
+    },
+    "evaluation_limitations": {
+        "original_test_previously_examined": true,
+        "independent_test_holdout": false,
+        "near_duplicate_thresholds_are_heuristic": true,
+        "shared_source_relationships_confirmed": false,
+        "complete_source_independence_guaranteed": false,
+        "fresh_independent_holdout_recommended": true
+    },
+    "readiness": {
+        "dataset_integrity_verified": true,
+        "dataset_cleaning_completed": true,
+        "clean_dataset_manifest_created": true,
+        "eda_allowed": true,
+        "video_preprocessing_allowed": true,
+        "video_preprocessing_verified": false,
+        "model_training_allowed": false,
+        "final_evaluation_allowed": false
+    },
+    "next_notebook": "03_dataset_eda.ipynb"
+}

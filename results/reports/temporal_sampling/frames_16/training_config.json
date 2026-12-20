@@ -1,0 +1,37 @@
+{
+  "seed": 42,
+  "batch_size": 2,
+  "effective_batch_size": 4,
+  "head_epochs": 5,
+  "finetune_epochs": 25,
+  "head_lr": 0.001,
+  "backbone_lr": 0.0001,
+  "weight_decay": 0.0001,
+  "dropout": 0.3,
+  "patience": 7,
+  "scheduler_patience": 3,
+  "scheduler_factor": 0.5,
+  "amp": true,
+  "device": "cuda",
+  "weights": "KINETICS400_V1",
+  "input_shape": [
+    3,
+    16,
+    112,
+    112
+  ],
+  "spatial_policy": "existing square cache; normalization only",
+  "torch": "2.7.0+cu128",
+  "torchvision": "0.22.0+cu128",
+  "selection_metric": "validation_macro_f1",
+  "mean": [
+    0.43216,
+    0.394666,
+    0.37645
+  ],
+  "std": [
+    0.22803,
+    0.22145,
+    0.216989
+  ]
+}

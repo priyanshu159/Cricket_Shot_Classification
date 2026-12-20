@@ -1,0 +1,207 @@
+{
+    "receipt_version": 1,
+    "completed_at_utc": "2026-12-04T19:43:47.980258+00:00",
+    "repository_id": "rokmr/cricket-shot",
+    "repository_type": "dataset",
+    "pinned_revision": "d8ef77a54f1612a42a0ab49f732e49baf9c3cef8",
+    "project_configuration_sha256": "b1e9dba4c34243ee2d23f721e7efc8cfbfd7a52cae8d1f9ba594db52692ba2c7",
+    "requirements_sha256": "8ca875c7d743b02ba9e9bf44ba91fd0c15a5f167d43ac24ac2d33876f73e7a61",
+    "repository_provenance_sha256": "028e005d7f9d425360e13fb0cf2b251a8f7aad39cec3190b2970991b380f3f24",
+    "download_plan_sha256": "73962715bbf2468307c807c192275eefc227f013e03f680564bf0f37c01b9037",
+    "download_results": [
+        {
+            "filename": "class_mapping.json",
+            "repository_id": "rokmr/cricket-shot",
+            "pinned_revision": "d8ef77a54f1612a42a0ab49f732e49baf9c3cef8",
+            "relative_path": "data/downloads/class_mapping.json",
+            "expected_size_bytes": 195,
+            "actual_size_bytes": 195,
+            "size_verified": true,
+            "download_status": "DOWNLOADED",
+            "existing_file_integrity_verified": false,
+            "integrity_method": "git_blob_sha1",
+            "expected_integrity_hash": "722d88d1eb2cc18257063850248afb9da5d1ade0",
+            "elapsed_seconds": 0.949,
+            "effective_rate_mib_per_second": 0.0
+        },
+        {
+            "filename": "cricketshot.tar.gz",
+            "repository_id": "rokmr/cricket-shot",
+            "pinned_revision": "d8ef77a54f1612a42a0ab49f732e49baf9c3cef8",
+            "relative_path": "data/downloads/cricketshot.tar.gz",
+            "expected_size_bytes": 2889104767,
+            "actual_size_bytes": 2889104767,
+            "size_verified": true,
+            "download_status": "DOWNLOADED",
+            "existing_file_integrity_verified": false,
+            "integrity_method": "sha256",
+            "expected_integrity_hash": "0fef3aa8d6a69ef9e868aff62a00c8017d7259bce4bd3afdafb59687e20c3d8a",
+            "elapsed_seconds": 3.534,
+            "effective_rate_mib_per_second": 779.728
+        }
+    ],
+    "download_statistics": {
+        "required_files": 2,
+        "newly_downloaded_files": 2,
+        "reused_verified_files": 0,
+        "total_expected_bytes": 2889104962,
+        "total_local_file_bytes": 2889104962,
+        "total_elapsed_seconds": 4.485,
+        "free_storage_before_bytes": 166240514048,
+        "free_storage_after_bytes": 163351404544,
+        "available_ram_before_gib": 3.25,
+        "available_ram_after_gib": 3.0
+    },
+    "verification": {
+        "total_checks": 27,
+        "passed_checks": 27,
+        "failed_checks": 0,
+        "records": [
+            {
+                "check": "Download plan verified",
+                "passed": true,
+                "details": ""
+            },
+            {
+                "check": "Pinned revision matches download plan",
+                "passed": true,
+                "details": ""
+            },
+            {
+                "check": "Download directory exists",
+                "passed": true,
+                "details": ""
+            },
+            {
+                "check": "Download directory inside project",
+                "passed": true,
+                "details": ""
+            },
+            {
+                "check": "Extracted dataset not already present",
+                "passed": true,
+                "details": ""
+            },
+            {
+                "check": "Required download metadata available",
+                "passed": true,
+                "details": ""
+            },
+            {
+                "check": "Sufficient storage for downloading",
+                "passed": true,
+                "details": ""
+            },
+            {
+                "check": "class_mapping.json: correct destination",
+                "passed": true,
+                "details": ""
+            },
+            {
+                "check": "class_mapping.json: local file exists",
+                "passed": true,
+                "details": ""
+            },
+            {
+                "check": "class_mapping.json: file size matches",
+                "passed": true,
+                "details": "Expected: 195, Actual: 195"
+            },
+            {
+                "check": "class_mapping.json: file is non-empty",
+                "passed": true,
+                "details": ""
+            },
+            {
+                "check": "cricketshot.tar.gz: correct destination",
+                "passed": true,
+                "details": ""
+            },
+            {
+                "check": "cricketshot.tar.gz: local file exists",
+                "passed": true,
+                "details": ""
+            },
+            {
+                "check": "cricketshot.tar.gz: file size matches",
+                "passed": true,
+                "details": "Expected: 2889104767, Actual: 2889104767"
+            },
+            {
+                "check": "cricketshot.tar.gz: file is non-empty",
+                "passed": true,
+                "details": ""
+            },
+            {
+                "check": "Both required files downloaded or verified",
+                "passed": true,
+                "details": ""
+            },
+            {
+                "check": "Dataset archive exists",
+                "passed": true,
+                "details": ""
+            },
+            {
+                "check": "Dataset archive size matches remote size",
+                "passed": true,
+                "details": ""
+            },
+            {
+                "check": "Official class mapping download exists",
+                "passed": true,
+                "details": ""
+            },
+            {
+                "check": "Class mapping size matches remote size",
+                "passed": true,
+                "details": ""
+            },
+            {
+                "check": "Total local file size matches download plan",
+                "passed": true,
+                "details": ""
+            },
+            {
+                "check": "Dataset has not been extracted",
+                "passed": true,
+                "details": ""
+            },
+            {
+                "check": "Clean dataset manifest not created",
+                "passed": true,
+                "details": ""
+            },
+            {
+                "check": "Project configuration unchanged",
+                "passed": true,
+                "details": ""
+            },
+            {
+                "check": "Requirements file unchanged",
+                "passed": true,
+                "details": ""
+            },
+            {
+                "check": "Repository provenance unchanged",
+                "passed": true,
+                "details": ""
+            },
+            {
+                "check": "Download plan unchanged",
+                "passed": true,
+                "details": ""
+            }
+        ]
+    },
+    "readiness": {
+        "download_completed": true,
+        "downloaded_file_sizes_verified": true,
+        "full_file_integrity_verification_completed": false,
+        "archive_members_inspected": false,
+        "extraction_allowed": false,
+        "dataset_extracted": false,
+        "dataset_integrity_verified": false,
+        "model_training_allowed": false
+    }
+}

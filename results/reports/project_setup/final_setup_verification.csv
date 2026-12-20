@@ -1,0 +1,49 @@
+check,passed,status,details
+Cell 1: Project directories,True,PASSED,23 required directories verified
+Cell 1: Required files,True,PASSED,5 required files verified
+Cell 2: Software dependencies,True,PASSED,19 required packages verified
+Cell 3: Hardware resources,True,PASSED,7 hardware resource checks
+Cell 3: GPU computation,True,PASSED,10 GPU computation tests
+Cell 4: Reproducibility,True,PASSED,10 reproducibility tests
+Cell 5: Centralized configuration,True,PASSED,55 configuration checks
+Cell 6: Environment report export,True,PASSED,10 report integrity checks
+Project root exists,True,PASSED,
+Correct Python interpreter,True,PASSED,
+Virtual environment active,True,PASSED,
+All project directories remain valid,True,PASSED,
+All required project files remain valid,True,PASSED,
+Project configuration JSON readable,True,PASSED,
+Project configuration contents unchanged,True,PASSED,
+Project configuration checksum matches,True,PASSED,
+Requirements checksum matches,True,PASSED,
+Dataset repository configuration correct,True,PASSED,
+Dataset archive configuration correct,True,PASSED,
+Dataset revision pending acquisition,True,PASSED,
+Official class mapping verification pending,True,PASSED,
+Report manifest schema valid,True,PASSED,
+Expected report manifest entries,True,PASSED,
+Report manifest paths unique,True,PASSED,
+All report paths remain inside report directory,True,PASSED,
+All 17 analysis reports exist,True,PASSED,
+All report file sizes match,True,PASSED,
+All report SHA-256 checksums match,True,PASSED,
+Environment summary JSON unchanged,True,PASSED,
+Environment report configuration hash matches,True,PASSED,
+Environment report requirements hash matches,True,PASSED,
+Raw dataset protection enabled,True,PASSED,
+AppleDouble metadata filtering enabled,True,PASSED,
+Exact duplicate detection required,True,PASSED,
+Cross-split duplicate leakage prohibited,True,PASSED,
+Clean manifest required before training,True,PASSED,
+Historical cricket checkpoints prohibited,True,PASSED,
+Validation-based model selection required,True,PASSED,
+Test-based model tuning prohibited,True,PASSED,
+Historical test exposure documented,True,PASSED,
+CUDA remains available,True,PASSED,
+cuDNN remains available,True,PASSED,
+Minimum project storage available,True,PASSED,
+Deterministic algorithms remain enabled,True,PASSED,
+Dataset archive not yet downloaded,True,PASSED,
+Clean dataset manifest not yet created,True,PASSED,
+Official class mapping not yet created,True,PASSED,
+No existing model checkpoints in fresh project,True,PASSED,

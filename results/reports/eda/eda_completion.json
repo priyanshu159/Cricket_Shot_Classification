@@ -1,0 +1,111 @@
+{
+  "notebook": "03_dataset_eda.ipynb",
+  "project_version": "2.0",
+  "status": "COMPLETED",
+  "completed_at_utc": "2026-12-08T13:58:51.755254+00:00",
+  "dataset_statistics": {
+    "clean_videos": 1682,
+    "number_of_classes": 10,
+    "split_counts": {
+      "train": 1187,
+      "val": 246,
+      "test": 249
+    },
+    "training_imbalance_ratio": 1.1364,
+    "minimum_frames": 25,
+    "maximum_frames": 227,
+    "videos_with_insufficient_frames": {
+      "8": 0,
+      "16": 0,
+      "32": 18
+    }
+  },
+  "source_checksums": {
+    "data/manifests/clean_dataset_manifest.csv": "c371dbccdc22818258ce9f9d0baae04ca5a1d19dd2c88e7201abaee29949ef12",
+    "results/reports/dataset_integrity/dataset_integrity_completion.json": "0564a57f1dbb6cd52048e3cad7cc39904e45860498c579ee10989934353b7354",
+    "results/reports/dataset_acquisition/acquisition_completion.json": "787f3fea99102c3425df8d3094272729acb0b7ce5d1940cfb3d7a9979c439483",
+    "configs/class_mapping.json": "78ac689058ac1f4f39b15bc9f5d4683a1ce5baac5f102541d8f8cca979041321",
+    "configs/project_config.json": "b1e9dba4c34243ee2d23f721e7efc8cfbfd7a52cae8d1f9ba594db52692ba2c7"
+  },
+  "clean_manifest": {
+    "relative_path": "data/manifests/clean_dataset_manifest.csv",
+    "rows": 1682,
+    "sha256": "c371dbccdc22818258ce9f9d0baae04ca5a1d19dd2c88e7201abaee29949ef12"
+  },
+  "integrity_completion_sha256": "0564a57f1dbb6cd52048e3cad7cc39904e45860498c579ee10989934353b7354",
+  "preprocessing_recommendations": {
+    "initial_frames": 8,
+    "experimental_frame_counts": [
+      8,
+      16,
+      32
+    ],
+    "initial_spatial_size": [
+      112,
+      112
+    ],
+    "decoding": "sequential",
+    "sampling": "uniform indices over actual decoded frames, including endpoints",
+    "short_video_policy": "explicit uniform resampling with repeated indices when necessary",
+    "decode_failure_policy": "raise error; no silent fallback",
+    "color_order": "RGB (convert from OpenCV BGR once)",
+    "tensor_layout": "C,T,H,W; batches N,C,T,H,W",
+    "baseline_scaling": "float32 divided by 255",
+    "pretrained_normalization": "use the selected weights' required transforms",
+    "augmentation_split": "train only",
+    "initial_class_weighting": false,
+    "initial_oversampling": false,
+    "model_selection_metric": "validation macro F1"
+  },
+  "evaluation_limitations": {
+    "original_test_previously_examined": true,
+    "independent_test_holdout": false,
+    "near_duplicate_thresholds_are_heuristic": true,
+    "shared_source_relationships_confirmed": false,
+    "complete_source_independence_guaranteed": false,
+    "fresh_independent_holdout_recommended": true
+  },
+  "artifacts": [
+    {
+      "relative_path": "results/reports/eda/class_distribution.csv",
+      "rows": 10,
+      "sha256": "2fdaf98f7460f64b8b90a3cd05d4f8e17012ace6567c157735cb8077ced835a6"
+    },
+    {
+      "relative_path": "results/reports/eda/split_distribution.csv",
+      "rows": 3,
+      "sha256": "1e5356d07860d39e1e9dc2885f42b47a3d786cf326edbc4b459d187110c5c87d"
+    },
+    {
+      "relative_path": "results/reports/eda/video_metadata_by_split.csv",
+      "rows": 3,
+      "sha256": "197d7d9b1510218acf93a126bf85aed9cd2b0caad2c3a59ac1df6ad3d859f120"
+    },
+    {
+      "relative_path": "results/reports/eda/resolution_distribution.csv",
+      "rows": 7,
+      "sha256": "bddda3868ee8c56776eb0bc6ebf1c0b0eb987d3900edb0564efc8f63b8d77fe4"
+    },
+    {
+      "relative_path": "results/reports/eda/fps_distribution.csv",
+      "rows": 8,
+      "sha256": "f9dc8da9af305fb14b92687b785bf6cb655df0302214d2e25f80361bdb81d1b7"
+    },
+    {
+      "relative_path": "results/reports/eda/temporal_sampling_availability.csv",
+      "rows": 9,
+      "sha256": "33b075172471bae7fdfcb417c344ffbc5263f2ca027f85d35f2c54010e089c8e"
+    },
+    {
+      "relative_path": "results/reports/eda/preprocessing_recommendations.json",
+      "sha256": "2736568960bdba626865ce076597a9dc8eec3fa628833565a0926c0c885a0411"
+    }
+  ],
+  "readiness": {
+    "eda_completed": true,
+    "video_preprocessing_allowed": true,
+    "video_preprocessing_verified": false,
+    "model_training_allowed": false
+  },
+  "next_notebook": "04_video_preprocessing.ipynb"
+}

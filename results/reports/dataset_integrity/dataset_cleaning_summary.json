@@ -1,0 +1,80 @@
+{
+    "created_at_utc": "2026-12-08T13:39:08.678753+00:00",
+    "original_videos": 1750,
+    "retained_videos": 1682,
+    "excluded_videos": 68,
+    "retention_percentage": 96.1143,
+    "excluded_by_reason": {
+        "POSSIBLE_SHARED_SOURCE_CROSS_SPLIT": 52,
+        "EXACT_DUPLICATE": 10,
+        "HIGH_CONFIDENCE_NEAR_DUPLICATE": 6
+    },
+    "retained_by_split": {
+        "train": 1187,
+        "test": 249,
+        "val": 246
+    },
+    "policy": {
+        "split_priority": [
+            "test",
+            "val",
+            "train"
+        ],
+        "exact_duplicate_removal": true,
+        "high_confidence_near_duplicate_removal": true,
+        "conservative_shared_source_exclusion": true,
+        "connected_component_grouping": true,
+        "manual_intervention": false,
+        "raw_file_deletion": false,
+        "original_label_modification": false
+    },
+    "input_summary_checksums": {
+        "conflicting_label_analysis_summary.json": "1c9d55e420f34d19400ac660552cf72a5c67616d3cb32bee63971c8ef355fb06",
+        "automated_near_duplicate_summary.json": "650c4dce6ddc09996999ae3c56caaa288f67b963bd0fd8e704b54d463dc625d7",
+        "exact_duplicate_summary.json": "6153e228b65ef19e0320b2c201728625acd805becef7a14f87bb74c2ff834cc0",
+        "near_duplicate_screening_summary.json": "6b1543436acaafdbdb6488936a3478fc840ae60dee0572b8ecda3aac1b019623"
+    },
+    "artifacts": [
+        {
+            "relative_path": "results/reports/dataset_integrity/cleaning_annotated_inventory.csv",
+            "rows": 1750,
+            "sha256": "564155a3e999eb08133757232c8136daf179f2f7f5d197e3d6eed3c70a795cc3"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/retained_dataset_inventory.csv",
+            "rows": 1682,
+            "sha256": "aa65930c3646b7dd61da8fd13a6beb4f4f188b6309435589e3a47b7b5f4bae51"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/excluded_dataset_inventory.csv",
+            "rows": 68,
+            "sha256": "14bb1965151f0a3f5f0ec9786e1cdbf34a45dc3e1aabd07713b2baf9de826ca2"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/dataset_exclusion_summary.csv",
+            "rows": 3,
+            "sha256": "4163aaa4124612e6dc3272076b4f3827603057caeed2e3889465feca4d6c04ed"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/dataset_cleaning_split_summary.csv",
+            "rows": 3,
+            "sha256": "ff99101a04e51d223b276250c6bee54d113aec6ed9d411ab86180668d9d5df21"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/dataset_cleaning_class_summary.csv",
+            "rows": 10,
+            "sha256": "2fdaf98f7460f64b8b90a3cd05d4f8e17012ace6567c157735cb8077ced835a6"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/shared_source_component_summary.csv",
+            "rows": 113,
+            "sha256": "a2cb4782d6a2efb095d86230cee0debb2d972a9fba6e98af3c154e39d99e0e20"
+        }
+    ],
+    "readiness": {
+        "dataset_cleaning_completed": true,
+        "clean_manifest_generation_allowed": true,
+        "clean_dataset_manifest_created": false,
+        "model_training_allowed": false
+    }
+}

@@ -1,0 +1,24 @@
+directory,relative_path,exists,inside_project,status
+Configuration,configs,True,True,PASSED
+Data,data,True,True,PASSED
+Downloads,data\downloads,True,True,PASSED
+Raw data,data\raw,True,True,PASSED
+Processed data,data\processed,True,True,PASSED
+Manifests,data\manifests,True,True,PASSED
+External data,data\external,True,True,PASSED
+Notebooks,notebooks,True,True,PASSED
+Source code,src,True,True,PASSED
+Tests,tests,True,True,PASSED
+Models,models,True,True,PASSED
+Pretrained models,models\pretrained,True,True,PASSED
+Checkpoints,models\checkpoints,True,True,PASSED
+Final model,models\final,True,True,PASSED
+Results,results,True,True,PASSED
+Reports,results\reports,True,True,PASSED
+Figures,results\figures,True,True,PASSED
+Metrics,results\metrics,True,True,PASSED
+Predictions,results\predictions,True,True,PASSED
+Experiments,results\experiments,True,True,PASSED
+Logs,results\logs,True,True,PASSED
+Application,app,True,True,PASSED
+Documentation,docs,True,True,PASSED

@@ -1,0 +1,4 @@
+resolution,total_videos,mismatch_videos,mean_frame_difference,mismatch_percentage
+1280x720,1738,317,0.2089,18.2394
+640x480,11,0,0.0,0.0
+720x480,1,0,0.0,0.0

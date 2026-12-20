@@ -1,0 +1,11 @@
+test,passed,status
+Python random sequence,True,PASSED
+NumPy random sequence,True,PASSED
+PyTorch CPU random tensor,True,PASSED
+PyTorch CUDA random tensor,True,PASSED
+Model weight initialization,True,PASSED
+DataLoader shuffle reproducibility,True,PASSED
+Different seed produces different shuffle,True,PASSED
+Deterministic GPU 3D convolution,True,PASSED
+Deterministic algorithm configuration,True,PASSED
+TF32 disabled for controlled experiments,True,PASSED

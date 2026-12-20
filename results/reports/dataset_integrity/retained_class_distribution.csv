@@ -1,0 +1,11 @@
+class_name,train,val,test,total
+cover,122,25,25,172
+defense,121,24,25,170
+flick,122,25,25,172
+hook,110,24,25,159
+late_cut,116,24,25,165
+lofted,125,25,25,175
+pull,119,24,25,168
+square_cut,116,25,24,165
+straight,118,25,25,168
+sweep,118,25,25,168

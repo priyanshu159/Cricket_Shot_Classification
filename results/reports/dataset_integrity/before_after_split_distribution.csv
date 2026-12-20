@@ -1,0 +1,4 @@
+split,original,retained,excluded,retention_percentage
+train,1250,1187,63,94.96
+val,250,246,4,98.4
+test,250,249,1,99.6

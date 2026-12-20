@@ -1,0 +1,44 @@
+{
+  "model": "mc3_18",
+  "frames": 32,
+  "batch_size": 1,
+  "device": "cuda",
+  "amp": true,
+  "mean": [
+    0.43216,
+    0.394666,
+    0.37645
+  ],
+  "std": [
+    0.22803,
+    0.22145,
+    0.216989
+  ],
+  "dropout": 0.3,
+  "augmentation": false,
+  "checkpoint_sha256": "b1fa95a85f68661f122ead9a0eca5bc0a1c05eed9a8883a6c0f24988268941b3",
+  "torch": "2.7.0+cu128",
+  "test_based_tuning": false,
+  "checkpoint": "models/advanced_model_comparison/mc3_18/best_model.pth",
+  "architecture_module_sha256": "be0075674d3d26f2b16d7152611d2562a7979441a61dc90d8a10152b5eef05a4",
+  "class_names": [
+    "cover",
+    "defense",
+    "flick",
+    "hook",
+    "late_cut",
+    "lofted",
+    "pull",
+    "square_cut",
+    "straight",
+    "sweep"
+  ],
+  "max_upload_bytes": 52428800,
+  "max_frames": 1800,
+  "max_pixels": 8294400,
+  "max_decode_seconds": 90,
+  "sampling": "uniform_floor_including_endpoints",
+  "resize": "direct_square_INTER_AREA",
+  "color": "RGB",
+  "short_video_policy": "repeat_uniform_indices"
+}

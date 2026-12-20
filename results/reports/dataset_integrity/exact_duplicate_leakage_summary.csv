@@ -1,0 +1,4 @@
+split,original_videos,cross_split_duplicate_members,affected_percentage
+train,1250,3,0.24
+val,250,1,0.4
+test,250,2,0.8

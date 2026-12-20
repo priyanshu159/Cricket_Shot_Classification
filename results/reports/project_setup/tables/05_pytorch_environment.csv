@@ -1,0 +1,6 @@
+check,passed,status
+PyTorch version correct,True,PASSED
+Torchvision version correct,True,PASSED
+CUDA runtime correct,True,PASSED
+CUDA available,True,PASSED
+cuDNN available,True,PASSED

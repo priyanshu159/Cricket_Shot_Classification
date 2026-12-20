@@ -1,0 +1,4 @@
+split,total_videos,mismatch_videos,mean_frame_difference,mismatch_percentage
+test,250,48,0.236,19.2
+train,1250,222,0.2024,17.76
+val,250,47,0.204,18.8

@@ -1,0 +1,19 @@
+{
+  "model": "mc3_18",
+  "parameters": 11495370,
+  "frames": 32,
+  "epochs": 20,
+  "best_epoch": 13,
+  "loss": 0.47461508638490507,
+  "accuracy": 0.8658536585365854,
+  "macro_f1": 0.8654741189582424,
+  "macro_precision": 0.8721398179115571,
+  "macro_recall": 0.8663333333333334,
+  "training_seconds": 1160.4679911999265,
+  "physical_batch_size": 1,
+  "effective_batch_size": 4,
+  "peak_allocated_mib": 315.9404296875,
+  "best_model": "models/advanced_model_comparison/mc3_18/best_model.pth",
+  "best_model_sha256": "b1fa95a85f68661f122ead9a0eca5bc0a1c05eed9a8883a6c0f24988268941b3",
+  "test_evaluated": false
+}

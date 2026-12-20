@@ -1,0 +1,499 @@
+{
+    "report_version": 1,
+    "created_at_utc": "2026-12-06T14:04:48.544582+00:00",
+    "repository_id": "rokmr/cricket-shot",
+    "pinned_revision": "d8ef77a54f1612a42a0ab49f732e49baf9c3cef8",
+    "project_configuration_sha256": "b1e9dba4c34243ee2d23f721e7efc8cfbfd7a52cae8d1f9ba594db52692ba2c7",
+    "archive_sha256": "0fef3aa8d6a69ef9e868aff62a00c8017d7259bce4bd3afdafb59687e20c3d8a",
+    "extraction_report_sha256": "6e49fe7f992329ecd3794194c8bae642089b68b7b6659c856876c945e7a0814f",
+    "extraction_inventory_sha256": "e1b878c53dddf1456d9a7427424fefc50bbd0df9fda14134cc584ef7b1741e87",
+    "class_mapping_report_sha256": "1ace4941dda9a277798596a8d57f2f9fb09fcd4d9c26dd7e13964b5a0c84f849",
+    "official_class_mapping_sha256": "78ac689058ac1f4f39b15bc9f5d4683a1ce5baac5f102541d8f8cca979041321",
+    "inventory_statistics": {
+        "total_videos": 1750,
+        "number_of_classes": 10,
+        "total_video_bytes": 2947746195,
+        "split_counts": {
+            "train": 1250,
+            "val": 250,
+            "test": 250
+        },
+        "class_counts": {
+            "cover": 175,
+            "defense": 175,
+            "flick": 175,
+            "hook": 175,
+            "late_cut": 175,
+            "lofted": 175,
+            "pull": 175,
+            "square_cut": 175,
+            "straight": 175,
+            "sweep": 175
+        },
+        "split_class_counts": [
+            {
+                "split": "test",
+                "class_name": "cover",
+                "video_count": 25
+            },
+            {
+                "split": "test",
+                "class_name": "defense",
+                "video_count": 25
+            },
+            {
+                "split": "test",
+                "class_name": "flick",
+                "video_count": 25
+            },
+            {
+                "split": "test",
+                "class_name": "hook",
+                "video_count": 25
+            },
+            {
+                "split": "test",
+                "class_name": "late_cut",
+                "video_count": 25
+            },
+            {
+                "split": "test",
+                "class_name": "lofted",
+                "video_count": 25
+            },
+            {
+                "split": "test",
+                "class_name": "pull",
+                "video_count": 25
+            },
+            {
+                "split": "test",
+                "class_name": "square_cut",
+                "video_count": 25
+            },
+            {
+                "split": "test",
+                "class_name": "straight",
+                "video_count": 25
+            },
+            {
+                "split": "test",
+                "class_name": "sweep",
+                "video_count": 25
+            },
+            {
+                "split": "train",
+                "class_name": "cover",
+                "video_count": 125
+            },
+            {
+                "split": "train",
+                "class_name": "defense",
+                "video_count": 125
+            },
+            {
+                "split": "train",
+                "class_name": "flick",
+                "video_count": 125
+            },
+            {
+                "split": "train",
+                "class_name": "hook",
+                "video_count": 125
+            },
+            {
+                "split": "train",
+                "class_name": "late_cut",
+                "video_count": 125
+            },
+            {
+                "split": "train",
+                "class_name": "lofted",
+                "video_count": 125
+            },
+            {
+                "split": "train",
+                "class_name": "pull",
+                "video_count": 125
+            },
+            {
+                "split": "train",
+                "class_name": "square_cut",
+                "video_count": 125
+            },
+            {
+                "split": "train",
+                "class_name": "straight",
+                "video_count": 125
+            },
+            {
+                "split": "train",
+                "class_name": "sweep",
+                "video_count": 125
+            },
+            {
+                "split": "val",
+                "class_name": "cover",
+                "video_count": 25
+            },
+            {
+                "split": "val",
+                "class_name": "defense",
+                "video_count": 25
+            },
+            {
+                "split": "val",
+                "class_name": "flick",
+                "video_count": 25
+            },
+            {
+                "split": "val",
+                "class_name": "hook",
+                "video_count": 25
+            },
+            {
+                "split": "val",
+                "class_name": "late_cut",
+                "video_count": 25
+            },
+            {
+                "split": "val",
+                "class_name": "lofted",
+                "video_count": 25
+            },
+            {
+                "split": "val",
+                "class_name": "pull",
+                "video_count": 25
+            },
+            {
+                "split": "val",
+                "class_name": "square_cut",
+                "video_count": 25
+            },
+            {
+                "split": "val",
+                "class_name": "straight",
+                "video_count": 25
+            },
+            {
+                "split": "val",
+                "class_name": "sweep",
+                "video_count": 25
+            }
+        ],
+        "class_to_idx": {
+            "cover": 0,
+            "defense": 1,
+            "flick": 2,
+            "hook": 3,
+            "late_cut": 4,
+            "lofted": 5,
+            "pull": 6,
+            "square_cut": 7,
+            "straight": 8,
+            "sweep": 9
+        },
+        "unique_video_ids": 1750,
+        "file_sizes_verified": 1750,
+        "file_hashes_verified": 1750,
+        "training_eligible_videos": 0
+    },
+    "inventory_policy": {
+        "inventory_type": "original_raw_dataset",
+        "video_id_method": "sha256_repository_revision_relative_path",
+        "relative_paths": true,
+        "original_splits_preserved": true,
+        "raw_dataset_modified": false,
+        "duplicate_content_removed": false,
+        "video_metadata_fields_populated": false,
+        "training_allowed": false
+    },
+    "verification": {
+        "total_checks": 42,
+        "passed_checks": 42,
+        "failed_checks": 0,
+        "elapsed_seconds": 35.342,
+        "records": [
+            {
+                "check": "Extraction report checksum verified",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "Extraction inventory checksum verified",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "Official class mapping checksum verified",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "Dataset root exists",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "Manifest directory exists",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "Clean dataset manifest remains pending",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "Official class mapping matches Cell 8",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "Class indices are contiguous",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "Extraction inventory contains 1750 records",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "Extraction inventory paths are unique",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "All extraction hashes are valid",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "Only expected split directories exist",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "train: class directories verified",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "val: class directories verified",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "test: class directories verified",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "Exactly 1750 video files discovered",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "Scanned video paths are unique",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "Scanned files match extraction inventory",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "Original inventory contains 1750 records",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "All video IDs are unique",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "All video file paths are unique",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "All file sizes verified",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "All SHA-256 hashes verified",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "All class indices match official mapping",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "Total bytes match extraction report",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "Required manifest columns present",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "No raw videos marked training eligible",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "Original split counts verified",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "All ten classes represented",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "All thirty split-class combinations verified",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "Original class balance verified",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "Protected source files unchanged",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "Original archive checksum unchanged",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "Official mapping unchanged",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "Extraction inventory unchanged",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "Clean manifest remains pending",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "Saved inventory row count verified",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "Saved inventory SHA-256 verified",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "Saved video IDs match original records",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "Saved video hashes match original records",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "Unverified video metadata remains empty",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "Saved inventory prohibits training eligibility",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            }
+        ]
+    },
+    "artifacts": {
+        "original_dataset_inventory": {
+            "relative_path": "data/manifests/original_dataset_inventory.csv",
+            "sha256": "354c9aeb6bb4e09495873f228497c07f338112715d623f46346fad99243c9ac6",
+            "rows": 1750
+        },
+        "original_split_summary": {
+            "relative_path": "results/reports/dataset_acquisition/original_split_summary.csv",
+            "sha256": "63b08ace0545e495c4b01f01861971790e7c1e4866f4c0cd8c7f3fde45ea3d4f"
+        },
+        "inventory_verification_checks": {
+            "relative_path": "results/reports/dataset_acquisition/initial_dataset_inventory_checks.csv",
+            "sha256": "7e305b2d229f9ba2d1eba880950a5dd031313cc2a050e624ece54c7f73133179"
+        }
+    },
+    "readiness": {
+        "original_dataset_inventory_created": true,
+        "original_split_distribution_verified": true,
+        "official_class_mapping_verified": true,
+        "raw_video_file_hashes_verified": true,
+        "dataset_integrity_analysis_allowed": true,
+        "video_metadata_verified": false,
+        "video_decoding_verified": false,
+        "duplicate_content_analysis_completed": false,
+        "clean_dataset_manifest_created": false,
+        "model_training_allowed": false
+    }
+}

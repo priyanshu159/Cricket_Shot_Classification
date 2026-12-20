@@ -1,0 +1,19 @@
+{
+  "model": "r2plus1d_18",
+  "parameters": 31305255,
+  "frames": 32,
+  "epochs": 30,
+  "best_epoch": 29,
+  "loss": 0.7187377558491095,
+  "accuracy": 0.8536585365853658,
+  "macro_f1": 0.8546196223170119,
+  "macro_precision": 0.8568974358974358,
+  "macro_recall": 0.8541666666666666,
+  "training_seconds": 2443.67671900033,
+  "physical_batch_size": 1,
+  "effective_batch_size": 4,
+  "peak_allocated_mib": 575.27001953125,
+  "best_model": "models/advanced_model_comparison/r2plus1d_18/best_model.pth",
+  "best_model_sha256": "34a6b378f9cbd88701bb5ddc040e8cd1bd75f1cf077acaa3b422be858d6ac286",
+  "test_evaluated": false
+}

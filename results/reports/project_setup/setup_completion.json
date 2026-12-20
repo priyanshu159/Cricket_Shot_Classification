@@ -1,0 +1,50 @@
+{
+    "project_name": "Cricket Shot Classification Using Deep Learning",
+    "project_version": "2.0",
+    "notebook": "00_project_setup.ipynb",
+    "completed_at_utc": "2026-12-04T19:28:12.339775+00:00",
+    "status": "COMPLETED",
+    "verification": {
+        "total_final_checks": 48,
+        "passed_final_checks": 48,
+        "failed_final_checks": 0,
+        "verified_analysis_reports": 17
+    },
+    "configuration": {
+        "relative_path": "configs/project_config.json",
+        "sha256": "b1e9dba4c34243ee2d23f721e7efc8cfbfd7a52cae8d1f9ba594db52692ba2c7"
+    },
+    "requirements": {
+        "relative_path": "requirements.txt",
+        "sha256": "8ca875c7d743b02ba9e9bf44ba91fd0c15a5f167d43ac24ac2d33876f73e7a61"
+    },
+    "report_manifest": {
+        "relative_path": "results/reports/project_setup/report_manifest.csv",
+        "sha256": "de76e7a4d63b1b5cd41db6d15367fa6c60cc46aab843c6a08eb511ef007767f6"
+    },
+    "final_verification_report": {
+        "relative_path": "results/reports/project_setup/final_setup_verification.csv",
+        "sha256": "9a4fabd82859316688a9702e614b8930e47d7b181f6d2d578e74d790ca43adaf"
+    },
+    "resources": {
+        "available_ram_gib": 1.36,
+        "free_project_storage_gib": 154.82,
+        "gpu_vram_gib": 4.0
+    },
+    "resource_warnings": [
+        "Available RAM is 1.36 GiB. Recommended before training: 5 GiB or more.",
+        "GPU VRAM is approximately 4 GiB. Model-specific memory feasibility tests are required.",
+        "PYTHONHASHSEED must be configured before starting future training kernels.",
+        "CUBLAS_WORKSPACE_CONFIG must be configured before CUDA initialization in training notebooks."
+    ],
+    "readiness": {
+        "project_setup_completed": true,
+        "dataset_acquisition_allowed": true,
+        "dataset_integrity_verified": false,
+        "video_preprocessing_verified": false,
+        "model_memory_feasibility_verified": false,
+        "model_training_allowed": false,
+        "final_evaluation_allowed": false
+    },
+    "next_notebook": "01_dataset_download.ipynb"
+}

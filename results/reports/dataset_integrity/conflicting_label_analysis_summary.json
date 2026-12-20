@@ -1,0 +1,81 @@
+{
+    "repository_id": "rokmr/cricket-shot",
+    "pinned_revision": "d8ef77a54f1612a42a0ab49f732e49baf9c3cef8",
+    "created_at_utc": "2026-12-08T12:36:31.460518+00:00",
+    "total_original_videos": 1750,
+    "invalid_class_names": 0,
+    "invalid_class_indices": 0,
+    "total_exact_duplicate_groups": 10,
+    "total_exact_duplicate_pairs": 10,
+    "same_label_duplicate_pairs": 10,
+    "conflicting_label_groups": 0,
+    "conflicting_label_pairs": 0,
+    "conflicting_label_members": 0,
+    "label_conflicts_detected": false,
+    "manual_review_required": false,
+    "conflicts_by_split": {
+        "train": 0,
+        "val": 0,
+        "test": 0
+    },
+    "conflicts_by_class": {
+        "cover": 0,
+        "defense": 0,
+        "flick": 0,
+        "hook": 0,
+        "late_cut": 0,
+        "lofted": 0,
+        "pull": 0,
+        "square_cut": 0,
+        "straight": 0,
+        "sweep": 0
+    },
+    "split_duplicate_summary_sha256": "c74ecba0b31fd14e492d80ec01a7e69e919c275b67978a318b72067e92e3f116",
+    "artifacts": [
+        {
+            "relative_path": "results/reports/dataset_integrity/conflicting_label_groups.csv",
+            "rows": 0,
+            "sha256": "023ca88dcd06535942855f6b5b7e21e0eaca018bc083dd8f5622692a45390809"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/conflicting_label_pairs.csv",
+            "rows": 0,
+            "sha256": "279eb7832a8273272d421488a976132ebea16e5b2ba91739bdb72e26727abc0b"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/conflicting_label_members.csv",
+            "rows": 0,
+            "sha256": "e3811f6a97cc51164c3db24b3e3b26d0fba74786516abaf7e1d8cff7b2279c87"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/same_label_duplicate_pairs.csv",
+            "rows": 10,
+            "sha256": "5b3e85a0623ebb4db918df127696edccc265115f400cbbd912a6896df9f7d11e"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/conflicting_label_split_summary.csv",
+            "rows": 3,
+            "sha256": "977c00fe61db69aabd1175029faf6a51184435d935bddf4a705b66ad2ddc3de9"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/conflicting_label_class_summary.csv",
+            "rows": 10,
+            "sha256": "a533d4238aadaca78a5e0058355e17761206de3afdf8779d5c5cce73d87b10fc"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/conflict_annotated_inventory.csv",
+            "rows": 1750,
+            "sha256": "12bb27eb3a5b3322af64cbc4f1d31f6ed60b392f9713dcd5537479a6a4d62aa3"
+        }
+    ],
+    "elapsed_seconds": 0.465,
+    "readiness": {
+        "conflicting_label_analysis_completed": true,
+        "unresolved_exact_label_conflicts": false,
+        "near_duplicate_analysis_allowed": true,
+        "near_duplicate_analysis_completed": false,
+        "duplicate_removal_completed": false,
+        "clean_dataset_manifest_created": false,
+        "model_training_allowed": false
+    }
+}

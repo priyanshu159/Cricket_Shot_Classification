@@ -1,0 +1,48 @@
+# ==================================================
+# Cricket Shot Classification V2
+# Deployment Requirements
+# Python 3.11 | CUDA 12.8
+# ==================================================
+
+--extra-index-url https://download.pytorch.org/whl/cu128
+
+# Streamlit Dashboard
+streamlit==1.62.0
+altair==6.4.0
+pyarrow==19.0.1
+
+# ASGI Server Dependencies
+starlette==1.10.0
+uvicorn==0.56.0
+anyio==4.16.0
+httptools==0.9.0
+
+# Numerical and Data Processing
+numpy==1.26.4
+pandas==2.2.3
+scipy==1.15.3
+
+# Video Processing
+opencv-python==4.11.0.86
+Pillow==11.2.1
+
+# Deep Learning
+torch==2.7.0+cu128
+torchvision==0.22.0+cu128
+
+# Pose Estimation
+ultralytics==8.3.230
+ultralytics-thop==2.2.5
+
+# Machine Learning and Visualization
+scikit-learn==1.6.1
+matplotlib==3.10.3
+seaborn==0.13.2
+
+# Utilities
+tqdm==4.67.1
+psutil==7.0.0
+PyYAML==6.0.2
+
+# FFmpeg and FFprobe must be installed separately.
+# Preserve the validated CUDA-enabled PyTorch wheels.

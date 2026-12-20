@@ -1,0 +1,24 @@
+{
+  "frames": 32,
+  "epochs": 22,
+  "best_epoch": 15,
+  "loss": 0.7746813520183408,
+  "accuracy": 0.8089430894308943,
+  "macro_f1": 0.8114935982000592,
+  "macro_precision": 0.8181655608883871,
+  "macro_recall": 0.8099999999999999,
+  "training_seconds": 1523.828272000188,
+  "physical_batch_size": 1,
+  "effective_batch_size": 4,
+  "peak_allocated_mib": 871.2421875,
+  "best_model": "models/temporal_sampling/frames_32/best_model.pth",
+  "best_model_sha256": "3f1e27fda853f89cbaa718d0ffbbf35e2b2c32d15fe2bc763df851343cd5e401",
+  "test_evaluated": false,
+  "manifest": {
+    "relative_path": "results/reports/temporal_sampling/frames_32_manifest.csv",
+    "sha256": "5699636a247583b24edbae8a6c8c395740f31a84621d7db006316683564321c7"
+  },
+  "selection_metric": "validation_macro_f1",
+  "tie_break": "fewer_frames",
+  "reference_completion_sha256": "0c6572897e1de5c46b9f3ab51d858f7cd2dff041bfd2da5aac12183ab24391d4"
+}

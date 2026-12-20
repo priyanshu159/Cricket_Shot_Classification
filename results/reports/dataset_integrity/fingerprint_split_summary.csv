@@ -1,0 +1,4 @@
+split,videos,sampled_frames,low_diversity_videos
+train,1250,15000,0
+val,250,3000,0
+test,250,3000,0

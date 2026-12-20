@@ -1,0 +1,184 @@
+{
+  "notebook": "09_advanced_model_comparison.ipynb",
+  "project_version": "2.0",
+  "status": "COMPLETED",
+  "completed_at_utc": "2026-12-10T12:08:07.846568+00:00",
+  "temporal_completion_sha256": "b9bda4364d66160870fce3b56cb89940360463e61cc7a502d685fdddae98645e",
+  "experiments": [
+    {
+      "frames": 32,
+      "epochs": 22,
+      "best_epoch": 15,
+      "loss": 0.7746813520183408,
+      "accuracy": 0.8089430894308943,
+      "macro_f1": 0.8114935982000592,
+      "macro_precision": 0.8181655608883871,
+      "macro_recall": 0.8099999999999999,
+      "training_seconds": 1523.828272000188,
+      "physical_batch_size": 1,
+      "effective_batch_size": 4,
+      "peak_allocated_mib": 871.2421875,
+      "best_model": "models/temporal_sampling/frames_32/best_model.pth",
+      "best_model_sha256": "3f1e27fda853f89cbaa718d0ffbbf35e2b2c32d15fe2bc763df851343cd5e401",
+      "test_evaluated": false,
+      "model": "r3d_18",
+      "parameters": 33171402
+    },
+    {
+      "model": "mc3_18",
+      "parameters": 11495370,
+      "frames": 32,
+      "epochs": 20,
+      "best_epoch": 13,
+      "loss": 0.47461508638490507,
+      "accuracy": 0.8658536585365854,
+      "macro_f1": 0.8654741189582424,
+      "macro_precision": 0.8721398179115571,
+      "macro_recall": 0.8663333333333334,
+      "training_seconds": 1160.4679911999265,
+      "physical_batch_size": 1,
+      "effective_batch_size": 4,
+      "peak_allocated_mib": 315.9404296875,
+      "best_model": "models/advanced_model_comparison/mc3_18/best_model.pth",
+      "best_model_sha256": "b1fa95a85f68661f122ead9a0eca5bc0a1c05eed9a8883a6c0f24988268941b3",
+      "test_evaluated": false
+    },
+    {
+      "model": "r2plus1d_18",
+      "parameters": 31305255,
+      "frames": 32,
+      "epochs": 30,
+      "best_epoch": 29,
+      "loss": 0.7187377558491095,
+      "accuracy": 0.8536585365853658,
+      "macro_f1": 0.8546196223170119,
+      "macro_precision": 0.8568974358974358,
+      "macro_recall": 0.8541666666666666,
+      "training_seconds": 2443.67671900033,
+      "physical_batch_size": 1,
+      "effective_batch_size": 4,
+      "peak_allocated_mib": 575.27001953125,
+      "best_model": "models/advanced_model_comparison/r2plus1d_18/best_model.pth",
+      "best_model_sha256": "34a6b378f9cbd88701bb5ddc040e8cd1bd75f1cf077acaa3b422be858d6ac286",
+      "test_evaluated": false
+    }
+  ],
+  "selected_architecture": {
+    "model": "mc3_18",
+    "parameters": 11495370,
+    "frames": 32,
+    "epochs": 20,
+    "best_epoch": 13,
+    "loss": 0.47461508638490507,
+    "accuracy": 0.8658536585365854,
+    "macro_f1": 0.8654741189582424,
+    "macro_precision": 0.8721398179115571,
+    "macro_recall": 0.8663333333333334,
+    "training_seconds": 1160.4679911999265,
+    "physical_batch_size": 1,
+    "effective_batch_size": 4,
+    "peak_allocated_mib": 315.9404296875,
+    "best_model": "models/advanced_model_comparison/mc3_18/best_model.pth",
+    "best_model_sha256": "b1fa95a85f68661f122ead9a0eca5bc0a1c05eed9a8883a6c0f24988268941b3",
+    "test_evaluated": false,
+    "manifest": {
+      "relative_path": "results/reports/temporal_sampling/frames_32_manifest.csv",
+      "sha256": "5699636a247583b24edbae8a6c8c395740f31a84621d7db006316683564321c7"
+    },
+    "selection_metric": "validation_macro_f1",
+    "tie_break": "fewer_parameters_then_model_name"
+  },
+  "artifacts": [
+    {
+      "relative_path": "models/advanced_model_comparison/mc3_18/best_model.pth",
+      "sha256": "b1fa95a85f68661f122ead9a0eca5bc0a1c05eed9a8883a6c0f24988268941b3"
+    },
+    {
+      "relative_path": "models/advanced_model_comparison/mc3_18/last_checkpoint.pth",
+      "sha256": "9e3cfeca791ce892109a20fbfb6b24f6a3532c93684035be3592e049a3779654"
+    },
+    {
+      "relative_path": "models/advanced_model_comparison/r2plus1d_18/best_model.pth",
+      "sha256": "34a6b378f9cbd88701bb5ddc040e8cd1bd75f1cf077acaa3b422be858d6ac286"
+    },
+    {
+      "relative_path": "models/advanced_model_comparison/r2plus1d_18/last_checkpoint.pth",
+      "sha256": "30c2992d157b98e28db143dcc6f8aa6bb46108d0f6fc22475569df2a2413f108"
+    },
+    {
+      "relative_path": "results/reports/advanced_model_comparison/architecture_comparison.csv",
+      "sha256": "71ff32fea44d41352a44e51f5679ae05e2193c977259d7bb2b962b619d6a0d2d"
+    },
+    {
+      "relative_path": "results/reports/advanced_model_comparison/mc3_18/evaluation_metrics.json",
+      "sha256": "7e38de2e19143952d5891499db92b3cce2599b84c6e3a514165f34eb4925d0e3"
+    },
+    {
+      "relative_path": "results/reports/advanced_model_comparison/mc3_18/training_config.json",
+      "sha256": "0dac57942a03c67784ad10633628afd6dc8f15f80828bf5ff85c8046c5935ec1"
+    },
+    {
+      "relative_path": "results/reports/advanced_model_comparison/mc3_18/training_history.csv",
+      "sha256": "e70c1c65c8592a82f0a878c243e78de77ad5fa509502930d29587dd84eeeeb5f"
+    },
+    {
+      "relative_path": "results/reports/advanced_model_comparison/mc3_18/validation_classification_report.csv",
+      "sha256": "69eee49a8c4ae91106d7d2449528fc2fd1f65015e9a6b569fadbad3ecad9fa81"
+    },
+    {
+      "relative_path": "results/reports/advanced_model_comparison/mc3_18/validation_confusion_matrix.csv",
+      "sha256": "bbbab889e277b2e229318664184f4b9ee985ab18d69b723f898e6f4fb94afb20"
+    },
+    {
+      "relative_path": "results/reports/advanced_model_comparison/r2plus1d_18/evaluation_metrics.json",
+      "sha256": "1ad3ffb963c01c2d5685b056104503bfde6466720c3d4a0afe4009771d73b9c8"
+    },
+    {
+      "relative_path": "results/reports/advanced_model_comparison/r2plus1d_18/training_config.json",
+      "sha256": "5ee384284c68f44cc96700999427dd7d34549a982e30f20410a73600ae02ca1b"
+    },
+    {
+      "relative_path": "results/reports/advanced_model_comparison/r2plus1d_18/training_history.csv",
+      "sha256": "e2ca7f6aaa20288223d4d2ada41e166190256696c4978ff13e42f22a791774bf"
+    },
+    {
+      "relative_path": "results/reports/advanced_model_comparison/r2plus1d_18/validation_classification_report.csv",
+      "sha256": "567b1a664c87352219eaea2f9841902b9270cee5d917125cf3aac085d073360a"
+    },
+    {
+      "relative_path": "results/reports/advanced_model_comparison/r2plus1d_18/validation_confusion_matrix.csv",
+      "sha256": "c9ad72be6d0c626b90396e4a52d3717b3a8dd24287073722ceb31a9e080969fc"
+    },
+    {
+      "relative_path": "results/reports/advanced_model_comparison/selected_architecture.json",
+      "sha256": "48c2efc6ce7c418013535eeb220d5160c7ccbc3a954e761eaf996b10d75575f3"
+    },
+    {
+      "relative_path": "src/advanced_video_models.py",
+      "sha256": "be0075674d3d26f2b16d7152611d2562a7979441a61dc90d8a10152b5eef05a4"
+    }
+  ],
+  "test_evaluated": false,
+  "evaluation_limitations": {
+    "original_test_previously_examined": true,
+    "independent_test_holdout": false,
+    "near_duplicate_thresholds_are_heuristic": true,
+    "shared_source_relationships_confirmed": false,
+    "complete_source_independence_guaranteed": false,
+    "fresh_independent_holdout_recommended": true
+  },
+  "comparison_limitations": [
+    "one seed per architecture",
+    "different pretrained architectures and trainable parameter counts",
+    "R3D-18 imported rather than retrained",
+    "square resize adaptation",
+    "validation used for model selection",
+    "training times affected by hardware conditions"
+  ],
+  "readiness": {
+    "advanced_model_comparison_completed": true,
+    "model_optimization_allowed": true,
+    "final_evaluation_allowed": false
+  },
+  "next_notebook": "10_model_optimization.ipynb"
+}

@@ -1,0 +1,19 @@
+{
+  "coverage": {
+    "train": 1187,
+    "val": 246,
+    "test": 249
+  },
+  "batches": {
+    "train": 297,
+    "val": 62,
+    "test": 63
+  },
+  "device": "cuda",
+  "cuda_transfer_peak_mib": 4.6,
+  "performance": {
+    "samples": 120,
+    "seconds": 0.2886,
+    "samples_per_second": 415.76
+  }
+}

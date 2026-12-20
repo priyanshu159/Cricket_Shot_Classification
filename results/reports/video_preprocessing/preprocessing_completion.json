@@ -1,0 +1,80 @@
+{
+  "notebook": "04_video_preprocessing.ipynb",
+  "project_version": "2.0",
+  "status": "COMPLETED",
+  "completed_at_utc": "2026-12-08T15:11:56.212427+00:00",
+  "eda_completion_sha256": "a23078f3f4461cfc52944f65f6e45296e5d7aa22437b8ddeeb145ed74eda4762",
+  "clean_manifest": {
+    "relative_path": "data/manifests/clean_dataset_manifest.csv",
+    "rows": 1682,
+    "sha256": "c371dbccdc22818258ce9f9d0baae04ca5a1d19dd2c88e7201abaee29949ef12"
+  },
+  "preprocessed_manifest": {
+    "relative_path": "results/reports/video_preprocessing/preprocessed_video_manifest.csv",
+    "sha256": "87ea065ec48dcc4a8963c0a8ff9b0bb03315619663b7efb9675c812d525e65e4",
+    "rows": 1682
+  },
+  "dataset_statistics": {
+    "processed_videos": 1682,
+    "failed_videos": 0,
+    "split_counts": {
+      "train": 1187,
+      "test": 249,
+      "val": 246
+    },
+    "array_shape": [
+      8,
+      112,
+      112,
+      3
+    ],
+    "array_dtype": "uint8",
+    "reused_arrays": 3
+  },
+  "preprocessing_policy": {
+    "version": 1,
+    "frames": 8,
+    "height": 112,
+    "width": 112,
+    "layout": "THWC",
+    "dtype": "uint8",
+    "color": "RGB",
+    "sampling": "uniform_floor_including_endpoints",
+    "short_video_policy": "repeat_uniform_indices",
+    "decoder": "opencv_sequential",
+    "opencv_version": "4.11.0",
+    "resize": "direct_square_INTER_AREA",
+    "fallback": false,
+    "augmentation": false,
+    "normalization": "none_in_cache"
+  },
+  "policy_id": "835746d4633fa8086ef0d52161cd51285bfee21b4c837aba7e2fd447d5dd1059",
+  "artifacts": [
+    {
+      "relative_path": "results/reports/video_preprocessing/preprocessed_video_manifest.csv",
+      "sha256": "87ea065ec48dcc4a8963c0a8ff9b0bb03315619663b7efb9675c812d525e65e4"
+    },
+    {
+      "relative_path": "results/reports/video_preprocessing/preprocessing_policy.json",
+      "sha256": "8195e8d542f3e5bfd3b0b73ea7cb606534173c4c1e1d9f72d948bc2f88a4128b"
+    },
+    {
+      "relative_path": "results/reports/video_preprocessing/preprocessing_failures.csv",
+      "sha256": "0418fbc1aa15ed1ad89419fb09cb3a59ee7f2fd4ec4641fb109e8b6b815beef8"
+    }
+  ],
+  "evaluation_limitations": {
+    "original_test_previously_examined": true,
+    "independent_test_holdout": false,
+    "near_duplicate_thresholds_are_heuristic": true,
+    "shared_source_relationships_confirmed": false,
+    "complete_source_independence_guaranteed": false,
+    "fresh_independent_holdout_recommended": true
+  },
+  "readiness": {
+    "video_preprocessing_verified": true,
+    "pytorch_dataset_pipeline_allowed": true,
+    "model_training_allowed": false
+  },
+  "next_notebook": "05_pytorch_dataset_pipeline.ipynb"
+}

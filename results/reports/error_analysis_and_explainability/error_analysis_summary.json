@@ -1,0 +1,71 @@
+{
+  "test_videos": 249,
+  "correct": 211,
+  "incorrect": 38,
+  "high_confidence_errors": 9,
+  "errors_true_in_top3": 30,
+  "explained_videos": 48,
+  "gradcam_maps": 86,
+  "zero_cam_maps": 0,
+  "fp32_prediction_mismatch_maps": 0,
+  "top_confusions": [
+    {
+      "class_name": "flick",
+      "predicted_class": "cover",
+      "count": 6
+    },
+    {
+      "class_name": "square_cut",
+      "predicted_class": "cover",
+      "count": 4
+    },
+    {
+      "class_name": "cover",
+      "predicted_class": "square_cut",
+      "count": 2
+    },
+    {
+      "class_name": "late_cut",
+      "predicted_class": "square_cut",
+      "count": 2
+    },
+    {
+      "class_name": "late_cut",
+      "predicted_class": "sweep",
+      "count": 2
+    },
+    {
+      "class_name": "pull",
+      "predicted_class": "flick",
+      "count": 2
+    },
+    {
+      "class_name": "straight",
+      "predicted_class": "late_cut",
+      "count": 2
+    },
+    {
+      "class_name": "cover",
+      "predicted_class": "lofted",
+      "count": 1
+    },
+    {
+      "class_name": "cover",
+      "predicted_class": "pull",
+      "count": 1
+    },
+    {
+      "class_name": "defense",
+      "predicted_class": "late_cut",
+      "count": 1
+    }
+  ],
+  "limitations": [
+    "Grad-CAM is coarse and not causal",
+    "Maps normalized individually; magnitudes not comparable across clips",
+    "Temporal indices are sampled positions, not timestamps",
+    "Full precision explanations may differ from AMP predictions",
+    "Metadata associations are descriptive",
+    "Previously examined test benchmark; no tuning from test diagnostics"
+  ]
+}

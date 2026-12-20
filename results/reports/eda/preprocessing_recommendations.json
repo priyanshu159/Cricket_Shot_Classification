@@ -1,0 +1,24 @@
+{
+  "initial_frames": 8,
+  "experimental_frame_counts": [
+    8,
+    16,
+    32
+  ],
+  "initial_spatial_size": [
+    112,
+    112
+  ],
+  "decoding": "sequential",
+  "sampling": "uniform indices over actual decoded frames, including endpoints",
+  "short_video_policy": "explicit uniform resampling with repeated indices when necessary",
+  "decode_failure_policy": "raise error; no silent fallback",
+  "color_order": "RGB (convert from OpenCV BGR once)",
+  "tensor_layout": "C,T,H,W; batches N,C,T,H,W",
+  "baseline_scaling": "float32 divided by 255",
+  "pretrained_normalization": "use the selected weights' required transforms",
+  "augmentation_split": "train only",
+  "initial_class_weighting": false,
+  "initial_oversampling": false,
+  "model_selection_metric": "validation macro F1"
+}

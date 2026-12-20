@@ -1,0 +1,597 @@
+{
+    "report_version": 1,
+    "generated_at_utc": "2026-12-06T14:08:48.786311+00:00",
+    "project": {
+        "name": "Cricket Shot Classification Using Deep Learning",
+        "version": "2.0",
+        "notebook": "01_dataset_download.ipynb"
+    },
+    "dataset_source": {
+        "provider": "Hugging Face",
+        "repository_id": "rokmr/cricket-shot",
+        "repository_type": "dataset",
+        "repository_url": "https://huggingface.co/datasets/rokmr/cricket-shot",
+        "pinned_revision": "d8ef77a54f1612a42a0ab49f732e49baf9c3cef8",
+        "license": "apache-2.0",
+        "archive_filename": "cricketshot.tar.gz",
+        "archive_size_bytes": 2889104767,
+        "archive_sha256": "0fef3aa8d6a69ef9e868aff62a00c8017d7259bce4bd3afdafb59687e20c3d8a",
+        "class_mapping_filename": "class_mapping.json",
+        "class_mapping_sha256": "78ac689058ac1f4f39b15bc9f5d4683a1ce5baac5f102541d8f8cca979041321"
+    },
+    "archive_statistics": {
+        "total_members": 3576,
+        "regular_files": 3542,
+        "directories": 34,
+        "category_counts": {
+            "appledouble_metadata": 1788,
+            "directory": 34,
+            "other_os_metadata": 4,
+            "video_candidate": 1750
+        },
+        "video_candidates": 1750,
+        "confirmed_appledouble_files": 1788,
+        "suspicious_metadata_files": 0,
+        "empty_video_candidates": 0
+    },
+    "extraction_statistics": {
+        "archive_members_processed": 3576,
+        "directory_members_processed": 34,
+        "approved_video_count": 1750,
+        "extracted_video_count": 1750,
+        "independently_hash_verified_videos": 1750,
+        "excluded_appledouble_files": 1788,
+        "excluded_other_os_metadata_files": 4,
+        "total_excluded_metadata_files": 1792,
+        "excluded_metadata_bytes": 322108,
+        "extracted_video_bytes": 2947746195,
+        "extraction_elapsed_seconds": 77.92
+    },
+    "dataset_statistics": {
+        "original_video_count": 1750,
+        "number_of_classes": 10,
+        "unique_video_ids": 1750,
+        "verified_video_hashes": 1750,
+        "original_split_counts": {
+            "train": 1250,
+            "val": 250,
+            "test": 250
+        },
+        "original_class_counts": {
+            "cover": 175,
+            "defense": 175,
+            "flick": 175,
+            "hook": 175,
+            "late_cut": 175,
+            "lofted": 175,
+            "pull": 175,
+            "square_cut": 175,
+            "straight": 175,
+            "sweep": 175
+        },
+        "split_class_counts": [
+            {
+                "split": "test",
+                "class_name": "cover",
+                "video_count": 25
+            },
+            {
+                "split": "test",
+                "class_name": "defense",
+                "video_count": 25
+            },
+            {
+                "split": "test",
+                "class_name": "flick",
+                "video_count": 25
+            },
+            {
+                "split": "test",
+                "class_name": "hook",
+                "video_count": 25
+            },
+            {
+                "split": "test",
+                "class_name": "late_cut",
+                "video_count": 25
+            },
+            {
+                "split": "test",
+                "class_name": "lofted",
+                "video_count": 25
+            },
+            {
+                "split": "test",
+                "class_name": "pull",
+                "video_count": 25
+            },
+            {
+                "split": "test",
+                "class_name": "square_cut",
+                "video_count": 25
+            },
+            {
+                "split": "test",
+                "class_name": "straight",
+                "video_count": 25
+            },
+            {
+                "split": "test",
+                "class_name": "sweep",
+                "video_count": 25
+            },
+            {
+                "split": "train",
+                "class_name": "cover",
+                "video_count": 125
+            },
+            {
+                "split": "train",
+                "class_name": "defense",
+                "video_count": 125
+            },
+            {
+                "split": "train",
+                "class_name": "flick",
+                "video_count": 125
+            },
+            {
+                "split": "train",
+                "class_name": "hook",
+                "video_count": 125
+            },
+            {
+                "split": "train",
+                "class_name": "late_cut",
+                "video_count": 125
+            },
+            {
+                "split": "train",
+                "class_name": "lofted",
+                "video_count": 125
+            },
+            {
+                "split": "train",
+                "class_name": "pull",
+                "video_count": 125
+            },
+            {
+                "split": "train",
+                "class_name": "square_cut",
+                "video_count": 125
+            },
+            {
+                "split": "train",
+                "class_name": "straight",
+                "video_count": 125
+            },
+            {
+                "split": "train",
+                "class_name": "sweep",
+                "video_count": 125
+            },
+            {
+                "split": "val",
+                "class_name": "cover",
+                "video_count": 25
+            },
+            {
+                "split": "val",
+                "class_name": "defense",
+                "video_count": 25
+            },
+            {
+                "split": "val",
+                "class_name": "flick",
+                "video_count": 25
+            },
+            {
+                "split": "val",
+                "class_name": "hook",
+                "video_count": 25
+            },
+            {
+                "split": "val",
+                "class_name": "late_cut",
+                "video_count": 25
+            },
+            {
+                "split": "val",
+                "class_name": "lofted",
+                "video_count": 25
+            },
+            {
+                "split": "val",
+                "class_name": "pull",
+                "video_count": 25
+            },
+            {
+                "split": "val",
+                "class_name": "square_cut",
+                "video_count": 25
+            },
+            {
+                "split": "val",
+                "class_name": "straight",
+                "video_count": 25
+            },
+            {
+                "split": "val",
+                "class_name": "sweep",
+                "video_count": 25
+            }
+        ],
+        "total_video_bytes": 2947746195,
+        "excluded_appledouble_files": 1788,
+        "excluded_other_os_metadata_files": 4,
+        "total_excluded_metadata_files": 1792
+    },
+    "class_configuration": {
+        "class_names": [
+            "cover",
+            "defense",
+            "flick",
+            "hook",
+            "late_cut",
+            "lofted",
+            "pull",
+            "square_cut",
+            "straight",
+            "sweep"
+        ],
+        "class_to_idx": {
+            "cover": 0,
+            "defense": 1,
+            "flick": 2,
+            "hook": 3,
+            "late_cut": 4,
+            "lofted": 5,
+            "pull": 6,
+            "square_cut": 7,
+            "straight": 8,
+            "sweep": 9
+        },
+        "idx_to_class": {
+            "0": "cover",
+            "1": "defense",
+            "2": "flick",
+            "3": "hook",
+            "4": "late_cut",
+            "5": "lofted",
+            "6": "pull",
+            "7": "square_cut",
+            "8": "straight",
+            "9": "sweep"
+        }
+    },
+    "paths": {
+        "archive": "data/downloads/cricketshot.tar.gz",
+        "raw_dataset": "data/raw/cricketshot",
+        "official_class_mapping": "configs/class_mapping.json",
+        "original_dataset_inventory": "data/manifests/original_dataset_inventory.csv"
+    },
+    "integrity": {
+        "project_configuration_sha256": "b1e9dba4c34243ee2d23f721e7efc8cfbfd7a52cae8d1f9ba594db52692ba2c7",
+        "requirements_sha256": "8ca875c7d743b02ba9e9bf44ba91fd0c15a5f167d43ac24ac2d33876f73e7a61",
+        "repository_provenance_sha256": "028e005d7f9d425360e13fb0cf2b251a8f7aad39cec3190b2970991b380f3f24",
+        "original_inventory_sha256": "354c9aeb6bb4e09495873f228497c07f338112715d623f46346fad99243c9ac6",
+        "archive_sha256": "0fef3aa8d6a69ef9e868aff62a00c8017d7259bce4bd3afdafb59687e20c3d8a",
+        "official_class_mapping_sha256": "78ac689058ac1f4f39b15bc9f5d4683a1ce5baac5f102541d8f8cca979041321"
+    },
+    "acquisition_verification": {
+        "completed_previous_cells": 9,
+        "total_previous_checks": 319,
+        "passed_previous_checks": 319,
+        "failed_previous_checks": 0,
+        "stage_results": [
+            {
+                "cell": 1,
+                "stage": "Project initialization",
+                "total_checks": 40,
+                "passed_checks": 40,
+                "failed_checks": 0,
+                "status": "PASSED"
+            },
+            {
+                "cell": 2,
+                "stage": "Repository verification",
+                "total_checks": 17,
+                "passed_checks": 17,
+                "failed_checks": 0,
+                "status": "PASSED"
+            },
+            {
+                "cell": 3,
+                "stage": "Remote metadata verification",
+                "total_checks": 27,
+                "passed_checks": 27,
+                "failed_checks": 0,
+                "status": "PASSED"
+            },
+            {
+                "cell": 4,
+                "stage": "Dataset download",
+                "total_checks": 27,
+                "passed_checks": 27,
+                "failed_checks": 0,
+                "status": "PASSED"
+            },
+            {
+                "cell": 5,
+                "stage": "Cryptographic integrity verification",
+                "total_checks": 43,
+                "passed_checks": 43,
+                "failed_checks": 0,
+                "status": "PASSED"
+            },
+            {
+                "cell": 6,
+                "stage": "Archive inspection",
+                "total_checks": 28,
+                "passed_checks": 28,
+                "failed_checks": 0,
+                "status": "PASSED"
+            },
+            {
+                "cell": 7,
+                "stage": "Safe dataset extraction",
+                "total_checks": 55,
+                "passed_checks": 55,
+                "failed_checks": 0,
+                "status": "PASSED"
+            },
+            {
+                "cell": 8,
+                "stage": "Official class mapping",
+                "total_checks": 40,
+                "passed_checks": 40,
+                "failed_checks": 0,
+                "status": "PASSED"
+            },
+            {
+                "cell": 9,
+                "stage": "Original dataset inventory",
+                "total_checks": 42,
+                "passed_checks": 42,
+                "failed_checks": 0,
+                "status": "PASSED"
+            }
+        ]
+    },
+    "verified_source_artifacts": [
+        {
+            "file_name": "repository_provenance.json",
+            "relative_path": "results/reports/dataset_acquisition/repository_provenance.json",
+            "source_cell": 2,
+            "description": "Repository provenance",
+            "file_type": ".json",
+            "file_size_bytes": 2915,
+            "sha256": "028e005d7f9d425360e13fb0cf2b251a8f7aad39cec3190b2970991b380f3f24",
+            "checksum_verified": true
+        },
+        {
+            "file_name": "download_plan.json",
+            "relative_path": "results/reports/dataset_acquisition/download_plan.json",
+            "source_cell": 3,
+            "description": "Verified download plan",
+            "file_type": ".json",
+            "file_size_bytes": 8292,
+            "sha256": "73962715bbf2468307c807c192275eefc227f013e03f680564bf0f37c01b9037",
+            "checksum_verified": true
+        },
+        {
+            "file_name": "download_receipt.json",
+            "relative_path": "results/reports/dataset_acquisition/download_receipt.json",
+            "source_cell": 4,
+            "description": "Dataset download receipt",
+            "file_type": ".json",
+            "file_size_bytes": 7484,
+            "sha256": "4b551c63af7e47db6b1e45e9e45a525ceddd57f92b6fb5ce4339860abe852deb",
+            "checksum_verified": true
+        },
+        {
+            "file_name": "download_integrity_report.json",
+            "relative_path": "results/reports/dataset_acquisition/download_integrity_report.json",
+            "source_cell": 5,
+            "description": "Downloaded file integrity report",
+            "file_type": ".json",
+            "file_size_bytes": 12938,
+            "sha256": "0ecc691bd95474ded601aefad523b57068a105a9364a116582a2f371f25c9756",
+            "checksum_verified": true
+        },
+        {
+            "file_name": "download_integrity_checks.csv",
+            "relative_path": "results/reports/dataset_acquisition/download_integrity_checks.csv",
+            "source_cell": 5,
+            "description": "Cryptographic verification checks",
+            "file_type": ".csv",
+            "file_size_bytes": 2363,
+            "sha256": "921bdac6876dbbd2fdb649f5ce53586c498b66a270f6ddc9e22bd150e0bc04ea",
+            "checksum_verified": true
+        },
+        {
+            "file_name": "archive_member_inventory.csv",
+            "relative_path": "results/reports/dataset_acquisition/archive_member_inventory.csv",
+            "source_cell": 6,
+            "description": "Archive member inventory",
+            "file_type": ".csv",
+            "file_size_bytes": 607387,
+            "sha256": "7a17d0334b48072262467916f5ff2b5088a1c04fec60849bac23293a27600ef8",
+            "checksum_verified": true
+        },
+        {
+            "file_name": "archive_safety_checks.csv",
+            "relative_path": "results/reports/dataset_acquisition/archive_safety_checks.csv",
+            "source_cell": 6,
+            "description": "Archive safety checks",
+            "file_type": ".csv",
+            "file_size_bytes": 1431,
+            "sha256": "18b4b38b4c3b999babe4d600cd39c6b4aa08bd4d58bb2d025989082ab5fd60d1",
+            "checksum_verified": true
+        },
+        {
+            "file_name": "archive_inspection_report.json",
+            "relative_path": "results/reports/dataset_acquisition/archive_inspection_report.json",
+            "source_cell": 6,
+            "description": "Archive inspection report",
+            "file_type": ".json",
+            "file_size_bytes": 13344,
+            "sha256": "be654bc42138e33270d93ae2de7d043ea0d223f576a4d79a1a7a0237aa4adad8",
+            "checksum_verified": true
+        },
+        {
+            "file_name": "extracted_video_inventory.csv",
+            "relative_path": "results/reports/dataset_acquisition/extracted_video_inventory.csv",
+            "source_cell": 7,
+            "description": "Extracted video inventory",
+            "file_type": ".csv",
+            "file_size_bytes": 455887,
+            "sha256": "e1b878c53dddf1456d9a7427424fefc50bbd0df9fda14134cc584ef7b1741e87",
+            "checksum_verified": true
+        },
+        {
+            "file_name": "excluded_archive_members.csv",
+            "relative_path": "results/reports/dataset_acquisition/excluded_archive_members.csv",
+            "source_cell": 7,
+            "description": "Excluded archive metadata",
+            "file_type": ".csv",
+            "file_size_bytes": 272919,
+            "sha256": "b0181289500abfd59b78b6c8a53859830887e731bfabf496b84792a9d5c73e77",
+            "checksum_verified": true
+        },
+        {
+            "file_name": "extraction_verification_checks.csv",
+            "relative_path": "results/reports/dataset_acquisition/extraction_verification_checks.csv",
+            "source_cell": 7,
+            "description": "Extraction verification checks",
+            "file_type": ".csv",
+            "file_size_bytes": 2954,
+            "sha256": "0e4c958c2ce3813be08ce85c01f1ef4aa49fbf410bb822ae3cb2a08e5af5378d",
+            "checksum_verified": true
+        },
+        {
+            "file_name": "dataset_extraction_report.json",
+            "relative_path": "results/reports/dataset_acquisition/dataset_extraction_report.json",
+            "source_cell": 7,
+            "description": "Dataset extraction report",
+            "file_type": ".json",
+            "file_size_bytes": 18474,
+            "sha256": "6e49fe7f992329ecd3794194c8bae642089b68b7b6659c856876c945e7a0814f",
+            "checksum_verified": true
+        },
+        {
+            "file_name": "class_mapping_validation_checks.csv",
+            "relative_path": "results/reports/dataset_acquisition/class_mapping_validation_checks.csv",
+            "source_cell": 8,
+            "description": "Class mapping validation checks",
+            "file_type": ".csv",
+            "file_size_bytes": 2238,
+            "sha256": "6bb44202c48b8598126d5732880e3906299be3c9e079921eb479be33a96bb4b3",
+            "checksum_verified": true
+        },
+        {
+            "file_name": "original_class_distribution.csv",
+            "relative_path": "results/reports/dataset_acquisition/original_class_distribution.csv",
+            "source_cell": 8,
+            "description": "Original class distribution",
+            "file_type": ".csv",
+            "file_size_bytes": 883,
+            "sha256": "63863c8589886c229ed8524a41cbd721219bd72b407e68158fc9a353a1fc583b",
+            "checksum_verified": true
+        },
+        {
+            "file_name": "class_mapping_validation_report.json",
+            "relative_path": "results/reports/dataset_acquisition/class_mapping_validation_report.json",
+            "source_cell": 8,
+            "description": "Official class mapping report",
+            "file_type": ".json",
+            "file_size_bytes": 19372,
+            "sha256": "1ace4941dda9a277798596a8d57f2f9fb09fcd4d9c26dd7e13964b5a0c84f849",
+            "checksum_verified": true
+        },
+        {
+            "file_name": "class_mapping.json",
+            "relative_path": "configs/class_mapping.json",
+            "source_cell": 8,
+            "description": "Installed official class mapping",
+            "file_type": ".json",
+            "file_size_bytes": 195,
+            "sha256": "78ac689058ac1f4f39b15bc9f5d4683a1ce5baac5f102541d8f8cca979041321",
+            "checksum_verified": true
+        },
+        {
+            "file_name": "original_dataset_inventory.csv",
+            "relative_path": "data/manifests/original_dataset_inventory.csv",
+            "source_cell": 9,
+            "description": "Original dataset inventory",
+            "file_type": ".csv",
+            "file_size_bytes": 535476,
+            "sha256": "354c9aeb6bb4e09495873f228497c07f338112715d623f46346fad99243c9ac6",
+            "checksum_verified": true
+        },
+        {
+            "file_name": "initial_dataset_inventory_checks.csv",
+            "relative_path": "results/reports/dataset_acquisition/initial_dataset_inventory_checks.csv",
+            "source_cell": 9,
+            "description": "Initial inventory verification checks",
+            "file_type": ".csv",
+            "file_size_bytes": 2073,
+            "sha256": "7e305b2d229f9ba2d1eba880950a5dd031313cc2a050e624ece54c7f73133179",
+            "checksum_verified": true
+        },
+        {
+            "file_name": "original_split_summary.csv",
+            "relative_path": "results/reports/dataset_acquisition/original_split_summary.csv",
+            "source_cell": 9,
+            "description": "Original split summary",
+            "file_type": ".csv",
+            "file_size_bytes": 279,
+            "sha256": "63b08ace0545e495c4b01f01861971790e7c1e4866f4c0cd8c7f3fde45ea3d4f",
+            "checksum_verified": true
+        },
+        {
+            "file_name": "initial_dataset_inventory_report.json",
+            "relative_path": "results/reports/dataset_acquisition/initial_dataset_inventory_report.json",
+            "source_cell": 9,
+            "description": "Initial dataset inventory report",
+            "file_type": ".json",
+            "file_size_bytes": 16232,
+            "sha256": "6be4bcee0b65c8b928dba61b923d0a11c5082c352c21b0273795adf8e1055324",
+            "checksum_verified": true
+        }
+    ],
+    "resource_snapshot": {
+        "available_ram_gib": 3.54,
+        "free_project_storage_gib": 149.38,
+        "archive_size_gib": 2.6907,
+        "extracted_video_size_gib": 2.7453
+    },
+    "limitations": [
+        "Video metadata and decoding have not yet been verified.",
+        "Unique video identifiers do not establish unique video content.",
+        "Exact duplicate and cross-split leakage analysis remains pending.",
+        "Near-duplicate videos and shared source events require investigation.",
+        "Directory labels have been verified structurally, not through manual semantic annotation.",
+        "The original test partition was previously examined during V1 research and is not a fresh independent holdout.",
+        "The original inventory is not approved for model training.",
+        "Available RAM and GPU memory must be checked before model development."
+    ],
+    "readiness": {
+        "repository_verified": true,
+        "dataset_downloaded": true,
+        "downloaded_file_integrity_verified": true,
+        "archive_safety_verified": true,
+        "dataset_extracted": true,
+        "metadata_exclusion_completed": true,
+        "official_class_mapping_verified": true,
+        "original_inventory_created": true,
+        "acquisition_final_verification_allowed": true,
+        "notebook_01_completed": false,
+        "video_metadata_verified": false,
+        "video_decoding_verified": false,
+        "duplicate_content_analysis_completed": false,
+        "clean_dataset_manifest_created": false,
+        "dataset_integrity_verified": false,
+        "model_training_allowed": false
+    }
+}

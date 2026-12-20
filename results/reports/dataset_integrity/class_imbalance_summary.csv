@@ -1,0 +1,4 @@
+split,minimum_class_samples,maximum_class_samples,least_represented_class,most_represented_class,imbalance_ratio
+train,110,125,hook,lofted,1.1364
+val,24,25,defense,cover,1.0417
+test,24,25,square_cut,cover,1.0417

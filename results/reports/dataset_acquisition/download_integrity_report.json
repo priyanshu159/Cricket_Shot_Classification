@@ -1,0 +1,352 @@
+{
+    "report_version": 1,
+    "verified_at_utc": "2026-12-04T19:47:21.182308+00:00",
+    "repository_id": "rokmr/cricket-shot",
+    "repository_type": "dataset",
+    "pinned_revision": "d8ef77a54f1612a42a0ab49f732e49baf9c3cef8",
+    "project_configuration_sha256": "b1e9dba4c34243ee2d23f721e7efc8cfbfd7a52cae8d1f9ba594db52692ba2c7",
+    "requirements_sha256": "8ca875c7d743b02ba9e9bf44ba91fd0c15a5f167d43ac24ac2d33876f73e7a61",
+    "repository_provenance_sha256": "028e005d7f9d425360e13fb0cf2b251a8f7aad39cec3190b2970991b380f3f24",
+    "download_plan_sha256": "73962715bbf2468307c807c192275eefc227f013e03f680564bf0f37c01b9037",
+    "download_receipt_sha256": "4b551c63af7e47db6b1e45e9e45a525ceddd57f92b6fb5ce4339860abe852deb",
+    "file_integrity_results": [
+        {
+            "filename": "class_mapping.json",
+            "relative_path": "data/downloads/class_mapping.json",
+            "repository_id": "rokmr/cricket-shot",
+            "pinned_revision": "d8ef77a54f1612a42a0ab49f732e49baf9c3cef8",
+            "expected_size_bytes": 195,
+            "actual_size_bytes": 195,
+            "integrity_method": "git_blob_sha1",
+            "expected_integrity_hash": "722d88d1eb2cc18257063850248afb9da5d1ade0",
+            "actual_integrity_hash": "722d88d1eb2cc18257063850248afb9da5d1ade0",
+            "local_sha256": "78ac689058ac1f4f39b15bc9f5d4683a1ce5baac5f102541d8f8cca979041321",
+            "local_git_blob_sha1": "722d88d1eb2cc18257063850248afb9da5d1ade0",
+            "bytes_processed": 195,
+            "hashing_elapsed_seconds": 0.05,
+            "hashing_rate_mib_per_second": 0.0,
+            "size_verified": true,
+            "remote_hash_verified": true,
+            "status": "VERIFIED"
+        },
+        {
+            "filename": "cricketshot.tar.gz",
+            "relative_path": "data/downloads/cricketshot.tar.gz",
+            "repository_id": "rokmr/cricket-shot",
+            "pinned_revision": "d8ef77a54f1612a42a0ab49f732e49baf9c3cef8",
+            "expected_size_bytes": 2889104767,
+            "actual_size_bytes": 2889104767,
+            "integrity_method": "sha256",
+            "expected_integrity_hash": "0fef3aa8d6a69ef9e868aff62a00c8017d7259bce4bd3afdafb59687e20c3d8a",
+            "actual_integrity_hash": "0fef3aa8d6a69ef9e868aff62a00c8017d7259bce4bd3afdafb59687e20c3d8a",
+            "local_sha256": "0fef3aa8d6a69ef9e868aff62a00c8017d7259bce4bd3afdafb59687e20c3d8a",
+            "local_git_blob_sha1": null,
+            "bytes_processed": 2889104767,
+            "hashing_elapsed_seconds": 4.343,
+            "hashing_rate_mib_per_second": 634.43,
+            "size_verified": true,
+            "remote_hash_verified": true,
+            "status": "VERIFIED"
+        }
+    ],
+    "archive_format": {
+        "filename": "cricketshot.tar.gz",
+        "expected_format": "tar.gz",
+        "gzip_signature": "1f8b",
+        "gzip_compression_method": 8,
+        "gzip_signature_verified": true,
+        "tar_structure_verified": false
+    },
+    "class_mapping": {
+        "filename": "class_mapping.json",
+        "json_object_verified": true,
+        "duplicate_json_keys_rejected": true,
+        "json_entry_count": 10,
+        "semantic_mapping_verified": false
+    },
+    "verification": {
+        "total_checks": 43,
+        "passed_checks": 43,
+        "failed_checks": 0,
+        "records": [
+            {
+                "check": "All source repository IDs match",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "Download receipt revision matches",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "Download plan revision matches",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "Repository provenance revision matches",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "Download plan checksum matches receipt",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "Repository provenance checksum matches receipt",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "Project configuration checksum matches receipt",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "Requirements checksum matches receipt",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "Download plan contains exactly two required files",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "Download receipt contains exactly two required files",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "Required file provenance is available",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "class_mapping.json: local file exists",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "class_mapping.json: safe local file path",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "class_mapping.json: receipt path matches",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "class_mapping.json: remote size records agree",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "class_mapping.json: actual file size matches",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "class_mapping.json: expected hash format valid",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "class_mapping.json: expected integrity records agree",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "class_mapping.json: local and remote hashes match",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "class_mapping.json: complete file processed",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "cricketshot.tar.gz: local file exists",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "cricketshot.tar.gz: safe local file path",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "cricketshot.tar.gz: receipt path matches",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "cricketshot.tar.gz: remote size records agree",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "cricketshot.tar.gz: actual file size matches",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "cricketshot.tar.gz: expected hash format valid",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "cricketshot.tar.gz: expected integrity records agree",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "cricketshot.tar.gz: local and remote hashes match",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "cricketshot.tar.gz: complete file processed",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "Gzip header contains required bytes",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "Gzip magic signature valid",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "Gzip compression method valid",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "Class mapping contains valid JSON object",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "Class mapping JSON object is non-empty",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "Project configuration unchanged",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "Requirements file unchanged",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "Repository provenance unchanged",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "Download plan unchanged",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "Download receipt unchanged",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "Dataset has not been extracted",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "Official mapping has not been installed",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "Clean dataset manifest not created",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            },
+            {
+                "check": "Both required files passed remote hash verification",
+                "passed": true,
+                "status": "PASSED",
+                "details": ""
+            }
+        ],
+        "elapsed_seconds": 4.412
+    },
+    "verification_csv": {
+        "relative_path": "results/reports/dataset_acquisition/download_integrity_checks.csv",
+        "sha256": "921bdac6876dbbd2fdb649f5ce53586c498b66a270f6ddc9e22bd150e0bc04ea"
+    },
+    "readiness": {
+        "dataset_downloaded": true,
+        "file_sizes_verified": true,
+        "full_file_integrity_verified": true,
+        "gzip_signature_verified": true,
+        "archive_inspection_allowed": true,
+        "archive_members_inspected": false,
+        "exact_uncompressed_size_verified": false,
+        "extraction_allowed": false,
+        "dataset_extracted": false,
+        "official_class_mapping_verified": false,
+        "clean_dataset_manifest_created": false,
+        "dataset_integrity_verified": false,
+        "model_training_allowed": false
+    }
+}

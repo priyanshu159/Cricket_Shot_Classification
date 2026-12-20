@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "frames": 8,
+  "height": 112,
+  "width": 112,
+  "layout": "THWC",
+  "dtype": "uint8",
+  "color": "RGB",
+  "sampling": "uniform_floor_including_endpoints",
+  "short_video_policy": "repeat_uniform_indices",
+  "decoder": "opencv_sequential",
+  "opencv_version": "4.11.0",
+  "resize": "direct_square_INTER_AREA",
+  "fallback": false,
+  "augmentation": false,
+  "normalization": "none_in_cache"
+}

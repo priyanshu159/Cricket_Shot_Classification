@@ -1,0 +1,24 @@
+{
+  "seed": 42,
+  "batch_size": 4,
+  "epochs": 30,
+  "lr": 0.001,
+  "weight_decay": 0.0001,
+  "dropout": 0.3,
+  "patience": 7,
+  "scheduler_patience": 3,
+  "scheduler_factor": 0.5,
+  "amp": true,
+  "device": "cuda",
+  "input_shape": [
+    3,
+    8,
+    112,
+    112
+  ],
+  "selection_metric": "validation_macro_f1",
+  "num_workers": 0,
+  "architecture_version": 1,
+  "deterministic_algorithms": "warn_only",
+  "torch_version": "2.7.0+cu128"
+}

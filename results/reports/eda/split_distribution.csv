@@ -1,0 +1,4 @@
+split,videos,percentage
+train,1187,70.57
+val,246,14.63
+test,249,14.8

@@ -1,0 +1,8 @@
+split,width,height,videos
+test,640,480,2
+test,1280,720,247
+train,640,480,7
+train,720,480,1
+train,1280,720,1179
+val,640,480,1
+val,1280,720,245

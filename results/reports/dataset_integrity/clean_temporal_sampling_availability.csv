@@ -1,0 +1,10 @@
+split,target_frames,total_videos,sufficient_frames,insufficient_frames,availability_percentage
+train,8,1187,1187,0,100.0
+train,16,1187,1187,0,100.0
+train,32,1187,1174,13,98.9048
+val,8,246,246,0,100.0
+val,16,246,246,0,100.0
+val,32,246,244,2,99.187
+test,8,249,249,0,100.0
+test,16,249,249,0,100.0
+test,32,249,246,3,98.7952

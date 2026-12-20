@@ -1,0 +1,4 @@
+split,accepted,rejected,total
+train,1250,0,1250
+val,250,0,250
+test,250,0,250

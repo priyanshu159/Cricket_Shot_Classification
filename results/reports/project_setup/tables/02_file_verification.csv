@@ -1,0 +1,6 @@
+file,exists,inside_project,status
+README.md,True,True,PASSED
+requirements.txt,True,True,PASSED
+.gitignore,True,True,PASSED
+src\__init__.py,True,True,PASSED
+notebooks\00_project_setup.ipynb,True,True,PASSED

@@ -1,0 +1,53 @@
+{
+    "repository_id": "rokmr/cricket-shot",
+    "pinned_revision": "d8ef77a54f1612a42a0ab49f732e49baf9c3cef8",
+    "created_at_utc": "2026-12-08T12:27:10.494764+00:00",
+    "hash_algorithm": "SHA-256",
+    "total_original_videos": 1750,
+    "unique_content_hashes": 1740,
+    "exact_duplicate_groups": 10,
+    "duplicate_group_members": 20,
+    "redundant_exact_copies": 10,
+    "exact_duplicate_pairs": 10,
+    "videos_without_exact_duplicates": 1730,
+    "redundant_copy_percentage": 0.5714,
+    "quality_summary_sha256": "178730b101d71425c503222a1167508c420365fec6efb0cc3125dacb8efd5141",
+    "artifacts": [
+        {
+            "relative_path": "results/reports/dataset_integrity/exact_duplicate_groups.csv",
+            "rows": 10,
+            "sha256": "8a26570b39750a71bf3950056bdb9e9d6f6477a027b5e20bf0396abb3b25e0a8"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/exact_duplicate_members.csv",
+            "rows": 20,
+            "sha256": "6fc14ca752570535517f23396775d45890999c88350844130fcc540df71687a7"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/exact_duplicate_pairs.csv",
+            "rows": 10,
+            "sha256": "a2b204a6b45b329526c98ad734368da36bcf0273af2c41fe36868ce0eaf3ee83"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/exact_hash_frequency.csv",
+            "rows": 2,
+            "sha256": "312d87225ba6c77bde4a737a3f29e4051f48c294f42bbe2ca338263c55173544"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/exact_duplicate_annotated_inventory.csv",
+            "rows": 1750,
+            "sha256": "0b1b70c8f11c76b14cc923619ce2be0657d0fa3371e0edfacb7a322ee07d6aa3"
+        }
+    ],
+    "elapsed_seconds": 0.477,
+    "readiness": {
+        "exact_duplicate_detection_completed": true,
+        "split_duplicate_analysis_allowed": true,
+        "split_duplicate_analysis_completed": false,
+        "conflicting_label_analysis_completed": false,
+        "near_duplicate_analysis_completed": false,
+        "duplicate_removal_completed": false,
+        "clean_dataset_manifest_created": false,
+        "model_training_allowed": false
+    }
+}

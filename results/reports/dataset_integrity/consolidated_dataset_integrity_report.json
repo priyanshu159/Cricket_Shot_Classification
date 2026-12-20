@@ -1,0 +1,155 @@
+{
+    "project_name": "Cricket Shot Classification",
+    "project_version": "2.0",
+    "notebook": "02_dataset_integrity_and_cleaning.ipynb",
+    "created_at_utc": "2026-12-08T13:44:55.301852+00:00",
+    "statistics": {
+        "original_videos": 1750,
+        "valid_metadata": 1750,
+        "original_strict_decoding_passed": 1433,
+        "frame_count_discrepancies": 317,
+        "additional_verified_decoding": 312,
+        "timestamp_issues_resolved": 5,
+        "quality_accepted_videos": 1750,
+        "quality_rejected_videos": 0,
+        "exact_duplicate_groups": 10,
+        "exact_duplicate_pairs": 10,
+        "within_split_exact_pairs": 7,
+        "cross_split_exact_pairs": 3,
+        "exact_label_conflicts": 0,
+        "fingerprints_generated": 42000,
+        "nonexact_pairs_screened": 1530365,
+        "near_duplicate_candidates": 163,
+        "high_confidence_near_duplicates": 6,
+        "possible_shared_source_pairs": 110,
+        "insufficient_similarity_evidence": 47,
+        "potential_cross_split_leakage": 57,
+        "retained_videos": 1682,
+        "excluded_videos": 68,
+        "retention_percentage": 96.1143
+    },
+    "final_split_counts": {
+        "train": 1187,
+        "val": 246,
+        "test": 249
+    },
+    "exclusions_by_reason": {
+        "POSSIBLE_SHARED_SOURCE_CROSS_SPLIT": 52,
+        "EXACT_DUPLICATE": 10,
+        "HIGH_CONFIDENCE_NEAR_DUPLICATE": 6
+    },
+    "cleaning_policy": {
+        "split_priority": [
+            "test",
+            "val",
+            "train"
+        ],
+        "exact_duplicate_removal": true,
+        "high_confidence_near_duplicate_removal": true,
+        "conservative_shared_source_exclusion": true,
+        "connected_component_grouping": true,
+        "manual_intervention": false,
+        "raw_file_deletion": false,
+        "original_label_modification": false
+    },
+    "temporal_sampling": {
+        "initial_frames": 8,
+        "experimental_frame_counts": [
+            8,
+            16,
+            32
+        ],
+        "insufficient_frame_counts": {
+            "8": 0,
+            "16": 0,
+            "32": 18
+        },
+        "uses_actual_decoded_frame_count": true
+    },
+    "class_balance": {
+        "number_of_classes": 10,
+        "training_imbalance_ratio": 1.1364,
+        "initial_class_weighting_required": false
+    },
+    "evaluation_limitations": {
+        "original_test_previously_examined": true,
+        "independent_test_holdout": false,
+        "near_duplicate_thresholds_are_heuristic": true,
+        "shared_source_relationships_confirmed": false,
+        "complete_source_independence_guaranteed": false,
+        "fresh_independent_holdout_recommended": true
+    },
+    "source_reports": [
+        {
+            "stage": "metadata",
+            "relative_path": "results/reports/dataset_integrity/video_metadata_summary.json",
+            "sha256": "ba834e42102e750640c3fc8c99491aef991eec639ba2b7b8caf8dbb1c52bc72b"
+        },
+        {
+            "stage": "decoding",
+            "relative_path": "results/reports/dataset_integrity/video_decoding_summary.json",
+            "sha256": "50e155875079664b3153bdbd7ebf5ef06f490e43ef4fdb577e8d72fd43dd27ad"
+        },
+        {
+            "stage": "ffmpeg",
+            "relative_path": "results/reports/dataset_integrity/ffmpeg_verification_summary.json",
+            "sha256": "df7e03e300b7153acdd2cfe5c10b08df3679681d0deb780692e539d73bedbdc1"
+        },
+        {
+            "stage": "quality",
+            "relative_path": "results/reports/dataset_integrity/decoding_acceptance_summary.json",
+            "sha256": "178730b101d71425c503222a1167508c420365fec6efb0cc3125dacb8efd5141"
+        },
+        {
+            "stage": "exact_duplicates",
+            "relative_path": "results/reports/dataset_integrity/exact_duplicate_summary.json",
+            "sha256": "6153e228b65ef19e0320b2c201728625acd805becef7a14f87bb74c2ff834cc0"
+        },
+        {
+            "stage": "split_duplicates",
+            "relative_path": "results/reports/dataset_integrity/split_duplicate_analysis_summary.json",
+            "sha256": "c74ecba0b31fd14e492d80ec01a7e69e919c275b67978a318b72067e92e3f116"
+        },
+        {
+            "stage": "label_conflicts",
+            "relative_path": "results/reports/dataset_integrity/conflicting_label_analysis_summary.json",
+            "sha256": "1c9d55e420f34d19400ac660552cf72a5c67616d3cb32bee63971c8ef355fb06"
+        },
+        {
+            "stage": "fingerprints",
+            "relative_path": "results/reports/dataset_integrity/video_fingerprint_summary.json",
+            "sha256": "e57d0e31e365b11ee3e36ede7e9c9c0c164f2536c01f253223ea11c14fdb45a0"
+        },
+        {
+            "stage": "near_duplicate_screening",
+            "relative_path": "results/reports/dataset_integrity/near_duplicate_screening_summary.json",
+            "sha256": "6b1543436acaafdbdb6488936a3478fc840ae60dee0572b8ecda3aac1b019623"
+        },
+        {
+            "stage": "automated_verification",
+            "relative_path": "results/reports/dataset_integrity/automated_near_duplicate_summary.json",
+            "sha256": "650c4dce6ddc09996999ae3c56caaa288f67b963bd0fd8e704b54d463dc625d7"
+        },
+        {
+            "stage": "cleaning",
+            "relative_path": "results/reports/dataset_integrity/dataset_cleaning_summary.json",
+            "sha256": "1c9f87334a1685302116028b8bd62d76b0f51cb047eef5c799c33ad666a2e390"
+        },
+        {
+            "stage": "manifest",
+            "relative_path": "results/reports/dataset_integrity/clean_manifest_generation_summary.json",
+            "sha256": "33e96d25e9d95d065d056a1bb4b92d096c9120facc63d596ea02b8c7bce7d8cd"
+        },
+        {
+            "stage": "distribution",
+            "relative_path": "results/reports/dataset_integrity/dataset_distribution_summary.json",
+            "sha256": "2a67edb9078a62d84e2dd7cae94382eaefd44b56d230d3346dd66c8287f832db"
+        }
+    ],
+    "readiness": {
+        "consolidated_integrity_report_completed": true,
+        "final_integrity_verification_allowed": true,
+        "dataset_integrity_verified": false,
+        "model_training_allowed": false
+    }
+}

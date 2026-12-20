@@ -1,0 +1,202 @@
+{
+  "notebook": "12_final_model_evaluation.ipynb",
+  "project_version": "2.0",
+  "status": "COMPLETED",
+  "completed_at_utc": "2026-12-11T08:18:31.025496+00:00",
+  "optimization_completion_sha256": "a952065401d84e0ee33830d686ab2e0c562484721acde94eab825c269a384d5f",
+  "selected_model": {
+    "model": "mc3_18",
+    "parameters": 11495370,
+    "frames": 32,
+    "epochs": 20,
+    "best_epoch": 13,
+    "loss": 0.47461508638490507,
+    "accuracy": 0.8658536585365854,
+    "macro_f1": 0.8654741189582424,
+    "macro_precision": 0.8721398179115571,
+    "macro_recall": 0.8663333333333334,
+    "training_seconds": 1160.4679911999265,
+    "physical_batch_size": 1,
+    "effective_batch_size": 4,
+    "peak_allocated_mib": 315.9404296875,
+    "best_model": "models/advanced_model_comparison/mc3_18/best_model.pth",
+    "best_model_sha256": "b1fa95a85f68661f122ead9a0eca5bc0a1c05eed9a8883a6c0f24988268941b3",
+    "test_evaluated": false,
+    "manifest": {
+      "relative_path": "results/reports/temporal_sampling/frames_32_manifest.csv",
+      "sha256": "5699636a247583b24edbae8a6c8c395740f31a84621d7db006316683564321c7"
+    },
+    "selection_metric": "validation_macro_f1",
+    "tie_break": "fewer_parameters_then_model_name",
+    "experiment": "reference",
+    "seed": 42,
+    "overrides": {},
+    "training_config": {
+      "seed": 42,
+      "batch_size": 1,
+      "effective_batch_size": 4,
+      "head_epochs": 5,
+      "finetune_epochs": 25,
+      "head_lr": 0.001,
+      "backbone_lr": 0.0001,
+      "weight_decay": 0.0001,
+      "dropout": 0.3,
+      "patience": 7,
+      "scheduler_patience": 3,
+      "scheduler_factor": 0.5,
+      "amp": true,
+      "device": "cuda",
+      "weights": "KINETICS400_V1",
+      "input_shape": [
+        3,
+        32,
+        112,
+        112
+      ],
+      "spatial_policy": "existing square cache; normalization only",
+      "torch": "2.7.0+cu128",
+      "torchvision": "0.22.0+cu128",
+      "selection_metric": "validation_macro_f1",
+      "foreach": false,
+      "fused": false,
+      "mean": [
+        0.43216,
+        0.394666,
+        0.37645
+      ],
+      "std": [
+        0.22803,
+        0.22145,
+        0.216989
+      ],
+      "amp_initial_scale": 128.0,
+      "smoke_max_attempts": 10,
+      "label_smoothing": 0.0,
+      "enhanced_augmentation": false
+    },
+    "selection_seed": 42,
+    "multi_seed_summary": {
+      "accuracy": {
+        "mean": 0.8563685636856367,
+        "std_sample": 0.008462056908398905
+      },
+      "macro_f1": {
+        "mean": 0.854908190535276,
+        "std_sample": 0.00934719596674844
+      },
+      "loss": {
+        "mean": 0.5211814695257482,
+        "std_sample": 0.043190021509097655
+      }
+    }
+  },
+  "test_metrics": {
+    "accuracy": 0.8473895582329317,
+    "macro_precision": 0.8531182588811307,
+    "macro_recall": 0.8471666666666667,
+    "macro_f1": 0.8472457708147669,
+    "weighted_precision": 0.8533650524241606,
+    "weighted_recall": 0.8473895582329317,
+    "weighted_f1": 0.8474689800683737,
+    "loss": 0.510805606842041,
+    "top1_accuracy": 0.8473895582329317,
+    "top3_accuracy": 0.9678714859437751,
+    "correct_predictions": 211,
+    "total_predictions": 249,
+    "accuracy_wilson_95_descriptive": [
+      0.7974725894673398,
+      0.8867506419872984
+    ]
+  },
+  "validation_metrics": {
+    "accuracy": 0.8658536585365854,
+    "macro_precision": 0.8721398179115571,
+    "macro_recall": 0.8663333333333334,
+    "macro_f1": 0.8654741189582424
+  },
+  "confidence_analysis": {
+    "ece_10_equal_width_bins": 0.05930442383969164,
+    "multiclass_brier_score": 0.2179438305917688,
+    "mean_confidence": 0.9047529101371765,
+    "mean_correct_confidence": 0.9395169615745544,
+    "mean_incorrect_confidence": 0.7117209434509277
+  },
+  "inference_performance": {
+    "device": "cuda",
+    "batch_size": 1,
+    "amp": true,
+    "test_inference_seconds": 12.49055580003187,
+    "cached_samples_per_second": 19.935061656693023,
+    "forward_mean_ms": 42.23067470476495,
+    "forward_median_ms": 42.18850005418062,
+    "forward_p95_ms": 43.654299969784915,
+    "peak_torch_allocated_mib": 161.81103515625,
+    "includes_raw_video_decoding": false,
+    "checkpoint_size_mib": 43.92414379119873
+  },
+  "test_evaluated": true,
+  "test_based_tuning": false,
+  "artifacts": [
+    {
+      "relative_path": "results/reports/final_model_evaluation/test_predictions.csv",
+      "sha256": "9a117983711ff3899dada15ab737c8a6b918bfcf9e52912d65ec10f5ed024470"
+    },
+    {
+      "relative_path": "results/reports/final_model_evaluation/test_classification_report.csv",
+      "sha256": "63084402ae07f9486f1185af8e91a8b160bd7f81e586d9aa02809bf8f6724cdb"
+    },
+    {
+      "relative_path": "results/reports/final_model_evaluation/test_confusion_matrix.csv",
+      "sha256": "e17211ae9920795c5d0c53e7ae903e526e1f99c92983c42fad3a1410fa43ff82"
+    },
+    {
+      "relative_path": "results/reports/final_model_evaluation/test_confusion_matrix_normalized.csv",
+      "sha256": "fe4312625e3c0ca3985d1cb5bcb5202e33caf7d125a029566d855e073d9401f1"
+    },
+    {
+      "relative_path": "results/reports/final_model_evaluation/test_calibration_bins.csv",
+      "sha256": "c63bcb90b0333a4495d4d3b57bdeb3165076ca92ca50fa650b9f47466678e92f"
+    },
+    {
+      "relative_path": "results/reports/final_model_evaluation/evaluation_config.json",
+      "sha256": "eac86153fbc720db64af98fcb0b956394d05b5430611f4c2fa8ffaaabeec0491"
+    },
+    {
+      "relative_path": "results/reports/final_model_evaluation/test_metrics.json",
+      "sha256": "afee5dc9d7237854f1aa47a0b7899e5d3796b40f46847dad2a97b21d04b6757c"
+    },
+    {
+      "relative_path": "results/reports/final_model_evaluation/confidence_analysis.json",
+      "sha256": "0706ea374f40e39856fc2cb7ebd507da72050062c86732b5c17bd6ddf6e5a488"
+    },
+    {
+      "relative_path": "results/reports/final_model_evaluation/inference_performance.json",
+      "sha256": "68034a1f2f44d6dda98fbddedc316f55afc868c235b9a64036280cbd57217267"
+    },
+    {
+      "relative_path": "results/reports/final_model_evaluation/validation_reproduction.json",
+      "sha256": "e1f48a50ba7e5e98a2fefdec6c1537bdf1e3cdd14cddcdc3debd50e872106152"
+    }
+  ],
+  "evaluation_limitations": {
+    "original_test_previously_examined": true,
+    "independent_test_holdout": false,
+    "near_duplicate_thresholds_are_heuristic": true,
+    "shared_source_relationships_confirmed": false,
+    "complete_source_independence_guaranteed": false,
+    "fresh_independent_holdout_recommended": true
+  },
+  "additional_limitations": [
+    "V1 test partition previously examined",
+    "repeated validation selection",
+    "possible residual shared-source dependence",
+    "Wilson interval assumes independent samples",
+    "latency excludes raw decoding"
+  ],
+  "readiness": {
+    "final_evaluation_completed": true,
+    "error_analysis_allowed": true,
+    "deployment_allowed": false
+  },
+  "next_notebook": "13_error_analysis_and_explainability.ipynb"
+}

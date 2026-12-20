@@ -1,0 +1,135 @@
+check,passed
+Acquisition completion unchanged,True
+Project configuration unchanged,True
+Official class mapping unchanged,True
+Original inventory unchanged,True
+Consolidated integrity report completed,True
+video_metadata_summary.json verified,True
+video_metadata.csv checksum verified,True
+metadata_enriched_inventory.csv checksum verified,True
+invalid_video_metadata.csv checksum verified,True
+video_metadata_statistics.csv checksum verified,True
+fps_distribution.csv checksum verified,True
+resolution_distribution.csv checksum verified,True
+codec_distribution.csv checksum verified,True
+metadata_split_summary.csv checksum verified,True
+video_decoding_summary.json verified,True
+video_decoding_validation.csv checksum verified,True
+invalid_video_decoding.csv checksum verified,True
+decoding_enriched_inventory.csv checksum verified,True
+decoding_split_summary.csv checksum verified,True
+decoding_class_summary.csv checksum verified,True
+ffmpeg_verification_summary.json verified,True
+ffmpeg_frame_verification.csv checksum verified,True
+ffmpeg_verification_status.csv checksum verified,True
+consistent_decoded_frame_counts.csv checksum verified,True
+unresolved_decoding_videos.csv checksum verified,True
+decoding_acceptance_summary.json verified,True
+timestamp_normalized_verification.csv checksum verified,True
+quality_verified_inventory.csv checksum verified,True
+accepted_quality_videos.csv checksum verified,True
+rejected_quality_videos.csv checksum verified,True
+quality_status_summary.csv checksum verified,True
+quality_split_summary.csv checksum verified,True
+quality_class_summary.csv checksum verified,True
+exact_duplicate_summary.json verified,True
+exact_duplicate_groups.csv checksum verified,True
+exact_duplicate_members.csv checksum verified,True
+exact_duplicate_pairs.csv checksum verified,True
+exact_hash_frequency.csv checksum verified,True
+exact_duplicate_annotated_inventory.csv checksum verified,True
+split_duplicate_analysis_summary.json verified,True
+split_duplicate_pairs.csv checksum verified,True
+within_split_duplicates.csv checksum verified,True
+cross_split_duplicates.csv checksum verified,True
+within_split_duplicate_summary.csv checksum verified,True
+cross_split_duplicate_summary.csv checksum verified,True
+split_duplicate_groups.csv checksum verified,True
+duplicate_class_distribution.csv checksum verified,True
+cross_split_duplicate_members.csv checksum verified,True
+exact_duplicate_leakage_summary.csv checksum verified,True
+split_duplicate_annotated_inventory.csv checksum verified,True
+conflicting_label_analysis_summary.json verified,True
+conflicting_label_groups.csv checksum verified,True
+conflicting_label_pairs.csv checksum verified,True
+conflicting_label_members.csv checksum verified,True
+same_label_duplicate_pairs.csv checksum verified,True
+conflicting_label_split_summary.csv checksum verified,True
+conflicting_label_class_summary.csv checksum verified,True
+conflict_annotated_inventory.csv checksum verified,True
+video_fingerprint_summary.json verified,True
+video_perceptual_fingerprints.csv checksum verified,True
+video_fingerprint_failures.csv checksum verified,True
+exact_duplicate_fingerprint_consistency.csv checksum verified,True
+low_temporal_diversity.csv checksum verified,True
+fingerprint_split_summary.csv checksum verified,True
+near_duplicate_screening_summary.json verified,True
+near_duplicate_candidates.csv checksum verified,True
+near_duplicate_within_split.csv checksum verified,True
+near_duplicate_cross_split.csv checksum verified,True
+near_duplicate_conflicting_labels.csv checksum verified,True
+near_duplicate_same_labels.csv checksum verified,True
+near_duplicate_candidate_types.csv checksum verified,True
+near_duplicate_split_summary.csv checksum verified,True
+near_duplicate_candidate_members.csv checksum verified,True
+near_duplicate_member_distribution.csv checksum verified,True
+near_duplicate_positive_controls.csv checksum verified,True
+near_duplicate_review_template.csv checksum verified,True
+automated_near_duplicate_summary.json verified,True
+automated_near_duplicate_results.csv checksum verified,True
+high_confidence_near_duplicates.csv checksum verified,True
+possible_shared_source_pairs.csv checksum verified,True
+insufficient_similarity_evidence.csv checksum verified,True
+automated_potential_label_conflicts.csv checksum verified,True
+automated_potential_cross_split_leakage.csv checksum verified,True
+automated_verification_distribution.csv checksum verified,True
+dataset_cleaning_summary.json verified,True
+cleaning_annotated_inventory.csv checksum verified,True
+retained_dataset_inventory.csv checksum verified,True
+excluded_dataset_inventory.csv checksum verified,True
+dataset_exclusion_summary.csv checksum verified,True
+dataset_cleaning_split_summary.csv checksum verified,True
+dataset_cleaning_class_summary.csv checksum verified,True
+shared_source_component_summary.csv checksum verified,True
+clean_manifest_generation_summary.json verified,True
+clean_dataset_manifest.csv checksum verified,True
+excluded_dataset_files.csv checksum verified,True
+train_manifest.csv checksum verified,True
+val_manifest.csv checksum verified,True
+test_manifest.csv checksum verified,True
+dataset_distribution_summary.json verified,True
+before_after_split_distribution.csv checksum verified,True
+before_after_class_distribution.csv checksum verified,True
+retained_class_distribution.csv checksum verified,True
+class_imbalance_summary.csv checksum verified,True
+clean_video_statistics.csv checksum verified,True
+clean_temporal_sampling_availability.csv checksum verified,True
+Original records: 1750,True
+Retained records: 1682,True
+Excluded records: 68,True
+Unique original video identifiers,True
+Unique retained video identifiers,True
+Unique excluded video identifiers,True
+Retained and excluded records separated,True
+All original records accounted for,True
+No retained exact content duplicates,True
+All retained videos quality accepted,True
+Actual decoded frame counts preserved,True
+All videos contain at least 16 usable frames,True
+"Original paths, labels and hashes preserved",True
+Official class mapping verified,True
+train: expected record count,True
+train: all ten classes present,True
+train: manifest content verified,True
+val: expected record count,True
+val: all ten classes present,True
+val: manifest content verified,True
+test: expected record count,True
+test: all ten classes present,True
+test: manifest content verified,True
+No overlapping split identifiers,True
+No retained high-confidence duplicate pairs,True
+No retained flagged cross-split pairs,True
+All 1750 original videos preserved,True
+Original video file sizes unchanged,True
+Model training remains prohibited,True

@@ -1,0 +1,94 @@
+# ==================================================
+# Cricket Shot Classification V2
+# ==================================================
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache and compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# IDE configurations
+.vscode/
+.idea/
+
+# Operating system metadata
+.DS_Store
+._*
+Thumbs.db
+desktop.ini
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.pem
+*.key
+
+# Downloaded and raw datasets
+/data/downloads/
+/data/raw/
+/data/processed/
+/data/external/
+
+# Machine learning model weights and checkpoints
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.onnx
+*.h5
+
+# Cached numerical arrays
+*.npy
+*.npz
+
+# Large video and audio files
+*.avi
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.wav
+
+# Compressed archives
+*.zip
+*.tar
+*.tar.gz
+*.7z
+
+# Temporary and backup files
+*.tmp
+*.temp
+*.bak
+*.log
+temp/
+tmp/
+uploads/
+
+# Generated runtime outputs
+/results/logs/
+/results/predictions/
+/results/experiments/
+
+# Training visualization logs
+runs/
+wandb/
+lightning_logs/
+
+# Python packaging
+build/
+dist/
+*.egg-info/

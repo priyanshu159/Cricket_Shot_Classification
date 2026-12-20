@@ -1,0 +1,13 @@
+{
+  "device": "cuda",
+  "batch_size": 1,
+  "amp": true,
+  "test_inference_seconds": 12.49055580003187,
+  "cached_samples_per_second": 19.935061656693023,
+  "forward_mean_ms": 42.23067470476495,
+  "forward_median_ms": 42.18850005418062,
+  "forward_p95_ms": 43.654299969784915,
+  "peak_torch_allocated_mib": 161.81103515625,
+  "includes_raw_video_decoding": false,
+  "checkpoint_size_mib": 43.92414379119873
+}

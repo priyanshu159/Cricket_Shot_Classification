@@ -1,0 +1,11 @@
+class_name,total_videos,mismatch_videos,mean_frame_difference,mismatch_percentage
+cover,175,27,0.1543,15.4286
+defense,175,4,0.0229,2.2857
+flick,175,20,0.1143,11.4286
+hook,175,25,0.1429,14.2857
+late_cut,175,26,0.1486,14.8571
+lofted,175,35,0.2571,20.0
+pull,175,50,0.2857,28.5714
+square_cut,175,22,0.1257,12.5714
+straight,175,51,0.4914,29.1429
+sweep,175,57,0.3314,32.5714

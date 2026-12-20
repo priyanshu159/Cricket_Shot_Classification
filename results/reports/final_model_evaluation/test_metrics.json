@@ -1,0 +1,18 @@
+{
+  "accuracy": 0.8473895582329317,
+  "macro_precision": 0.8531182588811307,
+  "macro_recall": 0.8471666666666667,
+  "macro_f1": 0.8472457708147669,
+  "weighted_precision": 0.8533650524241606,
+  "weighted_recall": 0.8473895582329317,
+  "weighted_f1": 0.8474689800683737,
+  "loss": 0.510805606842041,
+  "top1_accuracy": 0.8473895582329317,
+  "top3_accuracy": 0.9678714859437751,
+  "correct_predictions": 211,
+  "total_predictions": 249,
+  "accuracy_wilson_95_descriptive": [
+    0.7974725894673398,
+    0.8867506419872984
+  ]
+}

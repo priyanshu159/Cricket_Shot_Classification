@@ -1,0 +1,172 @@
+{
+    "report_name": "Cricket Shot Classification V2 Project Setup",
+    "report_version": 1,
+    "generated_at_utc": "2026-12-04T19:25:29.375802+00:00",
+    "project": {
+        "name": "Cricket Shot Classification Using Deep Learning",
+        "version": "2.0",
+        "setup_status": "VERIFIED_CELLS_1_TO_5"
+    },
+    "python_environment": {
+        "python_version": "3.11.9",
+        "virtual_environment_active": true,
+        "correct_project_interpreter": true,
+        "interpreter_relative_path": ".venv/Scripts/python.exe"
+    },
+    "project_structure": {
+        "required_directories": 23,
+        "verified_directories": 23,
+        "required_files": 5,
+        "verified_files": 5
+    },
+    "dependencies": {
+        "required_packages": 19,
+        "successful_imports": 19,
+        "matching_versions": 19,
+        "recorded_requirements": 126,
+        "pip_check_passed": true,
+        "installed_required_packages": {
+            "torch": "2.7.0+cu128",
+            "torchvision": "0.22.0+cu128",
+            "numpy": "1.26.4",
+            "pandas": "2.2.3",
+            "opencv-python": "4.11.0.86",
+            "scipy": "1.15.3",
+            "scikit-learn": "1.6.1",
+            "matplotlib": "3.10.3",
+            "seaborn": "0.13.2",
+            "huggingface-hub": "0.32.4",
+            "tqdm": "4.67.1",
+            "Pillow": "11.2.1",
+            "PyYAML": "6.0.2",
+            "psutil": "7.0.0",
+            "jupyter": "1.1.1",
+            "ipykernel": "6.29.5",
+            "ipywidgets": "8.1.7",
+            "nbformat": "5.10.4",
+            "pytest": "8.3.5"
+        },
+        "requirements_file": "requirements.txt",
+        "requirements_sha256": "8ca875c7d743b02ba9e9bf44ba91fd0c15a5f167d43ac24ac2d33876f73e7a61"
+    },
+    "hardware": {
+        "system_information": {
+            "operating_system": "Windows",
+            "operating_system_release": "10",
+            "architecture": "AMD64",
+            "processor": "AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD",
+            "physical_cpu_cores": 6,
+            "logical_cpu_cores": 12,
+            "cpu_frequency_mhz": 2024.0,
+            "total_ram_gib": 15.32,
+            "available_ram_gib": 1.72,
+            "ram_usage_percent": 88.8,
+            "project_drive": "D:",
+            "total_disk_gib": 228.89,
+            "used_disk_gib": 74.07,
+            "free_disk_gib": 154.82
+        },
+        "gpu_information": {
+            "gpu_name": "NVIDIA GeForce RTX 3050 Laptop GPU",
+            "gpu_count": 1,
+            "cuda_available": true,
+            "cuda_runtime": "12.8",
+            "cudnn_available": true,
+            "cudnn_version": 90701,
+            "compute_capability": "8.6",
+            "multiprocessor_count": 16,
+            "total_vram_gib": 4.0,
+            "free_vram_gib": 3.23,
+            "allocated_vram_mib": 0.0,
+            "reserved_vram_mib": 0.0,
+            "selected_device": "cuda:0"
+        },
+        "nvidia_driver_information": "NVIDIA GeForce RTX 3050 Laptop GPU, 610.91, 4096, 211, 40, 17",
+        "current_resource_snapshot": {
+            "available_ram_gib": 1.38,
+            "ram_usage_percent": 91.0,
+            "free_project_storage_gib": 154.82,
+            "free_gpu_memory_gib": 3.19,
+            "allocated_gpu_memory_mib": 8.12,
+            "reserved_gpu_memory_mib": 20.0
+        },
+        "resource_checks_passed": 7,
+        "resource_checks_total": 7
+    },
+    "gpu_computation": {
+        "total_tests": 10,
+        "passed_tests": 10,
+        "failed_tests": 0,
+        "computation_statistics": {
+            "input_video_shape": [
+                1,
+                3,
+                8,
+                112,
+                112
+            ],
+            "conv3d_output_shape": [
+                1,
+                8,
+                8,
+                112,
+                112
+            ],
+            "amp_output_dtype": "torch.float16",
+            "final_gradient_scale": 128.0,
+            "peak_allocated_memory_mib": 30.28,
+            "peak_reserved_memory_mib": 44.0,
+            "execution_time_seconds": 1.608
+        }
+    },
+    "reproducibility": {
+        "settings": {
+            "global_seed": 42,
+            "python_random_seed": 42,
+            "numpy_random_seed": 42,
+            "pytorch_cpu_seed": 42,
+            "pytorch_cuda_seed": 42,
+            "deterministic_algorithms": true,
+            "deterministic_warn_only": false,
+            "cudnn_deterministic": true,
+            "cudnn_benchmark": false,
+            "cuda_matmul_allow_tf32": false,
+            "cudnn_allow_tf32": false,
+            "cublas_workspace_config": ":4096:8",
+            "dataloader_generator_seed": 42,
+            "initial_dataloader_workers": 0,
+            "python_hash_seed_at_startup": null,
+            "set_cublas_before_cuda_initialization": true
+        },
+        "total_tests": 10,
+        "passed_tests": 10,
+        "failed_tests": 0
+    },
+    "configuration": {
+        "relative_path": "configs/project_config.json",
+        "sections": 12,
+        "total_validation_checks": 55,
+        "passed_checks": 55,
+        "failed_checks": 0,
+        "sha256": "b1e9dba4c34243ee2d23f721e7efc8cfbfd7a52cae8d1f9ba594db52692ba2c7",
+        "json_round_trip_verified": true
+    },
+    "dataset_acquisition": {
+        "repository_id": "rokmr/cricket-shot",
+        "archive_filename": "cricketshot.tar.gz",
+        "dataset_acquired_by_this_notebook": false,
+        "revision": null,
+        "class_mapping_verified": false,
+        "clean_manifest_created_by_this_notebook": false
+    },
+    "limitations": [
+        "GPU computation tests use synthetic tensors.",
+        "Full model training memory requirements have not yet been verified.",
+        "Resource availability changes during execution.",
+        "Deterministic tests do not guarantee identical results across different environments.",
+        "CUDA was initialized before cuBLAS configuration in this setup notebook.",
+        "Python hash seed was not configured before the current kernel started.",
+        "Dataset configuration values remain unverified until dataset acquisition and integrity analysis.",
+        "The original dataset test partition was previously examined during V1 research."
+    ]
+}

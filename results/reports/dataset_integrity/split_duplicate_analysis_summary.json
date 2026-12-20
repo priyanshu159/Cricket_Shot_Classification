@@ -1,0 +1,92 @@
+{
+    "repository_id": "rokmr/cricket-shot",
+    "pinned_revision": "d8ef77a54f1612a42a0ab49f732e49baf9c3cef8",
+    "created_at_utc": "2026-12-08T12:29:30.004346+00:00",
+    "total_original_videos": 1750,
+    "total_exact_duplicate_groups": 10,
+    "total_exact_duplicate_pairs": 10,
+    "within_split_groups": 7,
+    "within_split_pairs": 7,
+    "cross_split_groups": 3,
+    "cross_split_pairs": 3,
+    "cross_split_members": 6,
+    "within_split_distribution": {
+        "train_train": 6,
+        "val_val": 0,
+        "test_test": 1
+    },
+    "cross_split_distribution": {
+        "train_val": 1,
+        "train_test": 2,
+        "val_test": 0
+    },
+    "cross_split_members_by_split": {
+        "train": 3,
+        "val": 1,
+        "test": 2
+    },
+    "exact_content_leakage_detected": true,
+    "exact_duplicate_summary_sha256": "6153e228b65ef19e0320b2c201728625acd805becef7a14f87bb74c2ff834cc0",
+    "artifacts": [
+        {
+            "relative_path": "results/reports/dataset_integrity/split_duplicate_pairs.csv",
+            "rows": 10,
+            "sha256": "5b3e85a0623ebb4db918df127696edccc265115f400cbbd912a6896df9f7d11e"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/within_split_duplicates.csv",
+            "rows": 7,
+            "sha256": "691d409f0355d3f4c04688d85a8aca5fc091a31d0aed951299f6b1ea8d3baaf3"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/cross_split_duplicates.csv",
+            "rows": 3,
+            "sha256": "175a33b1e0b5b35893a07e36a07c461e0afd751691d72f550525b37bffa35c71"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/within_split_duplicate_summary.csv",
+            "rows": 3,
+            "sha256": "f1c7f5da765e1e7610ffe932552bc4fe39f20297f2dcc49dd88bdd9ac74bf921"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/cross_split_duplicate_summary.csv",
+            "rows": 3,
+            "sha256": "b9ff8cc47fd6475a7b2d51e43a6f97d2b128c82da1edbf7c4018605138184915"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/split_duplicate_groups.csv",
+            "rows": 10,
+            "sha256": "54c1c369bcfac301a2d91029d5543ce85158579620ca6d68c04881e4227c9f37"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/duplicate_class_distribution.csv",
+            "rows": 10,
+            "sha256": "3960316b8a50d985f2f31eb7094260d5c08f539ae6e40f1af42b1945ac43a7cc"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/cross_split_duplicate_members.csv",
+            "rows": 6,
+            "sha256": "70fa918d6115ad3493b8a886aef1ade4deeb399aed0365ce0d4ec6d473780f3a"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/exact_duplicate_leakage_summary.csv",
+            "rows": 3,
+            "sha256": "27d8e42547ac891a361ec6dd1d4761dc590f4aa4c25805961cef929cdbbc9d47"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/split_duplicate_annotated_inventory.csv",
+            "rows": 1750,
+            "sha256": "2b2a6d8b45b8637024405871a00221757c27dbd6f17901dbc45d016212ec910c"
+        }
+    ],
+    "elapsed_seconds": 0.55,
+    "readiness": {
+        "split_duplicate_analysis_completed": true,
+        "conflicting_label_analysis_allowed": true,
+        "conflicting_label_analysis_completed": false,
+        "near_duplicate_analysis_completed": false,
+        "duplicate_removal_completed": false,
+        "clean_dataset_manifest_created": false,
+        "model_training_allowed": false
+    }
+}

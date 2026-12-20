@@ -1,0 +1,3 @@
+codec,total_videos,mismatch_videos,mean_frame_difference,mismatch_percentage
+FMP4,1746,317,0.2079,18.1558
+h264,4,0,0.0,0.0

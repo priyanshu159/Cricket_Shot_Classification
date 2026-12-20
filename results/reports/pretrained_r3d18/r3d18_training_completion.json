@@ -1,0 +1,121 @@
+{
+  "notebook": "07_pretrained_r3d18.ipynb",
+  "project_version": "2.0",
+  "status": "COMPLETED",
+  "completed_at_utc": "2026-12-09T09:01:35.083621+00:00",
+  "baseline_completion_sha256": "aca2b9ecf4707011e428a08c5a26e7b7459f57c634a173cf38bd5b131934c252",
+  "pipeline_completion_sha256": "6b13b97cc2493eb1ff391170634fa892ff4fe3f3888359ba1fa58d57587c4142",
+  "training_config": {
+    "seed": 42,
+    "batch_size": 2,
+    "effective_batch_size": 4,
+    "head_epochs": 5,
+    "finetune_epochs": 25,
+    "head_lr": 0.001,
+    "backbone_lr": 0.0001,
+    "weight_decay": 0.0001,
+    "dropout": 0.3,
+    "patience": 7,
+    "scheduler_patience": 3,
+    "scheduler_factor": 0.5,
+    "amp": true,
+    "device": "cuda",
+    "weights": "KINETICS400_V1",
+    "input_shape": [
+      3,
+      8,
+      112,
+      112
+    ],
+    "spatial_policy": "existing square cache; normalization only",
+    "torch": "2.7.0+cu128",
+    "torchvision": "0.22.0+cu128",
+    "selection_metric": "validation_macro_f1",
+    "mean": [
+      0.43216,
+      0.394666,
+      0.37645
+    ],
+    "std": [
+      0.22803,
+      0.22145,
+      0.216989
+    ]
+  },
+  "total_parameters": 33171402,
+  "epochs_completed": 23,
+  "best_epoch": 16,
+  "validation_metrics": {
+    "loss": 1.4976628490579806,
+    "accuracy": 0.7317073170731707,
+    "macro_f1": 0.7283665714985263,
+    "macro_precision": 0.731151038616556,
+    "macro_recall": 0.7316666666666667
+  },
+  "training_seconds": 631.832994800061,
+  "best_model": {
+    "relative_path": "models/pretrained_r3d18/best_model.pth",
+    "sha256": "404e3cb62fe82a7b6a409ef48eb3c0c485f033b07ffc3d230a38aa435f73752b"
+  },
+  "artifacts": [
+    {
+      "relative_path": "src/pretrained_r3d18.py",
+      "sha256": "c613f8673065c0fc973bcda34ff7f57cc4cfdd6325f897de963f3e724ac9b63c"
+    },
+    {
+      "relative_path": "models/pretrained_r3d18/best_model.pth",
+      "sha256": "404e3cb62fe82a7b6a409ef48eb3c0c485f033b07ffc3d230a38aa435f73752b"
+    },
+    {
+      "relative_path": "models/pretrained_r3d18/last_checkpoint.pth",
+      "sha256": "9b40f2bcbe8aa8d981cbbed57364b3686016c45a653c3bdc40baa4ee80da6f40"
+    },
+    {
+      "relative_path": "results/reports/pretrained_r3d18/training_config.json",
+      "sha256": "5a5dc92dedfd9948641d496d422c13ff8762f21df9e35b8d3c733db4665fc1a0"
+    },
+    {
+      "relative_path": "results/reports/pretrained_r3d18/training_history.csv",
+      "sha256": "2b6b71df76b7c2e54d5f22668fd71926433c039a875d5d2694d555833ab75319"
+    },
+    {
+      "relative_path": "results/reports/pretrained_r3d18/training_curves.png",
+      "sha256": "397b01beadac18ae62b430863e1314614a3f0810141aab84959069143fc4121f"
+    },
+    {
+      "relative_path": "results/reports/pretrained_r3d18/validation_classification_report.csv",
+      "sha256": "a2d39a5872de37132a51cc5abe48f8e79bf387f60f139f8d92d32c477704e8b7"
+    },
+    {
+      "relative_path": "results/reports/pretrained_r3d18/validation_confusion_matrix.csv",
+      "sha256": "64d18ff52747b0f1d0f609486011042720ae430aa2efe741976051b9eb987aea"
+    },
+    {
+      "relative_path": "results/reports/pretrained_r3d18/validation_confusion_matrix.png",
+      "sha256": "52e5ad86198576230020358eb23a1fc0cc33be297b4ed3160bf63c881df6b147"
+    },
+    {
+      "relative_path": "results/reports/pretrained_r3d18/evaluation_metrics.json",
+      "sha256": "95c1f269672fd0928604f72cdb15ab090dad8f6f5bdf75046a655f19b2c20297"
+    },
+    {
+      "relative_path": "results/reports/pretrained_r3d18/baseline_comparison.csv",
+      "sha256": "dd6cf52b2921915ffea6c66e681c1008430392518ae52ca3cecac57b78987ed4"
+    }
+  ],
+  "test_evaluated": false,
+  "evaluation_limitations": {
+    "original_test_previously_examined": true,
+    "independent_test_holdout": false,
+    "near_duplicate_thresholds_are_heuristic": true,
+    "shared_source_relationships_confirmed": false,
+    "complete_source_independence_guaranteed": false,
+    "fresh_independent_holdout_recommended": true
+  },
+  "readiness": {
+    "pretrained_training_completed": true,
+    "temporal_experiments_allowed": true,
+    "final_evaluation_allowed": false
+  },
+  "next_notebook": "08_temporal_sampling_experiments.ipynb"
+}

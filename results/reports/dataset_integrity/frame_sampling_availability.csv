@@ -1,0 +1,4 @@
+required_frames,videos_with_sufficient_frames,videos_with_insufficient_frames
+8,1750,0
+16,1750,0
+32,1728,22

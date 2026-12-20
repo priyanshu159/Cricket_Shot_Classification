@@ -1,0 +1,68 @@
+{
+  "model": "mc3_18",
+  "experiment": "augmentation",
+  "seed": 42,
+  "overrides": {
+    "enhanced_augmentation": true
+  },
+  "training_config": {
+    "seed": 42,
+    "batch_size": 1,
+    "effective_batch_size": 4,
+    "head_epochs": 5,
+    "finetune_epochs": 25,
+    "head_lr": 0.001,
+    "backbone_lr": 0.0001,
+    "weight_decay": 0.0001,
+    "dropout": 0.3,
+    "patience": 7,
+    "scheduler_patience": 3,
+    "scheduler_factor": 0.5,
+    "amp": true,
+    "device": "cuda",
+    "weights": "KINETICS400_V1",
+    "input_shape": [
+      3,
+      32,
+      112,
+      112
+    ],
+    "spatial_policy": "existing square cache; normalization only",
+    "torch": "2.7.0+cu128",
+    "torchvision": "0.22.0+cu128",
+    "selection_metric": "validation_macro_f1",
+    "foreach": false,
+    "fused": false,
+    "mean": [
+      0.43216,
+      0.394666,
+      0.37645
+    ],
+    "std": [
+      0.22803,
+      0.22145,
+      0.216989
+    ],
+    "amp_initial_scale": 128.0,
+    "smoke_max_attempts": 10,
+    "label_smoothing": 0.0,
+    "enhanced_augmentation": true,
+    "architecture": "mc3_18"
+  },
+  "parameters": 11495370,
+  "frames": 32,
+  "epochs": 30,
+  "best_epoch": 24,
+  "loss": 0.6504607786977195,
+  "accuracy": 0.8536585365853658,
+  "macro_f1": 0.851544932658378,
+  "macro_precision": 0.8579844054580897,
+  "macro_recall": 0.8543333333333333,
+  "training_seconds": 2978.1574216003064,
+  "physical_batch_size": 1,
+  "effective_batch_size": 4,
+  "peak_allocated_mib": 315.9404296875,
+  "best_model": "models/model_optimization/augmentation/best_model.pth",
+  "best_model_sha256": "a5a8ef1ec8baa2657bcc3a462d301fd50b1c356682fea52c11d80655c659585c",
+  "test_evaluated": false
+}

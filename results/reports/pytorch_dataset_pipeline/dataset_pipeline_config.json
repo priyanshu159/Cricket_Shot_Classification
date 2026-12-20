@@ -1,0 +1,20 @@
+{
+  "seed": 42,
+  "batch_size": 4,
+  "num_workers": 0,
+  "pin_memory": true,
+  "drop_last": false,
+  "train_shuffle": true,
+  "val_shuffle": false,
+  "test_shuffle": false,
+  "input_shape": [
+    3,
+    8,
+    112,
+    112
+  ],
+  "scaling": "float32 / 255",
+  "augmentation": "train_only_clip_brightness_contrast",
+  "class_weighting": false,
+  "oversampling": false
+}

@@ -1,0 +1,164 @@
+{
+    "completion_record_version": 1,
+    "project_name": "Cricket Shot Classification Using Deep Learning",
+    "project_version": "2.0",
+    "notebook": "01_dataset_download.ipynb",
+    "completed_at_utc": "2026-12-06T14:11:48.448525+00:00",
+    "status": "COMPLETED",
+    "dataset_source": {
+        "provider": "Hugging Face",
+        "repository_id": "rokmr/cricket-shot",
+        "repository_type": "dataset",
+        "repository_url": "https://huggingface.co/datasets/rokmr/cricket-shot",
+        "pinned_revision": "d8ef77a54f1612a42a0ab49f732e49baf9c3cef8",
+        "license": "apache-2.0"
+    },
+    "dataset_statistics": {
+        "original_video_count": 1750,
+        "number_of_classes": 10,
+        "unique_video_ids": 1750,
+        "original_split_counts": {
+            "train": 1250,
+            "val": 250,
+            "test": 250
+        },
+        "original_class_counts": {
+            "cover": 175,
+            "defense": 175,
+            "flick": 175,
+            "hook": 175,
+            "late_cut": 175,
+            "lofted": 175,
+            "pull": 175,
+            "square_cut": 175,
+            "straight": 175,
+            "sweep": 175
+        },
+        "total_video_bytes": 2947746195,
+        "excluded_appledouble_files": 1788,
+        "excluded_other_os_metadata_files": 4,
+        "total_excluded_metadata_files": 1792
+    },
+    "class_configuration": {
+        "class_names": [
+            "cover",
+            "defense",
+            "flick",
+            "hook",
+            "late_cut",
+            "lofted",
+            "pull",
+            "square_cut",
+            "straight",
+            "sweep"
+        ],
+        "class_to_idx": {
+            "cover": 0,
+            "defense": 1,
+            "flick": 2,
+            "hook": 3,
+            "late_cut": 4,
+            "lofted": 5,
+            "pull": 6,
+            "square_cut": 7,
+            "straight": 8,
+            "sweep": 9
+        },
+        "idx_to_class": {
+            "0": "cover",
+            "1": "defense",
+            "2": "flick",
+            "3": "hook",
+            "4": "late_cut",
+            "5": "lofted",
+            "6": "pull",
+            "7": "square_cut",
+            "8": "straight",
+            "9": "sweep"
+        }
+    },
+    "configuration": {
+        "relative_path": "configs/project_config.json",
+        "sha256": "b1e9dba4c34243ee2d23f721e7efc8cfbfd7a52cae8d1f9ba594db52692ba2c7"
+    },
+    "requirements": {
+        "relative_path": "requirements.txt",
+        "sha256": "8ca875c7d743b02ba9e9bf44ba91fd0c15a5f167d43ac24ac2d33876f73e7a61"
+    },
+    "archive": {
+        "relative_path": "data/downloads/cricketshot.tar.gz",
+        "size_bytes": 2889104767,
+        "sha256": "0fef3aa8d6a69ef9e868aff62a00c8017d7259bce4bd3afdafb59687e20c3d8a"
+    },
+    "raw_dataset": {
+        "relative_path": "data/raw/cricketshot",
+        "video_count": 1750,
+        "total_size_bytes": 2947746195
+    },
+    "official_class_mapping": {
+        "relative_path": "configs/class_mapping.json",
+        "sha256": "78ac689058ac1f4f39b15bc9f5d4683a1ce5baac5f102541d8f8cca979041321"
+    },
+    "original_inventory": {
+        "relative_path": "data/manifests/original_dataset_inventory.csv",
+        "sha256": "354c9aeb6bb4e09495873f228497c07f338112715d623f46346fad99243c9ac6",
+        "rows": 1750
+    },
+    "acquisition_summary": {
+        "relative_path": "results/reports/dataset_acquisition/dataset_acquisition_summary.json",
+        "sha256": "8e9272b489fdfcc7a4d1e8025f18dc7627a9e24c804df48790c0e9b9428833fd"
+    },
+    "artifact_manifest": {
+        "relative_path": "results/reports/dataset_acquisition/acquisition_artifact_manifest.csv",
+        "sha256": "cc3093f8fe4b72c058df7718135441d11e6ed9ecf88c9930add8dcf6db2a4f50",
+        "verified_entries": 22
+    },
+    "final_verification_report": {
+        "relative_path": "results/reports/dataset_acquisition/final_acquisition_verification.csv",
+        "sha256": "f342e856835a04c0c7b43ea211771287982f48d677045ee92af07921346e4aa4"
+    },
+    "verification": {
+        "completed_cells": 11,
+        "total_final_checks": 69,
+        "passed_final_checks": 69,
+        "failed_final_checks": 0,
+        "verified_manifest_entries": 22,
+        "total_tracked_artifacts": 25,
+        "elapsed_seconds": 7.567
+    },
+    "resources": {
+        "available_ram_gib": 3.58,
+        "free_project_storage_gib": 149.38,
+        "gpu_vram_gib": 4
+    },
+    "resource_warnings": [
+        "Available RAM is 3.58 GiB. Close unnecessary applications before memory-intensive video processing or training.",
+        "The GPU has approximately 4 GiB VRAM; model-specific feasibility testing is required.",
+        "Video decoding and metadata extraction remain pending.",
+        "Exact and near-duplicate content analysis remains pending.",
+        "The original test partition is not a fresh independent evaluation holdout.",
+        "PYTHONHASHSEED and CUBLAS_WORKSPACE_CONFIG must be configured appropriately before future training kernel initialization."
+    ],
+    "readiness": {
+        "project_setup_completed": true,
+        "dataset_acquisition_completed": true,
+        "dataset_downloaded": true,
+        "archive_integrity_verified": true,
+        "archive_safety_verified": true,
+        "dataset_extracted": true,
+        "metadata_exclusion_completed": true,
+        "official_class_mapping_verified": true,
+        "original_inventory_created": true,
+        "dataset_integrity_analysis_allowed": true,
+        "video_metadata_verified": false,
+        "video_decoding_verified": false,
+        "duplicate_content_analysis_completed": false,
+        "near_duplicate_analysis_completed": false,
+        "clean_dataset_manifest_created": false,
+        "dataset_integrity_verified": false,
+        "video_preprocessing_verified": false,
+        "model_training_allowed": false,
+        "final_evaluation_allowed": false
+    },
+    "next_notebook": "02_dataset_integrity_and_cleaning.ipynb"
+}

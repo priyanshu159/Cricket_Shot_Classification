@@ -1,0 +1,28 @@
+check,passed
+Original inventory checksum matches acquisition record,True
+Expected original video count matches,True
+All required manifest columns available,True
+All essential inventory columns available,True
+No missing values in essential fields,True
+Unverified metadata fields remain empty,True
+All video IDs are unique,True
+All relative file paths are unique,True
+All dataset-relative paths are unique,True
+All video IDs have valid SHA-256 format,True
+All content hashes have valid SHA-256 format,True
+All recorded file sizes are positive,True
+Original inventory remains prohibited for training,True
+All ten official classes represented,True
+All numerical class indices match official mapping,True
+Only original dataset splits are present,True
+No symbolic links in raw dataset,True
+Exactly 1750 raw files exist,True
+All raw files have supported video extensions,True
+No AppleDouble metadata files,True
+Actual raw files match original inventory,True
+All 1750 video files independently verified,True
+Original split distribution matches configuration,True
+Original class balance verified,True
+Total video bytes match acquisition record,True
+Saved validation report contains all video records,True
+Original inventory remains unchanged,True

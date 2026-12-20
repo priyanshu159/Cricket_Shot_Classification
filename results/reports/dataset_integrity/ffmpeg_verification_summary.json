@@ -1,0 +1,45 @@
+{
+    "repository_id": "rokmr/cricket-shot",
+    "pinned_revision": "d8ef77a54f1612a42a0ab49f732e49baf9c3cef8",
+    "ffmpeg_version": "ffmpeg version 9.1-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+    "ffprobe_version": "ffprobe version 9.1-full_build-www.gyan.dev Copyright (c) 2007-2026 the FFmpeg developers",
+    "videos_investigated": 317,
+    "ffprobe_success_count": 317,
+    "ffmpeg_decoding_success_count": 312,
+    "matching_decoded_counts": 312,
+    "unresolved_videos": 5,
+    "status_distribution": {
+        "CONSISTENT_DECODED_COUNT": 312,
+        "DECODING_ERROR": 5
+    },
+    "decoding_summary_sha256": "50e155875079664b3153bdbd7ebf5ef06f490e43ef4fdb577e8d72fd43dd27ad",
+    "artifacts": [
+        {
+            "relative_path": "results/reports/dataset_integrity/ffmpeg_frame_verification.csv",
+            "rows": 317,
+            "sha256": "c8f2d35b05b0e681100cd7c0982703c20e5802fa70700203969d04aed6341fa9"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/ffmpeg_verification_status.csv",
+            "rows": 2,
+            "sha256": "6396946cf5999ce7c74c3b77ac8917cb2461338fecbc39aa36c4f8c46331ccf2"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/consistent_decoded_frame_counts.csv",
+            "rows": 312,
+            "sha256": "84005f9a2dc8cb5d0de307ddddee3633c545e3bb6b977bec3a045ebe57df8813"
+        },
+        {
+            "relative_path": "results/reports/dataset_integrity/unresolved_decoding_videos.csv",
+            "rows": 5,
+            "sha256": "84b3460d061dab9d8040c18d6361d892bfc4003dc1318ee5779b8124e13ce5b1"
+        }
+    ],
+    "elapsed_seconds": 126.016,
+    "readiness": {
+        "ffmpeg_investigation_completed": true,
+        "decoding_acceptance_policy_finalized": false,
+        "clean_dataset_manifest_created": false,
+        "model_training_allowed": false
+    }
+}

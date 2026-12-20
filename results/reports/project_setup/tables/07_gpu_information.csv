@@ -1,0 +1,14 @@
+parameter,value
+gpu_name,NVIDIA GeForce RTX 3050 Laptop GPU
+gpu_count,1
+cuda_available,True
+cuda_runtime,12.8
+cudnn_available,True
+cudnn_version,90701
+compute_capability,8.6
+multiprocessor_count,16
+total_vram_gib,4.0
+free_vram_gib,3.23
+allocated_vram_mib,0.0
+reserved_vram_mib,0.0
+selected_device,cuda:0

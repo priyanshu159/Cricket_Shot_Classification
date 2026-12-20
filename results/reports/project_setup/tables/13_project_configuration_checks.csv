@@ -1,0 +1,56 @@
+check,passed,status
+Hugging Face repository correct,True,PASSED
+Repository type correct,True,PASSED
+Dataset archive filename correct,True,PASSED
+Expected class count correct,True,PASSED
+Expected original split counts consistent,True,PASSED
+Expected per-class counts consistent,True,PASSED
+Valid project path: configs,True,PASSED
+Valid project path: downloads,True,PASSED
+Valid project path: raw_data,True,PASSED
+Valid project path: processed_data,True,PASSED
+Valid project path: manifests,True,PASSED
+Valid project path: external_data,True,PASSED
+Valid project path: notebooks,True,PASSED
+Valid project path: source,True,PASSED
+Valid project path: tests,True,PASSED
+Valid project path: pretrained_models,True,PASSED
+Valid project path: checkpoints,True,PASSED
+Valid project path: final_models,True,PASSED
+Valid project path: reports,True,PASSED
+Valid project path: figures,True,PASSED
+Valid project path: metrics,True,PASSED
+Valid project path: predictions,True,PASSED
+Valid project path: experiments,True,PASSED
+Valid project path: logs,True,PASSED
+Valid project path: application,True,PASSED
+Valid project path: documentation,True,PASSED
+Raw dataset protection enabled,True,PASSED
+AppleDouble filtering enabled,True,PASSED
+SHA-256 duplicate detection enabled,True,PASSED
+Cross-split duplicates prohibited,True,PASSED
+Conflicting labels prohibited,True,PASSED
+Clean manifest required before training,True,PASSED
+Unsafe archive members rejected,True,PASSED
+Initial frame count valid,True,PASSED
+Initial image resolution valid,True,PASSED
+RGB conversion protection enabled,True,PASSED
+Tensor layout configuration correct,True,PASSED
+Preprocessing regression tests required,True,PASSED
+Initial batch size valid,True,PASSED
+Gradient accumulation valid,True,PASSED
+Windows-compatible initial DataLoader settings,True,PASSED
+Mixed precision configuration valid,True,PASSED
+Learning rate valid,True,PASSED
+Frozen BatchNorm protection enabled,True,PASSED
+Historical checkpoint reuse prohibited,True,PASSED
+Checkpoint overwrite prohibited,True,PASSED
+Model output class count consistent,True,PASSED
+Random seed matches verified configuration,True,PASSED
+Deterministic computation enabled,True,PASSED
+cuDNN benchmarking disabled,True,PASSED
+Validation-based model selection enabled,True,PASSED
+Test-based model selection prohibited,True,PASSED
+Test-based hyperparameter tuning prohibited,True,PASSED
+Independent holdout requirement recorded,True,PASSED
+Previously examined test partition documented,True,PASSED
