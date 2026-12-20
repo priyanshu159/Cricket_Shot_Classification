@@ -404,7 +404,25 @@ Verify locally:
 Get-FileHash .\models\advanced_model_comparison\mc3_18\best_model.pth -Algorithm SHA256
 ```
 
-No public trained-weight download URL is assumed. If sharing a source-only repository, provide authorized access to the trained artifact separately, or reproduce it through training. Do not substitute a generic Kinetics-400 checkpoint for the fine-tuned ten-class model.
+### Download the trained model
+
+The selected MC3-18 model is available in the GitHub Releases section.
+
+- Architecture: MC3-18
+- Model version: v2.0.0
+- Test accuracy: 84.74%
+- Test Macro F1: 84.72%
+- Input: 32 RGB frames at 112 × 112 pixels
+- Number of classes: 10
+
+[Download Trained MC3-18 Model](https://github.com/priyanshu159/Cricket_Shot_Classification/releases/download/v2.0.0/best_model.pth)
+
+After downloading, place the model file at:
+
+models/advanced_model_comparison/mc3_18/best_model.pth
+
+The application uses this checkpoint for inference.
+No additional model training is required.
 
 ## Running the application
 
