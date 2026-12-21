@@ -549,3 +549,19 @@ Keep datasets, generated caches, virtual environments, temporary uploads, creden
 Thanks to the maintainers and contributors of the [Cricket Shot dataset](https://huggingface.co/datasets/rokmr/cricket-shot), PyTorch/Torchvision, OpenCV, FFmpeg, Hugging Face, Streamlit and Ultralytics.
 
 The original dataset, pretrained models and dependencies retain their respective licenses and terms. A project-wide license has not been specified here; verify redistribution rights before publishing code, video assets or trained weights. Do not infer a license from this README.
+
+## License
+
+Copyright (c) 2026 Priyanshu Kumar.
+
+The original project source code is licensed under the
+GNU Affero General Public License v3.0 (AGPL-3.0).
+
+See the [LICENSE](LICENSE) file for details.
+
+### Third-Party Components
+
+- Cricket Shot Dataset: Apache 2.0
+- Ultralytics YOLO11n-pose: AGPL-3.0
+- Other third-party libraries, pretrained weights and datasets
+  remain subject to their respective licenses.
